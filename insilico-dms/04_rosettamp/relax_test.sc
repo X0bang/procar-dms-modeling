@@ -1,0 +1,3 @@
+SEQUENCE: 
+SCORE: total_score dslf_fa13    fa_atr    fa_dun   fa_elec fa_intra_rep fa_intra_sol_xover4              fa_rep              fa_sol fa_water_to_bilayer hbond_bb_sc hbond_lr_bb    hbond_sc hbond_sr_bb lk_ball_wtd       omega     p_aa_pp pro_close rama_prepro         ref yhh_planarity description 
+SCORE:     -97.802     0.000  -295.136    79.422   -81.160        0.864               8.853              31.366             192.009             -45.493       0.000       0.000       0.000     -44.701      -8.328       5.264      -4.745     1.049      -6.659      69.592         0.000 promp_c21_dimer_mem_0001

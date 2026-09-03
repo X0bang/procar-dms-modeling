@@ -1,0 +1,6 @@
+<ROSETTASCRIPTS>
+  <SCOREFXNS><ScoreFunction name="fa_mem" weights="franklin2019"/></SCOREFXNS>
+  <MOVERS><AddMembraneMover name="addmem" spanfile="procar2_tm_mem.span"/></MOVERS>
+  <PROTOCOLS><Add mover="addmem"/></PROTOCOLS>
+  <OUTPUT scorefxn="fa_mem"/>
+</ROSETTASCRIPTS>

@@ -1,0 +1,37 @@
+# Private assistant/tool metadata
+AGENTS.md
+CLAUDE.md
+**/AGENTS.md
+**/CLAUDE.md
+.claude/
+**/.claude/
+.codex/
+**/.codex/
+
+# Raw/private data and local environments
+raw-data/
+insilico-dms/envs/
+insilico-dms/external/
+insilico-dms/logs/
+insilico-dms/03_thermompnn/ThermoMPNN/
+insilico-dms/05_topology/tmhmm.py/
+
+# Generated caches and runtime output
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.pyc
+*.log
+*.out
+*.err
+*.lock
+
+# Large generated artifacts and archives
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar
+*.tar.*
+*.zip
+*.7z
+.DS_Store

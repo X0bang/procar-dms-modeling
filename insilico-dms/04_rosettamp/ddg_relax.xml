@@ -1,0 +1,46 @@
+<ROSETTASCRIPTS>
+  <SCOREFXNS>
+    <ScoreFunction name="fmem" weights="franklin2019"/>
+    <ScoreFunction name="fmem_cst" weights="franklin2019">
+      <Reweight scoretype="coordinate_constraint" weight="1.0"/>
+    </ScoreFunction>
+  </SCOREFXNS>
+  <RESIDUE_SELECTORS>
+    <Index name="muts" resnums="%%muts%%"/>
+    <Neighborhood name="shell" selector="muts" distance="10.0"/>
+    <Not name="far" selector="shell"/>
+  </RESIDUE_SELECTORS>
+  <TASKOPERATIONS>
+    <OperateOnResidueSubset name="norepack" selector="far">
+      <PreventRepackingRLT/>
+    </OperateOnResidueSubset>
+    <OperateOnResidueSubset name="noturn" selector="shell">
+      <RestrictToRepackingRLT/>
+    </OperateOnResidueSubset>
+  </TASKOPERATIONS>
+  <MOVE_MAP_FACTORIES>
+    <MoveMapFactory name="mmf" bb="false" chi="false">
+      <Backbone enable="true" residue_selector="shell"/>
+      <Chi      enable="true" residue_selector="shell"/>
+    </MoveMapFactory>
+  </MOVE_MAP_FACTORIES>
+  <MOVERS>
+    <AddMembraneMover name="addmem" spanfile="promp_c21_dimer.span"/>
+    <MutateResidue name="m1" target="%%t1%%" new_res="%%r1%%"/>
+    <MutateResidue name="m2" target="%%t2%%" new_res="%%r2%%"/>
+    <MutateResidue name="m3" target="%%t3%%" new_res="%%r1%%"/>
+    <MutateResidue name="m4" target="%%t4%%" new_res="%%r2%%"/>
+    <!-- constraints keep a 56-residue bundle from being distorted by free relax -->
+    <AddConstraintsToCurrentConformationMover name="cst" use_distance_cst="false"
+        coord_dev="0.5" bound_width="0.0" CA_only="true"/>
+    <FastRelax name="frelax" scorefxn="fmem_cst" repeats="2"
+        movemap_factory="mmf" task_operations="norepack,noturn"/>
+    <ClearConstraintsMover name="rmcst"/>
+  </MOVERS>
+  <PROTOCOLS>
+    <Add mover="addmem"/>
+    <Add mover="m1"/><Add mover="m2"/><Add mover="m3"/><Add mover="m4"/>
+    <Add mover="cst"/><Add mover="frelax"/><Add mover="rmcst"/>
+  </PROTOCOLS>
+  <OUTPUT scorefxn="fmem"/>
+</ROSETTASCRIPTS>

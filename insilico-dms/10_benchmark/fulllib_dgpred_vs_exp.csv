@@ -1,0 +1,1291 @@
+variant,score,n_barcodes,drive,dg_app,kind,terminus
+p.Leu23Ala,0.8398842218901438,7,4.219,-4.219,substitution,C-term
+"p.Leu23Ala, p.Leu24Ala",1.0649335076089157,3,3.666,-3.666,substitution,C-term
+"p.Leu23Ala, p.Leu24Arg",1.131595921662123,2,3.504,-3.504,substitution,C-term
+"p.Leu23Ala, p.Leu24Asn",0.9567279132770914,1,2.603,-2.603,substitution,C-term
+"p.Leu23Ala, p.Leu24Cys",0.8910773297639916,1,3.731,-3.731,substitution,C-term
+"p.Leu23Ala, p.Leu24Gln",0.9001954531701513,1,2.69,-2.69,substitution,C-term
+"p.Leu23Ala, p.Leu24Glu",0.6360524354803472,1,2.509,-2.509,substitution,C-term
+"p.Leu23Ala, p.Leu24Gly",0.9596526897273188,1,3.232,-3.232,substitution,C-term
+"p.Leu23Ala, p.Leu24His",0.9908511472429102,1,2.655,-2.655,substitution,C-term
+"p.Leu23Ala, p.Leu24Ile",1.0424958093582652,2,3.994,-3.994,substitution,C-term
+"p.Leu23Ala, p.Leu24Lys",0.1527538907751481,1,2.823,-2.823,substitution,C-term
+"p.Leu23Ala, p.Leu24Met",0.9905570993044184,1,3.731,-3.731,substitution,C-term
+"p.Leu23Ala, p.Leu24Phe",1.092107823058031,1,4.065,-4.065,substitution,C-term
+"p.Leu23Ala, p.Leu24Pro",0.8709410938712367,3,2.84,-2.84,substitution,C-term
+"p.Leu23Ala, p.Leu24Ser",0.9056183453812464,3,3.094,-3.094,substitution,C-term
+"p.Leu23Ala, p.Leu24Thr",0.9280905040376721,2,3.558,-3.558,substitution,C-term
+"p.Leu23Ala, p.Leu24Trp",1.1152347992254408,1,4.262,-4.262,substitution,C-term
+"p.Leu23Ala, p.Leu24Val",0.9979028944436352,1,3.734,-3.734,substitution,C-term
+p.Leu23Arg,1.0981176380699103,7,4.017,-4.017,substitution,C-term
+"p.Leu23Arg, p.Leu24Ala",0.9484419197793678,3,3.466,-3.466,substitution,C-term
+"p.Leu23Arg, p.Leu24Arg",1.060585512990465,5,3.304,-3.304,substitution,C-term
+"p.Leu23Arg, p.Leu24Asn",0.9646243437180956,2,2.404,-2.404,substitution,C-term
+"p.Leu23Arg, p.Leu24Asp",1.1861363697753349,1,2.457,-2.457,substitution,C-term
+"p.Leu23Arg, p.Leu24Cys",0.9139872140851792,1,3.53,-3.53,substitution,C-term
+"p.Leu23Arg, p.Leu24Gln",1.1280943637575385,1,2.491,-2.491,substitution,C-term
+"p.Leu23Arg, p.Leu24Gly",1.0767220485033195,1,3.032,-3.032,substitution,C-term
+"p.Leu23Arg, p.Leu24His",0.6816575271502927,2,2.456,-2.456,substitution,C-term
+"p.Leu23Arg, p.Leu24Ile",0.9846990568817766,2,3.792,-3.792,substitution,C-term
+"p.Leu23Arg, p.Leu24Lys",0.7858798487151882,1,2.624,-2.624,substitution,C-term
+"p.Leu23Arg, p.Leu24Met",0.9495380822848464,1,3.53,-3.53,substitution,C-term
+"p.Leu23Arg, p.Leu24Pro",0.9997712654179833,4,2.641,-2.641,substitution,C-term
+"p.Leu23Arg, p.Leu24Ser",1.0458326084523977,6,2.894,-2.894,substitution,C-term
+"p.Leu23Arg, p.Leu24Thr",0.9607423736506923,3,3.357,-3.357,substitution,C-term
+"p.Leu23Arg, p.Leu24Trp",1.0989477754973966,1,4.059,-4.059,substitution,C-term
+"p.Leu23Arg, p.Leu24Tyr",1.1313312804589297,2,3.743,-3.743,substitution,C-term
+"p.Leu23Arg, p.Leu24Val",0.940549125913955,3,3.533,-3.533,substitution,C-term
+p.Leu23Asn,1.0286636734954249,3,3.29,-3.29,substitution,C-term
+"p.Leu23Asn, p.Leu24Ala",0.871077670567401,1,2.749,-2.749,substitution,C-term
+"p.Leu23Asn, p.Leu24Arg",1.2231708365530376,1,2.59,-2.59,substitution,C-term
+"p.Leu23Asn, p.Leu24Asn",0.8672778681476052,1,1.702,-1.702,substitution,C-term
+"p.Leu23Asn, p.Leu24Asp",0.8161562059720623,1,1.754,-1.754,substitution,C-term
+"p.Leu23Asn, p.Leu24Cys",0.9966085419046016,1,2.812,-2.812,substitution,C-term
+"p.Leu23Asn, p.Leu24Gly",1.01789013452511,1,2.323,-2.323,substitution,C-term
+"p.Leu23Asn, p.Leu24Lys",1.0345465203828796,1,1.92,-1.92,substitution,C-term
+"p.Leu23Asn, p.Leu24Met",0.9783729368884628,1,2.812,-2.812,substitution,C-term
+"p.Leu23Asn, p.Leu24Pro",0.704513470372458,1,1.936,-1.936,substitution,C-term
+"p.Leu23Asn, p.Leu24Ser",0.9423377443562875,2,2.186,-2.186,substitution,C-term
+"p.Leu23Asn, p.Leu24Thr",0.998702854955793,2,2.643,-2.643,substitution,C-term
+"p.Leu23Asn, p.Leu24Trp",1.1798671735322313,1,3.331,-3.331,substitution,C-term
+"p.Leu23Asn, p.Leu24Tyr",0.7522743142078954,1,3.022,-3.022,substitution,C-term
+"p.Leu23Asn, p.Leu24Val",1.0612337140798997,2,2.815,-2.815,substitution,C-term
+p.Leu23Asp,0.6805718542841982,1,3.276,-3.276,substitution,C-term
+"p.Leu23Asp, p.Leu24Arg",0.6622365314973268,3,2.577,-2.577,substitution,C-term
+"p.Leu23Asp, p.Leu24Gln",0.950999035839253,1,1.775,-1.775,substitution,C-term
+"p.Leu23Asp, p.Leu24Glu",0.7204985619552953,1,1.596,-1.596,substitution,C-term
+"p.Leu23Asp, p.Leu24Gly",0.2160023839776048,1,2.31,-2.31,substitution,C-term
+"p.Leu23Asp, p.Leu24His",0.8528815807568548,1,1.741,-1.741,substitution,C-term
+"p.Leu23Asp, p.Leu24Ile",0.947597092544872,1,3.057,-3.057,substitution,C-term
+"p.Leu23Asp, p.Leu24Lys",0.8925000892043904,1,1.907,-1.907,substitution,C-term
+"p.Leu23Asp, p.Leu24Met",-0.0067331916154288,1,2.799,-2.799,substitution,C-term
+"p.Leu23Asp, p.Leu24Ser",0.821207242693876,1,2.173,-2.173,substitution,C-term
+"p.Leu23Asp, p.Leu24Thr",0.9156176427363735,2,2.63,-2.63,substitution,C-term
+"p.Leu23Asp, p.Leu24Val",0.7515517482114409,1,2.802,-2.802,substitution,C-term
+p.Leu23Cys,1.079065347321285,1,4.279,-4.279,substitution,C-term
+"p.Leu23Cys, p.Leu24Arg",1.3746813331572434,2,3.564,-3.564,substitution,C-term
+"p.Leu23Cys, p.Leu24Asn",0.9741698698751966,1,2.662,-2.662,substitution,C-term
+"p.Leu23Cys, p.Leu24Asp",0.6844417538090971,1,2.715,-2.715,substitution,C-term
+"p.Leu23Cys, p.Leu24Gln",1.0919565438071206,1,2.749,-2.749,substitution,C-term
+"p.Leu23Cys, p.Leu24Gly",1.0443334628782672,1,3.291,-3.291,substitution,C-term
+"p.Leu23Cys, p.Leu24Met",0.8375672940980069,1,3.79,-3.79,substitution,C-term
+"p.Leu23Cys, p.Leu24Pro",0.9593620623617972,1,2.899,-2.899,substitution,C-term
+"p.Leu23Cys, p.Leu24Thr",1.0760714428586844,1,3.617,-3.617,substitution,C-term
+"p.Leu23Cys, p.Leu24Tyr",1.0419376240344602,1,4.004,-4.004,substitution,C-term
+p.Leu23Gln,1.0752432969186587,2,3.355,-3.355,substitution,C-term
+"p.Leu23Gln, p.Leu24Ala",0.8769639456920405,2,2.814,-2.814,substitution,C-term
+"p.Leu23Gln, p.Leu24Arg",0.8966990850770222,1,2.655,-2.655,substitution,C-term
+"p.Leu23Gln, p.Leu24Asn",1.0360145088399542,1,1.765,-1.765,substitution,C-term
+"p.Leu23Gln, p.Leu24Asp",0.6564943803225023,1,1.817,-1.817,substitution,C-term
+"p.Leu23Gln, p.Leu24Gln",1.0686046123422308,1,1.851,-1.851,substitution,C-term
+"p.Leu23Gln, p.Leu24Glu",0.8544465688556071,1,1.671,-1.671,substitution,C-term
+"p.Leu23Gln, p.Leu24Gly",0.6576818870870614,1,2.386,-2.386,substitution,C-term
+"p.Leu23Gln, p.Leu24His",0.9665868979404704,1,1.816,-1.816,substitution,C-term
+"p.Leu23Gln, p.Leu24Ile",0.9372154791506038,1,3.135,-3.135,substitution,C-term
+"p.Leu23Gln, p.Leu24Lys",0.3641891456124305,1,1.983,-1.983,substitution,C-term
+"p.Leu23Gln, p.Leu24Met",1.2057354705809369,1,2.877,-2.877,substitution,C-term
+"p.Leu23Gln, p.Leu24Phe",1.1818266625630949,1,3.205,-3.205,substitution,C-term
+"p.Leu23Gln, p.Leu24Pro",1.0535362191447395,2,1.999,-1.999,substitution,C-term
+"p.Leu23Gln, p.Leu24Ser",1.0421827836991877,2,2.25,-2.25,substitution,C-term
+"p.Leu23Gln, p.Leu24Thr",1.114569885143014,2,2.707,-2.707,substitution,C-term
+"p.Leu23Gln, p.Leu24Trp",1.260667908326831,1,3.397,-3.397,substitution,C-term
+"p.Leu23Gln, p.Leu24Tyr",0.905982336415247,1,3.087,-3.087,substitution,C-term
+"p.Leu23Gln, p.Leu24Val",1.2131633912265218,2,2.88,-2.88,substitution,C-term
+p.Leu23Glu,0.9012148354787284,1,3.204,-3.204,substitution,C-term
+"p.Leu23Glu, p.Leu24Ala",0.8795905238941385,2,2.666,-2.666,substitution,C-term
+"p.Leu23Glu, p.Leu24Arg",1.0017655881029148,3,2.507,-2.507,substitution,C-term
+"p.Leu23Glu, p.Leu24Asn",0.927565306411831,1,1.621,-1.621,substitution,C-term
+"p.Leu23Glu, p.Leu24Gly",0.8295848571609044,1,2.24,-2.24,substitution,C-term
+"p.Leu23Glu, p.Leu24His",1.0099382531773156,1,1.672,-1.672,substitution,C-term
+"p.Leu23Glu, p.Leu24Phe",1.0056225466518254,1,3.055,-3.055,substitution,C-term
+"p.Leu23Glu, p.Leu24Pro",0.9983763290484452,1,1.854,-1.854,substitution,C-term
+"p.Leu23Glu, p.Leu24Ser",1.0366572686466209,1,2.104,-2.104,substitution,C-term
+"p.Leu23Glu, p.Leu24Thr",0.9460876222331608,1,2.56,-2.56,substitution,C-term
+"p.Leu23Glu, p.Leu24Tyr",0.97774346759627,1,2.938,-2.938,substitution,C-term
+"p.Leu23Glu, p.Leu24Val",1.2239258664382964,1,2.732,-2.732,substitution,C-term
+p.Leu23Gly,1.1229711892433079,2,3.869,-3.869,substitution,C-term
+"p.Leu23Gly, p.Leu24Arg",1.0346772379562754,2,3.158,-3.158,substitution,C-term
+"p.Leu23Gly, p.Leu24Asn",1.068984639810166,1,2.26,-2.26,substitution,C-term
+"p.Leu23Gly, p.Leu24Cys",0.1864644773158486,1,3.383,-3.383,substitution,C-term
+"p.Leu23Gly, p.Leu24Gln",0.9288974482303736,1,2.346,-2.346,substitution,C-term
+"p.Leu23Gly, p.Leu24Glu",0.9507056950808314,1,2.165,-2.165,substitution,C-term
+"p.Leu23Gly, p.Leu24His",1.00665812301623,1,2.312,-2.312,substitution,C-term
+"p.Leu23Gly, p.Leu24Met",0.9739193040723604,1,3.383,-3.383,substitution,C-term
+"p.Leu23Gly, p.Leu24Pro",0.6017938649549003,3,2.496,-2.496,substitution,C-term
+"p.Leu23Gly, p.Leu24Ser",0.7673372622118247,5,2.749,-2.749,substitution,C-term
+"p.Leu23Gly, p.Leu24Thr",0.3313528139595008,1,3.211,-3.211,substitution,C-term
+"p.Leu23Gly, p.Leu24Val",1.1120599272291765,2,3.386,-3.386,substitution,C-term
+p.Leu23His,0.9401832476232128,4,3.346,-3.346,substitution,C-term
+"p.Leu23His, p.Leu24Ala",0.9849739199256908,1,2.805,-2.805,substitution,C-term
+"p.Leu23His, p.Leu24Arg",0.9141729831911558,2,2.646,-2.646,substitution,C-term
+"p.Leu23His, p.Leu24Asn",0.8648777295967034,1,1.757,-1.757,substitution,C-term
+"p.Leu23His, p.Leu24Gln",0.9386654629061958,1,1.842,-1.842,substitution,C-term
+"p.Leu23His, p.Leu24Glu",0.9573115327916472,1,1.663,-1.663,substitution,C-term
+"p.Leu23His, p.Leu24His",0.9793070192261456,1,1.808,-1.808,substitution,C-term
+"p.Leu23His, p.Leu24Lys",0.922330768457214,1,1.974,-1.974,substitution,C-term
+"p.Leu23His, p.Leu24Met",0.8670955413087151,1,2.868,-2.868,substitution,C-term
+"p.Leu23His, p.Leu24Pro",0.7623592472412157,2,1.99,-1.99,substitution,C-term
+"p.Leu23His, p.Leu24Trp",0.9326533327191738,1,3.388,-3.388,substitution,C-term
+p.Leu23Ile,0.970178572993824,1,4.507,-4.507,substitution,C-term
+"p.Leu23Ile, p.Leu24Ala",1.137781684730681,1,3.954,-3.954,substitution,C-term
+"p.Leu23Ile, p.Leu24Arg",1.0958985203600493,2,3.792,-3.792,substitution,C-term
+"p.Leu23Ile, p.Leu24Asn",1.26961791888107,1,2.89,-2.89,substitution,C-term
+"p.Leu23Ile, p.Leu24Gln",0.8303532845085669,1,2.977,-2.977,substitution,C-term
+"p.Leu23Ile, p.Leu24Gly",1.212458710949042,1,3.519,-3.519,substitution,C-term
+"p.Leu23Ile, p.Leu24Ile",1.025010608818571,1,4.282,-4.282,substitution,C-term
+"p.Leu23Ile, p.Leu24Lys",1.179499258983722,1,3.11,-3.11,substitution,C-term
+"p.Leu23Ile, p.Leu24Met",1.0560392436391233,1,4.018,-4.018,substitution,C-term
+"p.Leu23Ile, p.Leu24Pro",0.8482133715612151,1,3.126,-3.126,substitution,C-term
+"p.Leu23Ile, p.Leu24Ser",0.9551865699774884,1,3.381,-3.381,substitution,C-term
+"p.Leu23Ile, p.Leu24Thr",0.9223604333335894,2,3.845,-3.845,substitution,C-term
+"p.Leu23Ile, p.Leu24Trp",0.9275829558702088,1,4.55,-4.55,substitution,C-term
+"p.Leu23Ile, p.Leu24Tyr",1.0793070629567525,1,4.233,-4.233,substitution,C-term
+"p.Leu23Ile, p.Leu24Val",0.5117959496685962,1,4.021,-4.021,substitution,C-term
+p.Leu23Lys,1.1672455084100795,3,3.408,-3.408,substitution,C-term
+"p.Leu23Lys, p.Leu24Ala",1.0128344259789477,1,2.866,-2.866,substitution,C-term
+"p.Leu23Lys, p.Leu24Arg",1.180672369586751,2,2.707,-2.707,substitution,C-term
+"p.Leu23Lys, p.Leu24Asp",0.9005377629657092,1,1.868,-1.868,substitution,C-term
+"p.Leu23Lys, p.Leu24Cys",0.8304383846973858,1,2.929,-2.929,substitution,C-term
+"p.Leu23Lys, p.Leu24Gln",0.3613234642954356,1,1.902,-1.902,substitution,C-term
+"p.Leu23Lys, p.Leu24Glu",0.9710861191481484,1,1.722,-1.722,substitution,C-term
+"p.Leu23Lys, p.Leu24Gly",1.0095025873919767,2,2.438,-2.438,substitution,C-term
+"p.Leu23Lys, p.Leu24Met",1.0739738959532226,1,2.929,-2.929,substitution,C-term
+"p.Leu23Lys, p.Leu24Thr",1.0197636589654184,2,2.759,-2.759,substitution,C-term
+"p.Leu23Lys, p.Leu24Trp",1.2357452725420714,1,3.45,-3.45,substitution,C-term
+"p.Leu23Lys, p.Leu24Val",1.3463448695553708,1,2.932,-2.932,substitution,C-term
+p.Leu23Met,0.9135078479121881,2,4.279,-4.279,substitution,C-term
+"p.Leu23Met, p.Leu24Ala",0.658913286007402,1,3.726,-3.726,substitution,C-term
+"p.Leu23Met, p.Leu24Arg",0.7670504869412733,2,3.564,-3.564,substitution,C-term
+"p.Leu23Met, p.Leu24Asp",0.6946349736800009,1,2.715,-2.715,substitution,C-term
+"p.Leu23Met, p.Leu24Gln",1.3320728696188937,1,2.749,-2.749,substitution,C-term
+"p.Leu23Met, p.Leu24Glu",0.7704111628421807,1,2.567,-2.567,substitution,C-term
+"p.Leu23Met, p.Leu24His",1.0844862943907274,1,2.714,-2.714,substitution,C-term
+"p.Leu23Met, p.Leu24Lys",0.8301289918239879,1,2.882,-2.882,substitution,C-term
+"p.Leu23Met, p.Leu24Met",1.083877939729029,1,3.79,-3.79,substitution,C-term
+"p.Leu23Met, p.Leu24Pro",1.0142303065907083,2,2.899,-2.899,substitution,C-term
+"p.Leu23Met, p.Leu24Ser",0.4865088249182218,2,3.153,-3.153,substitution,C-term
+"p.Leu23Met, p.Leu24Thr",0.1170906567812177,1,3.617,-3.617,substitution,C-term
+"p.Leu23Met, p.Leu24Val",0.7118520701123511,2,3.793,-3.793,substitution,C-term
+p.Leu23Phe,1.0593518198189968,1,4.533,-4.533,substitution,C-term
+"p.Leu23Phe, p.Leu24Asp",0.8276976468973484,1,2.968,-2.968,substitution,C-term
+"p.Leu23Phe, p.Leu24Ser",1.095452863650608,1,3.407,-3.407,substitution,C-term
+"p.Leu23Phe, p.Leu24Thr",0.923950506500591,1,3.871,-3.871,substitution,C-term
+"p.Leu23Phe, p.Leu24Trp",1.21090661717029,1,4.576,-4.576,substitution,C-term
+"p.Leu23Phe, p.Leu24Val",1.002863438863147,1,4.047,-4.047,substitution,C-term
+p.Leu23Pro,0.9322669155539863,5,3.501,-3.501,substitution,C-term
+"p.Leu23Pro, p.Leu24Ala",1.0341251248403271,2,2.957,-2.957,substitution,C-term
+"p.Leu23Pro, p.Leu24Arg",0.9455864431638554,3,2.797,-2.797,substitution,C-term
+"p.Leu23Pro, p.Leu24Asn",0.8311308359145899,1,1.904,-1.904,substitution,C-term
+"p.Leu23Pro, p.Leu24Asp",0.7473480730271246,1,1.957,-1.957,substitution,C-term
+"p.Leu23Pro, p.Leu24Cys",0.9556306357908877,2,3.02,-3.02,substitution,C-term
+"p.Leu23Pro, p.Leu24Gln",0.6569137433227563,1,1.991,-1.991,substitution,C-term
+"p.Leu23Pro, p.Leu24Glu",0.8025796519471315,2,1.81,-1.81,substitution,C-term
+"p.Leu23Pro, p.Leu24Gly",0.8861480096295684,2,2.528,-2.528,substitution,C-term
+"p.Leu23Pro, p.Leu24His",0.9141383340162008,1,1.956,-1.956,substitution,C-term
+"p.Leu23Pro, p.Leu24Ile",1.1002509320125673,2,3.279,-3.279,substitution,C-term
+"p.Leu23Pro, p.Leu24Lys",0.7098836597882932,2,2.123,-2.123,substitution,C-term
+"p.Leu23Pro, p.Leu24Met",0.876007890506374,2,3.02,-3.02,substitution,C-term
+"p.Leu23Pro, p.Leu24Phe",1.0381241247657509,1,3.349,-3.349,substitution,C-term
+"p.Leu23Pro, p.Leu24Pro",0.6469482231286052,2,2.139,-2.139,substitution,C-term
+"p.Leu23Pro, p.Leu24Ser",0.9532049679138074,4,2.391,-2.391,substitution,C-term
+"p.Leu23Pro, p.Leu24Thr",0.903963700080597,3,2.849,-2.849,substitution,C-term
+"p.Leu23Pro, p.Leu24Trp",0.9875380358721725,2,3.542,-3.542,substitution,C-term
+"p.Leu23Pro, p.Leu24Tyr",0.8988356275513119,2,3.231,-3.231,substitution,C-term
+"p.Leu23Pro, p.Leu24Val",1.0254029901683788,3,3.023,-3.023,substitution,C-term
+p.Leu23Ser,1.0847672345924442,7,3.739,-3.739,substitution,C-term
+"p.Leu23Ser, p.Leu24Ala",0.9868355734092061,5,3.191,-3.191,substitution,C-term
+"p.Leu23Ser, p.Leu24Arg",0.8360644490903227,3,3.03,-3.03,substitution,C-term
+"p.Leu23Ser, p.Leu24Asn",0.8498475044953842,1,2.134,-2.134,substitution,C-term
+"p.Leu23Ser, p.Leu24Asp",0.743570290092771,1,2.187,-2.187,substitution,C-term
+"p.Leu23Ser, p.Leu24Glu",0.8559839615279667,2,2.04,-2.04,substitution,C-term
+"p.Leu23Ser, p.Leu24Gly",0.9108252534716422,1,2.76,-2.76,substitution,C-term
+"p.Leu23Ser, p.Leu24His",0.9105551740298885,2,2.186,-2.186,substitution,C-term
+"p.Leu23Ser, p.Leu24Ile",1.0740242561396456,2,3.516,-3.516,substitution,C-term
+"p.Leu23Ser, p.Leu24Lys",0.9955296764226051,1,2.353,-2.353,substitution,C-term
+"p.Leu23Ser, p.Leu24Met",0.9571211059976046,2,3.255,-3.255,substitution,C-term
+"p.Leu23Ser, p.Leu24Pro",0.7729411698758766,5,2.37,-2.37,substitution,C-term
+"p.Leu23Ser, p.Leu24Ser",0.7461152020135842,2,2.622,-2.622,substitution,C-term
+"p.Leu23Ser, p.Leu24Thr",0.9936925177351513,3,3.083,-3.083,substitution,C-term
+"p.Leu23Ser, p.Leu24Tyr",0.8923043216149011,2,3.467,-3.467,substitution,C-term
+"p.Leu23Ser, p.Leu24Val",1.0313100036127494,3,3.258,-3.258,substitution,C-term
+p.Leu23Thr,0.9450960901942788,5,4.107,-4.107,substitution,C-term
+"p.Leu23Thr, p.Leu24Ala",1.0401599383480815,2,3.555,-3.555,substitution,C-term
+"p.Leu23Thr, p.Leu24Arg",1.0732120825953657,4,3.393,-3.393,substitution,C-term
+"p.Leu23Thr, p.Leu24Asn",0.9193152357435525,1,2.493,-2.493,substitution,C-term
+"p.Leu23Thr, p.Leu24Asp",0.8462116686640029,1,2.545,-2.545,substitution,C-term
+"p.Leu23Thr, p.Leu24Cys",0.9800189711628238,1,3.619,-3.619,substitution,C-term
+"p.Leu23Thr, p.Leu24Gln",0.888963423855881,1,2.58,-2.58,substitution,C-term
+"p.Leu23Thr, p.Leu24Glu",0.8682601158678339,2,2.398,-2.398,substitution,C-term
+"p.Leu23Thr, p.Leu24Gly",1.2000918089493908,1,3.121,-3.121,substitution,C-term
+"p.Leu23Thr, p.Leu24His",0.4686940432543753,1,2.545,-2.545,substitution,C-term
+"p.Leu23Thr, p.Leu24Lys",0.7463840241873769,1,2.713,-2.713,substitution,C-term
+"p.Leu23Thr, p.Leu24Met",1.161143439837418,2,3.619,-3.619,substitution,C-term
+"p.Leu23Thr, p.Leu24Phe",0.910509817134294,1,3.953,-3.953,substitution,C-term
+"p.Leu23Thr, p.Leu24Pro",1.182786795336353,2,2.729,-2.729,substitution,C-term
+"p.Leu23Thr, p.Leu24Ser",0.9372076633204549,2,2.983,-2.983,substitution,C-term
+"p.Leu23Thr, p.Leu24Thr",1.0027589396942322,2,3.446,-3.446,substitution,C-term
+"p.Leu23Thr, p.Leu24Trp",1.0013031393086786,1,4.149,-4.149,substitution,C-term
+"p.Leu23Thr, p.Leu24Tyr",1.0028892022219384,1,3.833,-3.833,substitution,C-term
+"p.Leu23Thr, p.Leu24Val",0.7809351315825137,3,3.622,-3.622,substitution,C-term
+p.Leu23Trp,1.0592154709724777,2,4.649,-4.649,substitution,C-term
+"p.Leu23Trp, p.Leu24Ala",1.0349585068053848,1,4.095,-4.095,substitution,C-term
+"p.Leu23Trp, p.Leu24Arg",1.0894680766127691,2,3.933,-3.933,substitution,C-term
+"p.Leu23Trp, p.Leu24Asn",0.9364019834620636,1,3.032,-3.032,substitution,C-term
+"p.Leu23Trp, p.Leu24Asp",0.7225457950590017,1,3.084,-3.084,substitution,C-term
+"p.Leu23Trp, p.Leu24Gln",0.8595197971750038,1,3.119,-3.119,substitution,C-term
+"p.Leu23Trp, p.Leu24Gly",1.151762100744753,1,3.661,-3.661,substitution,C-term
+"p.Leu23Trp, p.Leu24His",0.7805301581201172,1,3.084,-3.084,substitution,C-term
+"p.Leu23Trp, p.Leu24Lys",1.0723708940242147,1,3.252,-3.252,substitution,C-term
+"p.Leu23Trp, p.Leu24Phe",0.9534744260209274,1,4.494,-4.494,substitution,C-term
+"p.Leu23Trp, p.Leu24Pro",1.040407782846312,2,3.268,-3.268,substitution,C-term
+"p.Leu23Trp, p.Leu24Ser",1.145814162886749,2,3.522,-3.522,substitution,C-term
+"p.Leu23Trp, p.Leu24Thr",1.1601292070840663,1,3.987,-3.987,substitution,C-term
+"p.Leu23Trp, p.Leu24Trp",0.2493073062984181,1,4.691,-4.691,substitution,C-term
+"p.Leu23Trp, p.Leu24Val",0.1127540457126145,1,4.163,-4.163,substitution,C-term
+p.Leu23Tyr,1.125315508774765,3,4.373,-4.373,substitution,C-term
+"p.Leu23Tyr, p.Leu24Ala",0.9988379384076744,1,3.819,-3.819,substitution,C-term
+"p.Leu23Tyr, p.Leu24Arg",1.0902594859110073,1,3.657,-3.657,substitution,C-term
+"p.Leu23Tyr, p.Leu24Asn",0.9577959252177464,1,2.755,-2.755,substitution,C-term
+"p.Leu23Tyr, p.Leu24Asp",0.9285006074207168,1,2.808,-2.808,substitution,C-term
+"p.Leu23Tyr, p.Leu24Gly",0.7920659890400044,2,3.385,-3.385,substitution,C-term
+"p.Leu23Tyr, p.Leu24Met",0.7741720269591214,1,3.884,-3.884,substitution,C-term
+"p.Leu23Tyr, p.Leu24Ser",0.9128342376758758,1,3.246,-3.246,substitution,C-term
+p.Leu23Val,0.837975746299604,2,4.284,-4.284,substitution,C-term
+"p.Leu23Val, p.Leu24Ala",1.019200221973337,1,3.731,-3.731,substitution,C-term
+"p.Leu23Val, p.Leu24Arg",1.0493031211816122,4,3.569,-3.569,substitution,C-term
+"p.Leu23Val, p.Leu24Asn",0.8500871970057912,2,2.667,-2.667,substitution,C-term
+"p.Leu23Val, p.Leu24Cys",0.895690224160455,1,3.795,-3.795,substitution,C-term
+"p.Leu23Val, p.Leu24Glu",0.6985834789957968,1,2.572,-2.572,substitution,C-term
+"p.Leu23Val, p.Leu24Gly",1.015640746475268,1,3.296,-3.296,substitution,C-term
+"p.Leu23Val, p.Leu24His",0.9494016931129048,1,2.719,-2.719,substitution,C-term
+"p.Leu23Val, p.Leu24Lys",0.9818856552181232,1,2.887,-2.887,substitution,C-term
+"p.Leu23Val, p.Leu24Met",1.042880842418444,1,3.795,-3.795,substitution,C-term
+"p.Leu23Val, p.Leu24Pro",0.8643385881530666,2,2.904,-2.904,substitution,C-term
+"p.Leu23Val, p.Leu24Ser",0.9830095838786848,2,3.158,-3.158,substitution,C-term
+"p.Leu23Val, p.Leu24Thr",0.898072551994377,2,3.622,-3.622,substitution,C-term
+"p.Leu23Val, p.Leu24Trp",1.0708813677258429,1,4.326,-4.326,substitution,C-term
+"p.Leu23Val, p.Leu24Tyr",0.9943476553240795,2,4.009,-4.009,substitution,C-term
+"p.Leu23Val, p.Leu24Val",1.0745963742257874,1,3.798,-3.798,substitution,C-term
+p.Leu24Ala,0.9742192957785317,3,4.099,-4.099,substitution,C-term
+p.Leu24Arg,0.9574630636449741,7,3.937,-3.937,substitution,C-term
+p.Leu24Asn,1.005253464103025,2,3.035,-3.035,substitution,C-term
+p.Leu24Asp,0.7290571502504108,2,3.088,-3.088,substitution,C-term
+p.Leu24Cys,0.8702592734784225,1,4.163,-4.163,substitution,C-term
+p.Leu24Gln,0.9757533706674646,2,3.122,-3.122,substitution,C-term
+p.Leu24Glu,0.7340601036230596,2,2.94,-2.94,substitution,C-term
+p.Leu24Gly,1.015481862231572,4,3.664,-3.664,substitution,C-term
+p.Leu24His,0.8716135147631332,1,3.087,-3.087,substitution,C-term
+p.Leu24Ile,1.0517703720216753,2,4.427,-4.427,substitution,C-term
+p.Leu24Lys,0.7094587006437297,2,3.255,-3.255,substitution,C-term
+p.Leu24Met,0.6672729927434479,1,4.163,-4.163,substitution,C-term
+p.Leu24Phe,1.1461171719408092,1,4.498,-4.498,substitution,C-term
+p.Leu24Pro,0.923306177182582,6,3.272,-3.272,substitution,C-term
+p.Leu24Ser,1.055893792814166,5,3.526,-3.526,substitution,C-term
+p.Leu24Thr,1.0057591190459991,4,3.99,-3.99,substitution,C-term
+p.Leu24Trp,0.9840315831683146,1,4.695,-4.695,substitution,C-term
+p.Leu24Tyr,0.9120098696152544,1,4.378,-4.378,substitution,C-term
+p.Leu24Val,1.0743111978823463,2,4.166,-4.166,substitution,C-term
+p.Leu24_Trp25insAla,1.0500167334229897,2,4.932,-4.932,insertion,C-term
+p.Leu24_Trp25insAlaAla,1.1265962862689076,1,5.293,-5.293,insertion,C-term
+p.Leu24_Trp25insAlaArg,1.1319229387442364,2,4.864,-4.864,insertion,C-term
+p.Leu24_Trp25insAlaAsn,0.7802120457933632,1,4.277,-4.277,insertion,C-term
+p.Leu24_Trp25insAlaCys,0.9262466116344882,1,5.364,-5.364,insertion,C-term
+p.Leu24_Trp25insAlaGlu,0.4789604486883125,1,4.173,-4.173,insertion,C-term
+p.Leu24_Trp25insAlaHis,1.1522588515659837,2,4.374,-4.374,insertion,C-term
+p.Leu24_Trp25insAlaLeu,0.997220044518376,1,5.664,-5.664,insertion,C-term
+p.Leu24_Trp25insAlaMet,1.0462908761619645,1,5.365,-5.365,insertion,C-term
+p.Leu24_Trp25insAlaPro,0.912521761354627,2,4.534,-4.534,insertion,C-term
+p.Leu24_Trp25insAlaSer,0.8069286349457576,2,4.849,-4.849,insertion,C-term
+p.Leu24_Trp25insAlaThr,0.8403793339895996,2,5.136,-5.136,insertion,C-term
+p.Leu24_Trp25insAlaTyr,1.0558895209559749,2,5.218,-5.218,insertion,C-term
+p.Leu24_Trp25insAlaVal,0.8086162773882747,2,5.382,-5.382,insertion,C-term
+p.Leu24_Trp25insArg,1.274452585064644,2,4.638,-4.638,insertion,C-term
+p.Leu24_Trp25insArgAla,1.1991128541085843,2,4.842,-4.842,insertion,C-term
+p.Leu24_Trp25insArgArg,1.3078377341178231,1,4.393,-4.393,insertion,C-term
+p.Leu24_Trp25insArgAsn,0.7007875127086893,2,3.845,-3.845,insertion,C-term
+p.Leu24_Trp25insArgAsp,1.251484134662355,1,3.654,-3.654,insertion,C-term
+p.Leu24_Trp25insArgGln,1.1694986348335303,3,3.887,-3.887,insertion,C-term
+p.Leu24_Trp25insArgGlu,1.095005403567568,1,3.748,-3.748,insertion,C-term
+p.Leu24_Trp25insArgGly,1.1284947722644116,2,4.532,-4.532,insertion,C-term
+p.Leu24_Trp25insArgHis,1.1216907228857582,2,3.936,-3.936,insertion,C-term
+p.Leu24_Trp25insArgLeu,1.2600396814151862,1,5.233,-5.233,insertion,C-term
+p.Leu24_Trp25insArgLys,0.9996688389881325,2,3.744,-3.744,insertion,C-term
+p.Leu24_Trp25insArgMet,1.1443548518230768,1,4.918,-4.918,insertion,C-term
+p.Leu24_Trp25insArgPro,0.9383215060887153,4,4.084,-4.084,insertion,C-term
+p.Leu24_Trp25insArgSer,1.0546342316262138,2,4.378,-4.378,insertion,C-term
+p.Leu24_Trp25insArgThr,1.110479016944595,3,4.673,-4.673,insertion,C-term
+p.Leu24_Trp25insArgTyr,1.0608034736327085,2,4.761,-4.761,insertion,C-term
+p.Leu24_Trp25insArgVal,1.0021409135510155,1,4.937,-4.937,insertion,C-term
+p.Leu24_Trp25insAsn,0.9667218762141248,1,4.201,-4.201,insertion,C-term
+p.Leu24_Trp25insAsnAla,1.061547331919368,2,4.088,-4.088,insertion,C-term
+p.Leu24_Trp25insAsnArg,1.0516269652716421,3,3.627,-3.627,insertion,C-term
+p.Leu24_Trp25insAsnAsn,0.9789424653568618,1,3.104,-3.104,insertion,C-term
+p.Leu24_Trp25insAsnAsp,1.032752151533646,1,2.926,-2.926,insertion,C-term
+p.Leu24_Trp25insAsnCys,0.9472702720151466,1,4.168,-4.168,insertion,C-term
+p.Leu24_Trp25insAsnGln,0.3727639206591837,1,3.143,-3.143,insertion,C-term
+p.Leu24_Trp25insAsnGlu,0.7788884326946011,1,3.013,-3.013,insertion,C-term
+p.Leu24_Trp25insAsnGly,0.9402237509322644,2,3.767,-3.767,insertion,C-term
+p.Leu24_Trp25insAsnIle,0.8260439159236951,1,4.428,-4.428,insertion,C-term
+p.Leu24_Trp25insAsnLeu,0.987781392337485,2,4.502,-4.502,insertion,C-term
+p.Leu24_Trp25insAsnLys,1.0732433169905695,1,3.01,-3.01,insertion,C-term
+p.Leu24_Trp25insAsnMet,1.029954521343157,1,4.169,-4.169,insertion,C-term
+p.Leu24_Trp25insAsnPro,0.678990888401428,2,3.328,-3.328,insertion,C-term
+p.Leu24_Trp25insAsnSer,1.0012108543652598,1,3.613,-3.613,insertion,C-term
+p.Leu24_Trp25insAsnThr,0.913433713991034,2,3.912,-3.912,insertion,C-term
+p.Leu24_Trp25insAsnTyr,0.9728202513181962,1,4.003,-4.003,insertion,C-term
+p.Leu24_Trp25insAsnVal,0.9356972007610856,1,4.189,-4.189,insertion,C-term
+p.Leu24_Trp25insAspAla,0.8120076820297386,1,3.955,-3.955,insertion,C-term
+p.Leu24_Trp25insAspArg,0.8662135547700716,1,3.493,-3.493,insertion,C-term
+p.Leu24_Trp25insAspAsn,0.8376542327335326,1,2.972,-2.972,insertion,C-term
+p.Leu24_Trp25insAspAsp,0.7149200551944687,1,2.795,-2.795,insertion,C-term
+p.Leu24_Trp25insAspGln,0.8752056388836947,1,3.011,-3.011,insertion,C-term
+p.Leu24_Trp25insAspGlu,0.882028323620771,1,2.882,-2.882,insertion,C-term
+p.Leu24_Trp25insAspIle,0.6691857900003545,1,4.298,-4.298,insertion,C-term
+p.Leu24_Trp25insAspLeu,1.0047586610593913,1,4.372,-4.372,insertion,C-term
+p.Leu24_Trp25insAspLys,0.8838262116690446,1,2.879,-2.879,insertion,C-term
+p.Leu24_Trp25insAspPro,0.42768088146306726,2,3.195,-3.195,insertion,C-term
+p.Leu24_Trp25insAspSer,0.8056566419149428,3,3.478,-3.478,insertion,C-term
+p.Leu24_Trp25insAspThr,0.9350677562407932,1,3.778,-3.778,insertion,C-term
+p.Leu24_Trp25insAspTyr,0.6135613392104473,1,3.87,-3.87,insertion,C-term
+p.Leu24_Trp25insAspVal,0.8389508267059865,1,4.056,-4.056,insertion,C-term
+p.Leu24_Trp25insCys,0.9614638570012438,1,4.992,-4.992,insertion,C-term
+p.Leu24_Trp25insCysAla,0.8841876924815324,1,5.386,-5.386,insertion,C-term
+p.Leu24_Trp25insCysArg,0.7678087267070645,1,4.964,-4.964,insertion,C-term
+p.Leu24_Trp25insCysAsn,0.9385482391858128,1,4.363,-4.363,insertion,C-term
+p.Leu24_Trp25insCysGln,0.869248944202007,1,4.41,-4.41,insertion,C-term
+p.Leu24_Trp25insCysGlu,0.7899290034889219,1,4.259,-4.259,insertion,C-term
+p.Leu24_Trp25insCysIle,0.7693721951247561,1,5.686,-5.686,insertion,C-term
+p.Leu24_Trp25insCysLeu,0.966290242553607,1,5.753,-5.753,insertion,C-term
+p.Leu24_Trp25insCysMet,1.149822856690539,1,5.457,-5.457,insertion,C-term
+p.Leu24_Trp25insCysPro,0.9346815321473038,1,4.626,-4.626,insertion,C-term
+p.Leu24_Trp25insCysThr,0.9524129016656409,1,5.232,-5.232,insertion,C-term
+p.Leu24_Trp25insCysTrp,1.0635676323689187,1,5.586,-5.586,insertion,C-term
+p.Leu24_Trp25insCysTyr,0.937894179762126,1,5.313,-5.313,insertion,C-term
+p.Leu24_Trp25insCysVal,0.8872373325473328,1,5.474,-5.474,insertion,C-term
+p.Leu24_Trp25insGln,1.0525322120657814,1,4.235,-4.235,insertion,C-term
+p.Leu24_Trp25insGlnAla,1.105642024501289,1,4.146,-4.146,insertion,C-term
+p.Leu24_Trp25insGlnArg,1.1105641790662875,2,3.686,-3.686,insertion,C-term
+p.Leu24_Trp25insGlnAsn,0.9934017537513008,1,3.161,-3.161,insertion,C-term
+p.Leu24_Trp25insGlnGln,0.7307540515183489,1,3.201,-3.201,insertion,C-term
+p.Leu24_Trp25insGlnGly,0.9719146694109113,2,3.826,-3.826,insertion,C-term
+p.Leu24_Trp25insGlnHis,1.0161042311577837,1,3.246,-3.246,insertion,C-term
+p.Leu24_Trp25insGlnLeu,1.0314424598196226,3,4.559,-4.559,insertion,C-term
+p.Leu24_Trp25insGlnMet,0.8245409937700362,1,4.226,-4.226,insertion,C-term
+p.Leu24_Trp25insGlnPro,0.5500896910625782,2,3.386,-3.386,insertion,C-term
+p.Leu24_Trp25insGlnSer,1.0269524198740596,2,3.671,-3.671,insertion,C-term
+p.Leu24_Trp25insGlnThr,0.6608122293489327,1,3.97,-3.97,insertion,C-term
+p.Leu24_Trp25insGlnTyr,0.9904175846009652,1,4.062,-4.062,insertion,C-term
+p.Leu24_Trp25insGlnVal,0.9887516847572478,1,4.246,-4.246,insertion,C-term
+p.Leu24_Trp25insGlu,0.5953049671800527,1,4.138,-4.138,insertion,C-term
+p.Leu24_Trp25insGluAsn,0.5700059785697117,1,3.001,-3.001,insertion,C-term
+p.Leu24_Trp25insGluIle,0.7829343539622549,1,4.327,-4.327,insertion,C-term
+p.Leu24_Trp25insGluLeu,0.515217649920959,1,4.401,-4.401,insertion,C-term
+p.Leu24_Trp25insGluMet,0.5025270761710255,1,4.066,-4.066,insertion,C-term
+p.Leu24_Trp25insGluPro,0.7338438273390515,1,3.225,-3.225,insertion,C-term
+p.Leu24_Trp25insGluSer,0.6206236752858343,1,3.508,-3.508,insertion,C-term
+p.Leu24_Trp25insGluThr,0.5651689891107168,1,3.808,-3.808,insertion,C-term
+p.Leu24_Trp25insGly,0.9810562926360036,1,4.672,-4.672,insertion,C-term
+p.Leu24_Trp25insGlyArg,1.0174710258960895,1,4.415,-4.415,insertion,C-term
+p.Leu24_Trp25insGlyGlu,0.8450700261070223,1,3.769,-3.769,insertion,C-term
+p.Leu24_Trp25insGlyIle,0.3618120887893454,1,5.184,-5.184,insertion,C-term
+p.Leu24_Trp25insGlyLeu,0.8147890247071496,1,5.254,-5.254,insertion,C-term
+p.Leu24_Trp25insGlyLys,1.004113860724,1,3.765,-3.765,insertion,C-term
+p.Leu24_Trp25insGlyMet,1.0039040405338764,2,4.939,-4.939,insertion,C-term
+p.Leu24_Trp25insGlyPhe,1.0967107548698365,1,5.147,-5.147,insertion,C-term
+p.Leu24_Trp25insGlySer,0.9799594740399141,2,4.4,-4.4,insertion,C-term
+p.Leu24_Trp25insGlyThr,0.9956517084943473,1,4.695,-4.695,insertion,C-term
+p.Leu24_Trp25insGlyTrp,1.2685822850965236,1,5.078,-5.078,insertion,C-term
+p.Leu24_Trp25insGlyTyr,1.131418959814442,1,4.783,-4.783,insertion,C-term
+p.Leu24_Trp25insHis,1.140700828081321,1,4.256,-4.256,insertion,C-term
+p.Leu24_Trp25insHisGln,0.8976397419114219,1,3.231,-3.231,insertion,C-term
+p.Leu24_Trp25insHisGlu,0.6684885291936673,1,3.1,-3.1,insertion,C-term
+p.Leu24_Trp25insHisHis,1.0334230449633248,1,3.276,-3.276,insertion,C-term
+p.Leu24_Trp25insHisLeu,0.9546389812680842,2,4.588,-4.588,insertion,C-term
+p.Leu24_Trp25insHisLys,0.897590292279799,1,3.096,-3.096,insertion,C-term
+p.Leu24_Trp25insHisMet,0.9787708662090971,1,4.256,-4.256,insertion,C-term
+p.Leu24_Trp25insHisPhe,1.0200549106322605,1,4.475,-4.475,insertion,C-term
+p.Leu24_Trp25insHisPro,0.9076974419876913,2,3.416,-3.416,insertion,C-term
+p.Leu24_Trp25insHisSer,1.0440981052258376,3,3.701,-3.701,insertion,C-term
+p.Leu24_Trp25insHisThr,0.9992732423064608,2,4.0,-4.0,insertion,C-term
+p.Leu24_Trp25insHisTrp,0.947367526946108,1,4.402,-4.402,insertion,C-term
+p.Leu24_Trp25insHisTyr,1.0611484853285211,1,4.092,-4.092,insertion,C-term
+p.Leu24_Trp25insIle,0.9046188759934892,1,5.204,-5.204,insertion,C-term
+p.Leu24_Trp25insIleArg,1.0642326848905803,1,5.305,-5.305,insertion,C-term
+p.Leu24_Trp25insIleAsn,0.882537667583574,1,4.651,-4.651,insertion,C-term
+p.Leu24_Trp25insIleAsp,1.1135903375760974,1,4.442,-4.442,insertion,C-term
+p.Leu24_Trp25insIleGln,0.872757966452177,1,4.698,-4.698,insertion,C-term
+p.Leu24_Trp25insIleGlu,0.0977263596195609,1,4.544,-4.544,insertion,C-term
+p.Leu24_Trp25insIleLeu,0.9683401908968295,2,6.059,-6.059,insertion,C-term
+p.Leu24_Trp25insIleLys,0.7687522703711074,1,4.54,-4.54,insertion,C-term
+p.Leu24_Trp25insIleMet,0.8055433921915996,1,5.768,-5.768,insertion,C-term
+p.Leu24_Trp25insIlePhe,0.9956901094341124,1,5.958,-5.958,insertion,C-term
+p.Leu24_Trp25insIlePro,1.1149989540835077,1,4.923,-4.923,insertion,C-term
+p.Leu24_Trp25insIleSer,0.937836954021185,2,5.286,-5.286,insertion,C-term
+p.Leu24_Trp25insIleThr,0.8713616803921173,1,5.556,-5.556,insertion,C-term
+p.Leu24_Trp25insIleTrp,1.099584720380748,1,5.894,-5.894,insertion,C-term
+p.Leu24_Trp25insIleVal,1.1321939783889767,1,5.785,-5.785,insertion,C-term
+p.Leu24_Trp25insLeu,0.9104502346643784,2,5.284,-5.284,insertion,C-term
+p.Leu24_Trp25insLeuAla,1.0757118669549,2,5.816,-5.816,insertion,C-term
+p.Leu24_Trp25insLeuArg,1.1472523195863988,3,5.396,-5.396,insertion,C-term
+p.Leu24_Trp25insLeuAsn,1.0841103234834246,1,4.756,-4.756,insertion,C-term
+p.Leu24_Trp25insLeuAsp,0.5276837265994568,2,4.548,-4.548,insertion,C-term
+p.Leu24_Trp25insLeuGln,0.8823779181159291,3,4.803,-4.803,insertion,C-term
+p.Leu24_Trp25insLeuGlu,0.912327670318685,1,4.65,-4.65,insertion,C-term
+p.Leu24_Trp25insLeuGly,0.9474912473567967,3,5.543,-5.543,insertion,C-term
+p.Leu24_Trp25insLeuHis,0.8961874154441729,1,4.858,-4.858,insertion,C-term
+p.Leu24_Trp25insLeuIle,0.8807801783602875,2,6.11,-6.11,insertion,C-term
+p.Leu24_Trp25insLeuLeu,0.6632700469825767,5,6.176,-6.176,insertion,C-term
+p.Leu24_Trp25insLeuLys,1.1463527675651028,1,4.646,-4.646,insertion,C-term
+p.Leu24_Trp25insLeuPro,0.8881292050238306,6,5.027,-5.027,insertion,C-term
+p.Leu24_Trp25insLeuThr,0.8300913462770149,5,5.668,-5.668,insertion,C-term
+p.Leu24_Trp25insLeuTrp,1.2125621903080601,2,6.011,-6.011,insertion,C-term
+p.Leu24_Trp25insLeuTyr,1.0248475927255405,2,5.745,-5.745,insertion,C-term
+p.Leu24_Trp25insLeuVal,0.9258468141660883,2,5.901,-5.901,insertion,C-term
+p.Leu24_Trp25insLys,1.0421003152822812,1,4.181,-4.181,insertion,C-term
+p.Leu24_Trp25insLysAsn,1.0621916752053753,1,3.092,-3.092,insertion,C-term
+p.Leu24_Trp25insLysCys,1.0793467242554724,1,4.157,-4.157,insertion,C-term
+p.Leu24_Trp25insLysGln,0.996382870455408,1,3.132,-3.132,insertion,C-term
+p.Leu24_Trp25insLysHis,1.1089685252553008,1,3.177,-3.177,insertion,C-term
+p.Leu24_Trp25insLysLys,1.1621107356807292,1,2.998,-2.998,insertion,C-term
+p.Leu24_Trp25insLysPhe,0.8304801986819617,1,4.378,-4.378,insertion,C-term
+p.Leu24_Trp25insLysPro,1.0106274900233845,1,3.316,-3.316,insertion,C-term
+p.Leu24_Trp25insLysSer,0.9724071001858576,2,3.601,-3.601,insertion,C-term
+p.Leu24_Trp25insLysThr,0.7823960571062738,1,3.9,-3.9,insertion,C-term
+p.Leu24_Trp25insLysTrp,0.493731385030848,1,4.304,-4.304,insertion,C-term
+p.Leu24_Trp25insLysTyr,1.0278021419910948,1,3.992,-3.992,insertion,C-term
+p.Leu24_Trp25insMet,0.902383702287304,1,4.993,-4.993,insertion,C-term
+p.Leu24_Trp25insMetAla,0.854555495030079,1,5.387,-5.387,insertion,C-term
+p.Leu24_Trp25insMetArg,0.8912400619205071,1,4.964,-4.964,insertion,C-term
+p.Leu24_Trp25insMetAsn,0.921723409839428,1,4.364,-4.364,insertion,C-term
+p.Leu24_Trp25insMetAsp,0.898864938515088,1,4.159,-4.159,insertion,C-term
+p.Leu24_Trp25insMetGln,1.2099048316772685,1,4.41,-4.41,insertion,C-term
+p.Leu24_Trp25insMetHis,1.062828408169905,1,4.463,-4.463,insertion,C-term
+p.Leu24_Trp25insMetIle,0.829356425164023,1,5.687,-5.687,insertion,C-term
+p.Leu24_Trp25insMetMet,0.7823522082964858,1,5.457,-5.457,insertion,C-term
+p.Leu24_Trp25insMetPhe,0.8850766512021427,1,5.651,-5.651,insertion,C-term
+p.Leu24_Trp25insMetPro,1.030944018379943,1,4.626,-4.626,insertion,C-term
+p.Leu24_Trp25insMetSer,0.8166668477226097,1,4.949,-4.949,insertion,C-term
+p.Leu24_Trp25insMetThr,0.940007948586074,1,5.233,-5.233,insertion,C-term
+p.Leu24_Trp25insMetTrp,0.824328477227849,1,5.586,-5.586,insertion,C-term
+p.Leu24_Trp25insPheAsp,0.9844303392043434,1,4.423,-4.423,insertion,C-term
+p.Leu24_Trp25insPheGln,1.025665772146443,1,4.68,-4.68,insertion,C-term
+p.Leu24_Trp25insPheGly,0.929815112543368,1,5.421,-5.421,insertion,C-term
+p.Leu24_Trp25insPheIle,0.9974084219012176,1,5.973,-5.973,insertion,C-term
+p.Leu24_Trp25insPheLeu,1.0370652035497123,1,6.038,-6.038,insertion,C-term
+p.Leu24_Trp25insPheLys,1.026442796681614,1,4.521,-4.521,insertion,C-term
+p.Leu24_Trp25insPheMet,0.8653020767467414,1,5.748,-5.748,insertion,C-term
+p.Leu24_Trp25insPheSer,0.8463908816231827,2,5.267,-5.267,insertion,C-term
+p.Leu24_Trp25insPheThr,0.8801189715411541,2,5.536,-5.536,insertion,C-term
+p.Leu24_Trp25insPheTyr,0.5590287525825357,1,5.611,-5.611,insertion,C-term
+p.Leu24_Trp25insPheVal,0.8901188708318051,1,5.765,-5.765,insertion,C-term
+p.Leu24_Trp25insPro,0.9099277376210293,2,4.359,-4.359,insertion,C-term
+p.Leu24_Trp25insProAla,0.7030970929219899,2,4.349,-4.349,insertion,C-term
+p.Leu24_Trp25insProArg,0.9415304311972192,4,3.891,-3.891,insertion,C-term
+p.Leu24_Trp25insProAsn,0.7956944471974463,2,3.362,-3.362,insertion,C-term
+p.Leu24_Trp25insProGln,0.7967737300191792,1,3.402,-3.402,insertion,C-term
+p.Leu24_Trp25insProHis,0.6084733773629244,2,3.448,-3.448,insertion,C-term
+p.Leu24_Trp25insProIle,0.7223585642442016,1,4.684,-4.684,insertion,C-term
+p.Leu24_Trp25insProLeu,0.752446381577968,4,4.757,-4.757,insertion,C-term
+p.Leu24_Trp25insProLys,0.5336108988899846,1,3.266,-3.266,insertion,C-term
+p.Leu24_Trp25insProMet,0.5926083545316924,2,4.428,-4.428,insertion,C-term
+p.Leu24_Trp25insProPhe,0.5867970958766933,1,4.645,-4.645,insertion,C-term
+p.Leu24_Trp25insProPro,0.2310614752952327,3,3.589,-3.589,insertion,C-term
+p.Leu24_Trp25insProSer,0.619829371785283,4,3.876,-3.876,insertion,C-term
+p.Leu24_Trp25insProThr,0.43392752535041396,4,4.175,-4.175,insertion,C-term
+p.Leu24_Trp25insProTyr,0.6181132648420167,2,4.265,-4.265,insertion,C-term
+p.Leu24_Trp25insProVal,0.5747289554365224,1,4.448,-4.448,insertion,C-term
+p.Leu24_Trp25insSer,0.9470982518808405,3,4.559,-4.559,insertion,C-term
+p.Leu24_Trp25insSerAla,0.7234721377822212,2,4.678,-4.678,insertion,C-term
+p.Leu24_Trp25insSerArg,0.9123897151567296,2,4.226,-4.226,insertion,C-term
+p.Leu24_Trp25insSerAsp,0.8571791505572529,1,3.498,-3.498,insertion,C-term
+p.Leu24_Trp25insSerCys,1.0262442603726163,1,4.756,-4.756,insertion,C-term
+p.Leu24_Trp25insSerGln,1.1786679200747845,1,3.727,-3.727,insertion,C-term
+p.Leu24_Trp25insSerGlu,0.8077695669040382,1,3.59,-3.59,insertion,C-term
+p.Leu24_Trp25insSerGly,1.06883174560217,1,4.365,-4.365,insertion,C-term
+p.Leu24_Trp25insSerHis,1.1159737208156983,2,3.775,-3.775,insertion,C-term
+p.Leu24_Trp25insSerIle,0.5149617490926824,2,5.005,-5.005,insertion,C-term
+p.Leu24_Trp25insSerLeu,1.0265026037883718,2,5.076,-5.076,insertion,C-term
+p.Leu24_Trp25insSerLys,0.9811458996963239,3,3.587,-3.587,insertion,C-term
+p.Leu24_Trp25insSerMet,0.5758726018019088,1,4.756,-4.756,insertion,C-term
+p.Leu24_Trp25insSerPro,0.7084238167153566,5,3.92,-3.92,insertion,C-term
+p.Leu24_Trp25insSerSer,0.9273444943806819,3,4.211,-4.211,insertion,C-term
+p.Leu24_Trp25insSerThr,0.8968481294130799,4,4.508,-4.508,insertion,C-term
+p.Leu24_Trp25insSerTrp,1.0585364674464832,1,4.897,-4.897,insertion,C-term
+p.Leu24_Trp25insSerTyr,0.6043814220353456,1,4.597,-4.597,insertion,C-term
+p.Leu24_Trp25insSerVal,1.012902710679094,1,4.775,-4.775,insertion,C-term
+p.Leu24_Trp25insThr,0.966646847708621,2,4.806,-4.806,insertion,C-term
+p.Leu24_Trp25insThrAla,0.7908510660730651,3,5.096,-5.096,insertion,C-term
+p.Leu24_Trp25insThrArg,1.0295026581933944,4,4.656,-4.656,insertion,C-term
+p.Leu24_Trp25insThrAsn,0.5239426486341217,2,4.09,-4.09,insertion,C-term
+p.Leu24_Trp25insThrAsp,0.6796790409761162,1,3.893,-3.893,insertion,C-term
+p.Leu24_Trp25insThrGln,0.9308332468686136,1,4.134,-4.134,insertion,C-term
+p.Leu24_Trp25insThrGlu,0.8677502822329888,2,3.99,-3.99,insertion,C-term
+p.Leu24_Trp25insThrGly,1.0659402261617992,3,4.795,-4.795,insertion,C-term
+p.Leu24_Trp25insThrHis,0.8334570735997889,2,4.184,-4.184,insertion,C-term
+p.Leu24_Trp25insThrLeu,0.8322235337538318,3,5.476,-5.476,insertion,C-term
+p.Leu24_Trp25insThrLys,1.179178893217478,2,3.986,-3.986,insertion,C-term
+p.Leu24_Trp25insThrMet,0.9091308041341012,2,5.17,-5.17,insertion,C-term
+p.Leu24_Trp25insThrPhe,0.783733102140346,2,5.372,-5.372,insertion,C-term
+p.Leu24_Trp25insThrPro,0.7627431441263057,4,4.338,-4.338,insertion,C-term
+p.Leu24_Trp25insThrSer,0.9468851180612016,3,4.641,-4.641,insertion,C-term
+p.Leu24_Trp25insThrThr,0.9391045414049914,4,4.933,-4.933,insertion,C-term
+p.Leu24_Trp25insThrTrp,1.0950981850827053,1,5.304,-5.304,insertion,C-term
+p.Leu24_Trp25insThrTyr,1.09418805343554,1,5.018,-5.018,insertion,C-term
+p.Leu24_Trp25insThrVal,0.8962025729384241,1,5.188,-5.188,insertion,C-term
+p.Leu24_Trp25insTrpAla,1.2622881186683894,1,5.688,-5.688,insertion,C-term
+p.Leu24_Trp25insTrpArg,1.0969256463239094,1,5.294,-5.294,insertion,C-term
+p.Leu24_Trp25insTrpAsn,0.7953182257374948,1,4.639,-4.639,insertion,C-term
+p.Leu24_Trp25insTrpAsp,0.88771094472603,1,4.43,-4.43,insertion,C-term
+p.Leu24_Trp25insTrpCys,0.9177126023387732,1,5.755,-5.755,insertion,C-term
+p.Leu24_Trp25insTrpLeu,1.073367609270336,1,6.045,-6.045,insertion,C-term
+p.Leu24_Trp25insTrpMet,1.034586976807044,1,5.755,-5.755,insertion,C-term
+p.Leu24_Trp25insTrpPro,1.118687896268065,1,4.911,-4.911,insertion,C-term
+p.Leu24_Trp25insTrpThr,0.9543360991679632,2,5.543,-5.543,insertion,C-term
+p.Leu24_Trp25insTrpVal,0.8777461397337576,1,5.772,-5.772,insertion,C-term
+p.Leu24_Trp25insTyrArg,1.0514103635237615,2,4.873,-4.873,insertion,C-term
+p.Leu24_Trp25insTyrGlu,0.849619561409115,1,4.181,-4.181,insertion,C-term
+p.Leu24_Trp25insTyrIle,0.8004696725040591,1,5.605,-5.605,insertion,C-term
+p.Leu24_Trp25insTyrLeu,1.0403444053638071,1,5.672,-5.672,insertion,C-term
+p.Leu24_Trp25insTyrPro,1.0412700194872297,2,4.542,-4.542,insertion,C-term
+p.Leu24_Trp25insTyrSer,1.053994159670064,1,4.857,-4.857,insertion,C-term
+p.Leu24_Trp25insTyrThr,0.7264537694694078,1,5.144,-5.144,insertion,C-term
+p.Leu24_Trp25insTyrTrp,1.1512873648112691,1,5.503,-5.503,insertion,C-term
+p.Leu24_Trp25insTyrTyr,1.0392296660854523,1,5.226,-5.226,insertion,C-term
+p.Leu24_Trp25insTyrVal,0.8722516325923125,1,5.39,-5.39,insertion,C-term
+p.Leu24_Trp25insVal,1.112382053095445,1,5.004,-5.004,insertion,C-term
+p.Leu24_Trp25insValAsn,1.153222687447685,1,4.378,-4.378,insertion,C-term
+p.Leu24_Trp25insValAsp,0.9228562768007466,1,4.173,-4.173,insertion,C-term
+p.Leu24_Trp25insValGln,1.0203563851583144,1,4.425,-4.425,insertion,C-term
+p.Leu24_Trp25insValGly,0.9910413881928821,2,5.119,-5.119,insertion,C-term
+p.Leu24_Trp25insValHis,1.101147739498163,1,4.478,-4.478,insertion,C-term
+p.Leu24_Trp25insValLeu,0.9897438737099148,1,5.768,-5.768,insertion,C-term
+p.Leu24_Trp25insValPhe,1.017538734865977,1,5.667,-5.667,insertion,C-term
+p.Leu24_Trp25insValPro,0.6475834047998884,2,4.642,-4.642,insertion,C-term
+p.Leu24_Trp25insValThr,0.989897707125463,2,5.249,-5.249,insertion,C-term
+p.Leu2Ala,1.0976636072065313,3,4.127,-4.127,substitution,N-term
+"p.Leu2Ala, p.Thr3Ala",1.2849154685515225,4,4.254,-4.254,substitution,N-term
+"p.Leu2Ala, p.Thr3Arg",1.221806347570923,3,4.026,-4.026,substitution,N-term
+"p.Leu2Ala, p.Thr3Cys",0.9456427407132832,2,4.321,-4.321,substitution,N-term
+"p.Leu2Ala, p.Thr3Gln",1.230801594296823,1,3.298,-3.298,substitution,N-term
+"p.Leu2Ala, p.Thr3Glu",0.812281352748105,1,3.136,-3.136,substitution,N-term
+"p.Leu2Ala, p.Thr3Gly",1.003325167681943,1,3.861,-3.861,substitution,N-term
+"p.Leu2Ala, p.Thr3His",1.2879346236611633,1,3.289,-3.289,substitution,N-term
+"p.Leu2Ala, p.Thr3Ile",0.985985275178973,1,4.582,-4.582,substitution,N-term
+"p.Leu2Ala, p.Thr3Leu",1.052609776618374,4,4.748,-4.748,substitution,N-term
+"p.Leu2Ala, p.Thr3Lys",1.1572862246930353,2,3.356,-3.356,substitution,N-term
+"p.Leu2Ala, p.Thr3Met",1.1674326779991033,2,4.322,-4.322,substitution,N-term
+"p.Leu2Ala, p.Thr3Phe",1.0713413555996691,2,4.612,-4.612,substitution,N-term
+"p.Leu2Ala, p.Thr3Pro",1.1453406682842986,1,3.456,-3.456,substitution,N-term
+"p.Leu2Ala, p.Thr3Ser",1.1591731150670004,2,3.717,-3.717,substitution,N-term
+"p.Leu2Ala, p.Thr3Tyr",1.24231986352658,1,4.428,-4.428,substitution,N-term
+"p.Leu2Ala, p.Thr3Val",1.1774183724966256,1,4.327,-4.327,substitution,N-term
+p.Leu2Arg,1.2180043593776257,5,3.972,-3.972,substitution,N-term
+"p.Leu2Arg, p.Thr3Ala",1.2133057963914782,3,4.098,-4.098,substitution,N-term
+"p.Leu2Arg, p.Thr3Arg",1.1802558572287198,4,3.872,-3.872,substitution,N-term
+"p.Leu2Arg, p.Thr3Asn",1.2185593617686714,2,3.078,-3.078,substitution,N-term
+"p.Leu2Arg, p.Thr3Asp",1.2083205154510333,2,3.063,-3.063,substitution,N-term
+"p.Leu2Arg, p.Thr3Cys",1.0269908197874171,2,4.165,-4.165,substitution,N-term
+"p.Leu2Arg, p.Thr3Gln",1.219990559459721,1,3.148,-3.148,substitution,N-term
+"p.Leu2Arg, p.Thr3Glu",1.2432982515987243,1,2.987,-2.987,substitution,N-term
+"p.Leu2Arg, p.Thr3Gly",1.354822455223263,3,3.707,-3.707,substitution,N-term
+"p.Leu2Arg, p.Thr3His",1.1175308366303716,1,3.139,-3.139,substitution,N-term
+"p.Leu2Arg, p.Thr3Ile",1.2433747781205335,2,4.424,-4.424,substitution,N-term
+"p.Leu2Arg, p.Thr3Leu",1.1861806502652636,7,4.589,-4.589,substitution,N-term
+"p.Leu2Arg, p.Thr3Lys",1.3390154238183445,1,3.205,-3.205,substitution,N-term
+"p.Leu2Arg, p.Thr3Met",1.2908146966248673,1,4.165,-4.165,substitution,N-term
+"p.Leu2Arg, p.Thr3Phe",1.2307712479989326,1,4.454,-4.454,substitution,N-term
+"p.Leu2Arg, p.Thr3Pro",0.5360252387060067,2,3.305,-3.305,substitution,N-term
+"p.Leu2Arg, p.Thr3Ser",1.1471856660598798,7,3.565,-3.565,substitution,N-term
+"p.Leu2Arg, p.Thr3Trp",1.2610989330246674,2,4.585,-4.585,substitution,N-term
+"p.Leu2Arg, p.Thr3Tyr",1.350584593494832,1,4.271,-4.271,substitution,N-term
+"p.Leu2Arg, p.Thr3Val",1.1550478768702204,6,4.171,-4.171,substitution,N-term
+p.Leu2Asn,1.0724247975871926,1,3.1,-3.1,substitution,N-term
+"p.Leu2Asn, p.Thr3Ala",1.064053645402901,1,3.222,-3.222,substitution,N-term
+"p.Leu2Asn, p.Thr3Arg",1.2443000334267627,2,3.002,-3.002,substitution,N-term
+"p.Leu2Asn, p.Thr3Asn",1.2203301243766855,1,2.231,-2.231,substitution,N-term
+"p.Leu2Asn, p.Thr3Cys",0.9786013240204452,1,3.287,-3.287,substitution,N-term
+"p.Leu2Asn, p.Thr3Gln",1.0927617662504276,1,2.3,-2.3,substitution,N-term
+"p.Leu2Asn, p.Thr3Glu",1.0940653966292455,1,2.143,-2.143,substitution,N-term
+"p.Leu2Asn, p.Thr3Gly",1.1570363259863439,2,2.843,-2.843,substitution,N-term
+"p.Leu2Asn, p.Thr3His",0.9875590226524416,1,2.291,-2.291,substitution,N-term
+"p.Leu2Asn, p.Thr3Ile",0.915237945988403,1,3.539,-3.539,substitution,N-term
+"p.Leu2Asn, p.Thr3Leu",1.0746617521060744,2,3.701,-3.701,substitution,N-term
+"p.Leu2Asn, p.Thr3Lys",1.46657186299806,1,2.356,-2.356,substitution,N-term
+"p.Leu2Asn, p.Thr3Phe",1.240893545304553,1,3.568,-3.568,substitution,N-term
+"p.Leu2Asn, p.Thr3Pro",0.9054910794833388,1,2.452,-2.452,substitution,N-term
+"p.Leu2Asn, p.Thr3Ser",1.1120961601375596,2,2.704,-2.704,substitution,N-term
+"p.Leu2Asn, p.Thr3Trp",1.2589794709837867,1,3.697,-3.697,substitution,N-term
+"p.Leu2Asn, p.Thr3Tyr",1.0534323551266491,1,3.39,-3.39,substitution,N-term
+"p.Leu2Asn, p.Thr3Val",0.9754300213713898,2,3.293,-3.293,substitution,N-term
+p.Leu2Asp,1.0486269000707986,1,3.151,-3.151,substitution,N-term
+"p.Leu2Asp, p.Thr3Arg",1.2973396568993079,2,3.053,-3.053,substitution,N-term
+"p.Leu2Asp, p.Thr3Asp",1.0894183230837442,1,2.267,-2.267,substitution,N-term
+"p.Leu2Asp, p.Thr3Gln",1.136408833076954,1,2.35,-2.35,substitution,N-term
+"p.Leu2Asp, p.Thr3Glu",0.9651782893578036,1,2.193,-2.193,substitution,N-term
+"p.Leu2Asp, p.Thr3Gly",1.1265206611115584,1,2.894,-2.894,substitution,N-term
+"p.Leu2Asp, p.Thr3Leu",1.0362873634738219,2,3.753,-3.753,substitution,N-term
+"p.Leu2Asp, p.Thr3Phe",1.0481148443475024,1,3.62,-3.62,substitution,N-term
+"p.Leu2Asp, p.Thr3Ser",0.984495819813089,1,2.755,-2.755,substitution,N-term
+"p.Leu2Asp, p.Thr3Val",0.9437717426116529,2,3.344,-3.344,substitution,N-term
+p.Leu2Cys,0.8968274873693005,1,4.189,-4.189,substitution,N-term
+"p.Leu2Cys, p.Thr3Ala",1.113606597413296,1,4.316,-4.316,substitution,N-term
+"p.Leu2Cys, p.Thr3Arg",1.1502937899090426,2,4.087,-4.087,substitution,N-term
+"p.Leu2Cys, p.Thr3Asp",1.083711292261091,1,3.272,-3.272,substitution,N-term
+"p.Leu2Cys, p.Thr3Cys",0.8880939546936069,1,4.383,-4.383,substitution,N-term
+"p.Leu2Cys, p.Thr3Glu",1.0576920593003,1,3.195,-3.195,substitution,N-term
+"p.Leu2Cys, p.Thr3Gly",1.1343638641365865,2,3.922,-3.922,substitution,N-term
+"p.Leu2Cys, p.Thr3Ile",0.8628216838364832,1,4.645,-4.645,substitution,N-term
+"p.Leu2Cys, p.Thr3Leu",0.9076669612301091,3,4.811,-4.811,substitution,N-term
+"p.Leu2Cys, p.Thr3Lys",1.1571737076971156,1,3.415,-3.415,substitution,N-term
+"p.Leu2Cys, p.Thr3Met",0.7387229672306335,1,4.384,-4.384,substitution,N-term
+"p.Leu2Cys, p.Thr3Phe",1.0911432376359689,1,4.675,-4.675,substitution,N-term
+"p.Leu2Cys, p.Thr3Pro",0.8660639314019614,1,3.516,-3.516,substitution,N-term
+"p.Leu2Cys, p.Thr3Ser",0.9966338327992466,3,3.778,-3.778,substitution,N-term
+"p.Leu2Cys, p.Thr3Trp",1.2023596037330584,1,4.807,-4.807,substitution,N-term
+"p.Leu2Cys, p.Thr3Tyr",1.0468122057391522,1,4.491,-4.491,substitution,N-term
+"p.Leu2Cys, p.Thr3Val",1.1002817094662363,2,4.389,-4.389,substitution,N-term
+p.Leu2Gln,1.0003294765399926,1,3.184,-3.184,substitution,N-term
+"p.Leu2Gln, p.Thr3Arg",1.2548275745615107,1,3.086,-3.086,substitution,N-term
+"p.Leu2Gln, p.Thr3Asp",1.1908989183314636,1,2.3,-2.3,substitution,N-term
+"p.Leu2Gln, p.Thr3Glu",1.2347200314001423,1,2.225,-2.225,substitution,N-term
+"p.Leu2Gln, p.Thr3Gly",1.2609354207828132,1,2.927,-2.927,substitution,N-term
+"p.Leu2Gln, p.Thr3Met",1.1762616060659912,1,3.372,-3.372,substitution,N-term
+"p.Leu2Gln, p.Thr3Phe",0.8388520975639369,1,3.654,-3.654,substitution,N-term
+"p.Leu2Gln, p.Thr3Pro",1.249493222112168,1,2.535,-2.535,substitution,N-term
+"p.Leu2Gln, p.Thr3Ser",1.0453792424735726,1,2.788,-2.788,substitution,N-term
+"p.Leu2Gln, p.Thr3Trp",1.1428275379589423,1,3.783,-3.783,substitution,N-term
+p.Leu2Glu,0.9997367090080588,1,3.007,-3.007,substitution,N-term
+"p.Leu2Glu, p.Thr3Ala",0.9105621949970804,2,3.129,-3.129,substitution,N-term
+"p.Leu2Glu, p.Thr3Arg",1.2860419594361066,1,2.91,-2.91,substitution,N-term
+"p.Leu2Glu, p.Thr3Asn",0.973577121252066,1,2.141,-2.141,substitution,N-term
+"p.Leu2Glu, p.Thr3Gln",1.0902401422492176,1,2.21,-2.21,substitution,N-term
+"p.Leu2Glu, p.Thr3Glu",1.294658481728953,1,2.053,-2.053,substitution,N-term
+"p.Leu2Glu, p.Thr3Gly",1.2004545045152286,1,2.751,-2.751,substitution,N-term
+"p.Leu2Glu, p.Thr3His",1.1131947241431863,1,2.201,-2.201,substitution,N-term
+"p.Leu2Glu, p.Thr3Ile",1.0711116049789084,1,3.446,-3.446,substitution,N-term
+"p.Leu2Glu, p.Thr3Leu",1.199645223272493,2,3.607,-3.607,substitution,N-term
+"p.Leu2Glu, p.Thr3Lys",1.077480930640209,1,2.265,-2.265,substitution,N-term
+"p.Leu2Glu, p.Thr3Met",1.0245485705455388,1,3.194,-3.194,substitution,N-term
+"p.Leu2Glu, p.Thr3Phe",0.9825625162525792,1,3.475,-3.475,substitution,N-term
+"p.Leu2Glu, p.Thr3Pro",1.189244918819609,1,2.362,-2.362,substitution,N-term
+"p.Leu2Glu, p.Thr3Ser",0.7827911293575083,1,2.613,-2.613,substitution,N-term
+"p.Leu2Glu, p.Thr3Trp",1.2551271452601518,1,3.603,-3.603,substitution,N-term
+"p.Leu2Glu, p.Thr3Tyr",1.3406248840076684,1,3.297,-3.297,substitution,N-term
+"p.Leu2Glu, p.Thr3Val",1.003207728936564,1,3.2,-3.2,substitution,N-term
+p.Leu2Gly,1.088117646634678,4,3.71,-3.71,substitution,N-term
+"p.Leu2Gly, p.Thr3Ala",0.9634515581593256,1,3.834,-3.834,substitution,N-term
+"p.Leu2Gly, p.Thr3Arg",1.0228905293851887,3,3.61,-3.61,substitution,N-term
+"p.Leu2Gly, p.Thr3Asn",0.9866374217163044,2,2.824,-2.824,substitution,N-term
+"p.Leu2Gly, p.Thr3Asp",1.3161528462399763,1,2.81,-2.81,substitution,N-term
+"p.Leu2Gly, p.Thr3Cys",0.9811174408128946,1,3.901,-3.901,substitution,N-term
+"p.Leu2Gly, p.Thr3Gln",1.1992295411439209,1,2.894,-2.894,substitution,N-term
+"p.Leu2Gly, p.Thr3Glu",1.2059993402991902,2,2.734,-2.734,substitution,N-term
+"p.Leu2Gly, p.Thr3Gly",1.0742648181011951,2,3.448,-3.448,substitution,N-term
+"p.Leu2Gly, p.Thr3His",1.1571724249486097,2,2.884,-2.884,substitution,N-term
+"p.Leu2Gly, p.Thr3Ile",1.0448452336360758,1,4.157,-4.157,substitution,N-term
+"p.Leu2Gly, p.Thr3Leu",1.0743818477959128,4,4.321,-4.321,substitution,N-term
+"p.Leu2Gly, p.Thr3Lys",1.371292481353154,1,2.951,-2.951,substitution,N-term
+"p.Leu2Gly, p.Thr3Met",1.1500220887347221,2,3.901,-3.901,substitution,N-term
+"p.Leu2Gly, p.Thr3Phe",0.7451007160938833,2,4.187,-4.187,substitution,N-term
+"p.Leu2Gly, p.Thr3Pro",1.2191170225999435,2,3.049,-3.049,substitution,N-term
+"p.Leu2Gly, p.Thr3Ser",1.1668574311718114,4,3.306,-3.306,substitution,N-term
+"p.Leu2Gly, p.Thr3Trp",1.010937265961835,1,4.317,-4.317,substitution,N-term
+"p.Leu2Gly, p.Thr3Tyr",1.3268670523761918,2,4.006,-4.006,substitution,N-term
+"p.Leu2Gly, p.Thr3Val",1.1762888259669506,3,3.906,-3.906,substitution,N-term
+p.Leu2His,1.2398045806739701,2,3.15,-3.15,substitution,N-term
+"p.Leu2His, p.Thr3Ala",1.2547411190636033,1,3.273,-3.273,substitution,N-term
+"p.Leu2His, p.Thr3Arg",1.3120701466925864,1,3.052,-3.052,substitution,N-term
+"p.Leu2His, p.Thr3Gly",1.1603475037271107,1,2.893,-2.893,substitution,N-term
+"p.Leu2His, p.Thr3Ile",1.112089871074568,1,3.59,-3.59,substitution,N-term
+"p.Leu2His, p.Thr3Leu",1.1828477264782329,1,3.752,-3.752,substitution,N-term
+"p.Leu2His, p.Thr3Met",1.2710709704473668,1,3.338,-3.338,substitution,N-term
+"p.Leu2His, p.Thr3Phe",1.1156162911404512,1,3.619,-3.619,substitution,N-term
+"p.Leu2His, p.Thr3Ser",1.2090555128249845,1,2.754,-2.754,substitution,N-term
+"p.Leu2His, p.Thr3Trp",1.107877354827376,1,3.748,-3.748,substitution,N-term
+"p.Leu2His, p.Thr3Tyr",1.2606382517831582,1,3.441,-3.441,substitution,N-term
+"p.Leu2His, p.Thr3Val",1.2178392540607397,1,3.343,-3.343,substitution,N-term
+p.Leu2Ile,1.0816346053628068,2,4.439,-4.439,substitution,N-term
+"p.Leu2Ile, p.Thr3Ala",1.0061357145716623,2,4.568,-4.568,substitution,N-term
+"p.Leu2Ile, p.Thr3Arg",1.1689519721723907,3,4.337,-4.337,substitution,N-term
+"p.Leu2Ile, p.Thr3Asn",1.1737867805905575,1,3.528,-3.528,substitution,N-term
+"p.Leu2Ile, p.Thr3Asp",1.027757552888588,1,3.513,-3.513,substitution,N-term
+"p.Leu2Ile, p.Thr3Cys",0.7650093808445689,1,4.636,-4.636,substitution,N-term
+"p.Leu2Ile, p.Thr3Glu",1.1141708483875965,1,3.435,-3.435,substitution,N-term
+"p.Leu2Ile, p.Thr3Gly",1.1989394366768042,2,4.169,-4.169,substitution,N-term
+"p.Leu2Ile, p.Thr3Ile",1.048399145512414,1,4.9,-4.9,substitution,N-term
+"p.Leu2Ile, p.Thr3Leu",1.0933508731987018,2,5.069,-5.069,substitution,N-term
+"p.Leu2Ile, p.Thr3Lys",1.2063395334335156,1,3.658,-3.658,substitution,N-term
+"p.Leu2Ile, p.Thr3Met",0.9236147297997508,1,4.636,-4.636,substitution,N-term
+"p.Leu2Ile, p.Thr3Phe",1.1659096518073042,1,4.931,-4.931,substitution,N-term
+"p.Leu2Ile, p.Thr3Ser",1.1724294683763363,2,4.024,-4.024,substitution,N-term
+"p.Leu2Ile, p.Thr3Trp",1.3719503313046573,1,5.065,-5.065,substitution,N-term
+"p.Leu2Ile, p.Thr3Tyr",1.1079334080212997,1,4.745,-4.745,substitution,N-term
+"p.Leu2Ile, p.Thr3Val",1.0366486350051765,2,4.642,-4.642,substitution,N-term
+p.Leu2Lys,1.2513619308735042,1,3.314,-3.314,substitution,N-term
+"p.Leu2Lys, p.Thr3Arg",1.3582447031857716,1,3.216,-3.216,substitution,N-term
+"p.Leu2Lys, p.Thr3Asp",1.2543492358138986,1,2.426,-2.426,substitution,N-term
+"p.Leu2Lys, p.Thr3Cys",1.1656411428694644,1,3.502,-3.502,substitution,N-term
+"p.Leu2Lys, p.Thr3Gln",1.186626225974056,1,2.509,-2.509,substitution,N-term
+"p.Leu2Lys, p.Thr3Glu",1.275574533120109,1,2.351,-2.351,substitution,N-term
+"p.Leu2Lys, p.Thr3Gly",1.405554063101772,2,3.055,-3.055,substitution,N-term
+"p.Leu2Lys, p.Thr3His",1.2882096139160666,1,2.5,-2.5,substitution,N-term
+"p.Leu2Lys, p.Thr3Ile",0.8325653791310107,1,3.756,-3.756,substitution,N-term
+"p.Leu2Lys, p.Thr3Leu",1.1444931247907464,2,3.918,-3.918,substitution,N-term
+"p.Leu2Lys, p.Thr3Met",0.9830188306901992,1,3.503,-3.503,substitution,N-term
+"p.Leu2Lys, p.Thr3Phe",1.1433737531785937,1,3.785,-3.785,substitution,N-term
+"p.Leu2Lys, p.Thr3Pro",1.3622540714514482,1,2.662,-2.662,substitution,N-term
+"p.Leu2Lys, p.Thr3Ser",1.1650843486893119,3,2.916,-2.916,substitution,N-term
+"p.Leu2Lys, p.Thr3Trp",1.2247105654132793,1,3.914,-3.914,substitution,N-term
+"p.Leu2Lys, p.Thr3Tyr",1.206582398191493,1,3.606,-3.606,substitution,N-term
+"p.Leu2Lys, p.Thr3Val",1.1815229727082082,2,3.508,-3.508,substitution,N-term
+p.Leu2Met,1.1052960328943067,2,4.189,-4.189,substitution,N-term
+"p.Leu2Met, p.Thr3Ala",1.002902740350684,1,4.316,-4.316,substitution,N-term
+"p.Leu2Met, p.Thr3Arg",1.2252802210075717,2,4.087,-4.087,substitution,N-term
+"p.Leu2Met, p.Thr3Asn",0.8709705994048933,1,3.287,-3.287,substitution,N-term
+"p.Leu2Met, p.Thr3Cys",0.936107502487027,1,4.383,-4.383,substitution,N-term
+"p.Leu2Met, p.Thr3Gln",1.0431163709942626,1,3.358,-3.358,substitution,N-term
+"p.Leu2Met, p.Thr3Glu",0.9107471565175872,1,3.195,-3.195,substitution,N-term
+"p.Leu2Met, p.Thr3Gly",1.3014047982640025,2,3.922,-3.922,substitution,N-term
+"p.Leu2Met, p.Thr3Ile",1.1135671459739631,1,4.645,-4.645,substitution,N-term
+"p.Leu2Met, p.Thr3Leu",0.9713156713633763,2,4.811,-4.811,substitution,N-term
+"p.Leu2Met, p.Thr3Lys",1.3447190618554097,1,3.415,-3.415,substitution,N-term
+"p.Leu2Met, p.Thr3Phe",1.067523315163292,1,4.675,-4.675,substitution,N-term
+"p.Leu2Met, p.Thr3Pro",1.2825431955701931,2,3.516,-3.516,substitution,N-term
+"p.Leu2Met, p.Thr3Ser",1.1414623748210768,2,3.778,-3.778,substitution,N-term
+"p.Leu2Met, p.Thr3Trp",1.1869446678437807,1,4.807,-4.807,substitution,N-term
+"p.Leu2Met, p.Thr3Val",0.9409716211171011,2,4.389,-4.389,substitution,N-term
+p.Leu2Phe,0.9115110676495033,2,4.507,-4.507,substitution,N-term
+"p.Leu2Phe, p.Thr3Ala",1.1157160529486598,2,4.635,-4.635,substitution,N-term
+"p.Leu2Phe, p.Thr3Arg",1.1318413293427878,2,4.404,-4.404,substitution,N-term
+"p.Leu2Phe, p.Thr3Asn",1.196903671612036,1,3.592,-3.592,substitution,N-term
+"p.Leu2Phe, p.Thr3Asp",1.1121896933136564,1,3.578,-3.578,substitution,N-term
+"p.Leu2Phe, p.Thr3Cys",1.0904332854140888,1,4.704,-4.704,substitution,N-term
+"p.Leu2Phe, p.Thr3Gln",1.083471944871084,1,3.664,-3.664,substitution,N-term
+"p.Leu2Phe, p.Thr3Glu",1.0962634514654788,1,3.499,-3.499,substitution,N-term
+"p.Leu2Phe, p.Thr3Gly",1.1987424737838783,1,4.236,-4.236,substitution,N-term
+"p.Leu2Phe, p.Thr3His",1.023546437520917,1,3.654,-3.654,substitution,N-term
+"p.Leu2Phe, p.Thr3Ile",1.1548953624385994,1,4.969,-4.969,substitution,N-term
+"p.Leu2Phe, p.Thr3Leu",1.0176192773838448,3,5.138,-5.138,substitution,N-term
+"p.Leu2Phe, p.Thr3Lys",0.8387578835581577,1,3.723,-3.723,substitution,N-term
+"p.Leu2Phe, p.Thr3Met",0.8328097653240106,1,4.704,-4.704,substitution,N-term
+"p.Leu2Phe, p.Thr3Phe",1.1236636608764647,1,4.999,-4.999,substitution,N-term
+"p.Leu2Phe, p.Thr3Ser",1.149854609831428,2,4.09,-4.09,substitution,N-term
+"p.Leu2Phe, p.Thr3Trp",1.2760053595600869,1,5.134,-5.134,substitution,N-term
+"p.Leu2Phe, p.Thr3Tyr",0.9739539566914516,1,4.813,-4.813,substitution,N-term
+"p.Leu2Phe, p.Thr3Val",1.0897120301383634,2,4.71,-4.71,substitution,N-term
+p.Leu2Pro,1.145000569632522,2,3.33,-3.33,substitution,N-term
+"p.Leu2Pro, p.Thr3Ala",1.0071012463622164,1,3.453,-3.453,substitution,N-term
+"p.Leu2Pro, p.Thr3Arg",1.3635181528539548,2,3.232,-3.232,substitution,N-term
+"p.Leu2Pro, p.Thr3Asn",1.498016728444491,1,2.455,-2.455,substitution,N-term
+"p.Leu2Pro, p.Thr3Cys",1.1487563038610247,2,3.519,-3.519,substitution,N-term
+"p.Leu2Pro, p.Thr3Glu",1.2899192016201058,1,2.366,-2.366,substitution,N-term
+"p.Leu2Pro, p.Thr3Gly",1.3973116904796947,2,3.071,-3.071,substitution,N-term
+"p.Leu2Pro, p.Thr3His",1.3155188880635358,1,2.515,-2.515,substitution,N-term
+"p.Leu2Pro, p.Thr3Ile",1.2461128426623471,2,3.772,-3.772,substitution,N-term
+"p.Leu2Pro, p.Thr3Leu",1.176218051258401,4,3.934,-3.934,substitution,N-term
+"p.Leu2Pro, p.Thr3Lys",1.2944397983762417,1,2.58,-2.58,substitution,N-term
+"p.Leu2Pro, p.Thr3Phe",1.3135174490255834,1,3.801,-3.801,substitution,N-term
+"p.Leu2Pro, p.Thr3Pro",1.1943919928337936,1,2.678,-2.678,substitution,N-term
+"p.Leu2Pro, p.Thr3Ser",1.2065822093159388,2,2.932,-2.932,substitution,N-term
+"p.Leu2Pro, p.Thr3Trp",1.037466397146631,2,3.931,-3.931,substitution,N-term
+"p.Leu2Pro, p.Thr3Val",1.2068781214180888,3,3.524,-3.524,substitution,N-term
+p.Leu2Ser,1.1563253516173757,5,3.576,-3.576,substitution,N-term
+"p.Leu2Ser, p.Thr3Ala",1.050612359119711,4,3.7,-3.7,substitution,N-term
+"p.Leu2Ser, p.Thr3Arg",1.1896406820544376,5,3.477,-3.477,substitution,N-term
+"p.Leu2Ser, p.Thr3Asn",1.2641332711434317,1,2.695,-2.695,substitution,N-term
+"p.Leu2Ser, p.Thr3Asp",1.2109840791597488,2,2.68,-2.68,substitution,N-term
+"p.Leu2Ser, p.Thr3Cys",0.8442258849175259,2,3.766,-3.766,substitution,N-term
+"p.Leu2Ser, p.Thr3Gln",1.253337315179578,1,2.764,-2.764,substitution,N-term
+"p.Leu2Ser, p.Thr3Glu",0.8468709704169691,2,2.605,-2.605,substitution,N-term
+"p.Leu2Ser, p.Thr3Gly",1.1496650392465015,5,3.315,-3.315,substitution,N-term
+"p.Leu2Ser, p.Thr3His",1.0925578321924656,2,2.755,-2.755,substitution,N-term
+"p.Leu2Ser, p.Thr3Ile",1.0862123932153998,3,4.022,-4.022,substitution,N-term
+"p.Leu2Ser, p.Thr3Leu",0.84994816875846,5,4.185,-4.185,substitution,N-term
+"p.Leu2Ser, p.Thr3Lys",1.190102052826093,3,2.821,-2.821,substitution,N-term
+"p.Leu2Ser, p.Thr3Met",1.0339052246690208,3,3.766,-3.766,substitution,N-term
+"p.Leu2Ser, p.Thr3Phe",1.1282779056498744,2,4.051,-4.051,substitution,N-term
+"p.Leu2Ser, p.Thr3Pro",1.0852078712335975,2,2.919,-2.919,substitution,N-term
+"p.Leu2Ser, p.Thr3Ser",1.1950900260165727,3,3.175,-3.175,substitution,N-term
+"p.Leu2Ser, p.Thr3Trp",1.1973490603061234,2,4.181,-4.181,substitution,N-term
+"p.Leu2Ser, p.Thr3Tyr",1.1448061935768026,3,3.871,-3.871,substitution,N-term
+"p.Leu2Ser, p.Thr3Val",1.0753189027733332,5,3.772,-3.772,substitution,N-term
+p.Leu2Thr,1.0561080704670414,3,4.023,-4.023,substitution,N-term
+"p.Leu2Thr, p.Thr3Ala",1.1134403059025035,4,4.149,-4.149,substitution,N-term
+"p.Leu2Thr, p.Thr3Arg",1.166851168991773,3,3.922,-3.922,substitution,N-term
+"p.Leu2Thr, p.Thr3Asn",1.1920670060021452,1,3.127,-3.127,substitution,N-term
+"p.Leu2Thr, p.Thr3Asp",0.994267829082297,2,3.113,-3.113,substitution,N-term
+"p.Leu2Thr, p.Thr3Cys",1.0447853008602086,2,4.216,-4.216,substitution,N-term
+"p.Leu2Thr, p.Thr3Gln",1.1807152086059671,1,3.198,-3.198,substitution,N-term
+"p.Leu2Thr, p.Thr3Glu",0.7801216509907412,1,3.036,-3.036,substitution,N-term
+"p.Leu2Thr, p.Thr3Gly",1.0913417942678394,3,3.758,-3.758,substitution,N-term
+"p.Leu2Thr, p.Thr3His",1.2007484127870778,1,3.188,-3.188,substitution,N-term
+"p.Leu2Thr, p.Thr3Ile",0.9576409999736912,1,4.476,-4.476,substitution,N-term
+"p.Leu2Thr, p.Thr3Leu",0.8757899719503367,4,4.642,-4.642,substitution,N-term
+"p.Leu2Thr, p.Thr3Met",1.095869887995869,1,4.217,-4.217,substitution,N-term
+"p.Leu2Thr, p.Thr3Phe",1.3665896550956729,1,4.506,-4.506,substitution,N-term
+"p.Leu2Thr, p.Thr3Pro",1.3659468256659875,2,3.355,-3.355,substitution,N-term
+"p.Leu2Thr, p.Thr3Ser",0.7235067046410425,3,3.615,-3.615,substitution,N-term
+"p.Leu2Thr, p.Thr3Trp",1.170464110507403,2,4.638,-4.638,substitution,N-term
+"p.Leu2Thr, p.Thr3Tyr",0.5143739961425811,1,4.323,-4.323,substitution,N-term
+"p.Leu2Thr, p.Thr3Val",1.0873477380636107,4,4.222,-4.222,substitution,N-term
+p.Leu2Trp,0.8114815602227975,2,4.692,-4.692,substitution,N-term
+"p.Leu2Trp, p.Thr3Ala",1.1014341881582226,1,4.822,-4.822,substitution,N-term
+"p.Leu2Trp, p.Thr3Arg",1.2070637806008369,1,4.588,-4.588,substitution,N-term
+"p.Leu2Trp, p.Thr3Asn",1.2026936991569404,1,3.77,-3.77,substitution,N-term
+"p.Leu2Trp, p.Thr3Asp",0.984176498665439,1,3.755,-3.755,substitution,N-term
+"p.Leu2Trp, p.Thr3Cys",1.1365147828757318,1,4.891,-4.891,substitution,N-term
+"p.Leu2Trp, p.Thr3Glu",1.162331382108468,1,3.676,-3.676,substitution,N-term
+"p.Leu2Trp, p.Thr3Gly",0.4483108682996369,1,4.418,-4.418,substitution,N-term
+"p.Leu2Trp, p.Thr3His",0.9385357833978344,1,3.832,-3.832,substitution,N-term
+"p.Leu2Trp, p.Thr3Ile",1.0808213775048512,1,5.159,-5.159,substitution,N-term
+"p.Leu2Trp, p.Thr3Leu",1.1593781933928649,3,5.329,-5.329,substitution,N-term
+"p.Leu2Trp, p.Thr3Lys",1.1288185244866624,1,3.901,-3.901,substitution,N-term
+"p.Leu2Trp, p.Thr3Phe",1.189511810416897,1,5.189,-5.189,substitution,N-term
+"p.Leu2Trp, p.Thr3Ser",1.2612385183329569,1,4.271,-4.271,substitution,N-term
+"p.Leu2Trp, p.Thr3Trp",1.0891484428312035,1,5.325,-5.325,substitution,N-term
+"p.Leu2Trp, p.Thr3Tyr",1.1269662160874525,1,5.001,-5.001,substitution,N-term
+"p.Leu2Trp, p.Thr3Val",1.0705611113216253,2,4.897,-4.897,substitution,N-term
+p.Leu2Tyr,0.9913631277548898,1,4.393,-4.393,substitution,N-term
+"p.Leu2Tyr, p.Thr3Ala",1.3425131783864117,1,4.521,-4.521,substitution,N-term
+"p.Leu2Tyr, p.Thr3Arg",1.200406710800856,2,4.29,-4.29,substitution,N-term
+"p.Leu2Tyr, p.Thr3Asn",1.1703051754582838,1,3.483,-3.483,substitution,N-term
+"p.Leu2Tyr, p.Thr3Asp",0.9153264695136436,1,3.468,-3.468,substitution,N-term
+"p.Leu2Tyr, p.Thr3Cys",1.0117257460402245,1,4.589,-4.589,substitution,N-term
+"p.Leu2Tyr, p.Thr3Gly",1.1956129756694547,2,4.123,-4.123,substitution,N-term
+"p.Leu2Tyr, p.Thr3His",1.2189138052631745,1,3.545,-3.545,substitution,N-term
+"p.Leu2Tyr, p.Thr3Ile",1.1015380693241348,1,4.853,-4.853,substitution,N-term
+"p.Leu2Tyr, p.Thr3Leu",0.9557921273087897,2,5.021,-5.021,substitution,N-term
+"p.Leu2Tyr, p.Thr3Lys",1.15848761037951,1,3.613,-3.613,substitution,N-term
+"p.Leu2Tyr, p.Thr3Met",0.9097880503116234,1,4.589,-4.589,substitution,N-term
+"p.Leu2Tyr, p.Thr3Phe",1.1808209390550328,1,4.883,-4.883,substitution,N-term
+"p.Leu2Tyr, p.Thr3Pro",1.078567218839356,2,3.714,-3.714,substitution,N-term
+"p.Leu2Tyr, p.Thr3Ser",0.7625006089206163,3,3.978,-3.978,substitution,N-term
+"p.Leu2Tyr, p.Thr3Trp",1.2312348496390482,1,5.017,-5.017,substitution,N-term
+"p.Leu2Tyr, p.Thr3Tyr",1.1773742746188578,1,4.697,-4.697,substitution,N-term
+"p.Leu2Tyr, p.Thr3Val",0.8322045761333602,2,4.595,-4.595,substitution,N-term
+p.Leu2Val,1.1067850481946948,4,4.192,-4.192,substitution,N-term
+"p.Leu2Val, p.Thr3Ala",1.105902733438946,4,4.319,-4.319,substitution,N-term
+"p.Leu2Val, p.Thr3Arg",1.2304255920398648,5,4.09,-4.09,substitution,N-term
+"p.Leu2Val, p.Thr3Asn",0.9173515901925422,2,3.29,-3.29,substitution,N-term
+"p.Leu2Val, p.Thr3Asp",0.9440151010361306,1,3.275,-3.275,substitution,N-term
+"p.Leu2Val, p.Thr3Cys",1.0290012929886156,2,4.386,-4.386,substitution,N-term
+"p.Leu2Val, p.Thr3Gln",1.1344231365138557,2,3.36,-3.36,substitution,N-term
+"p.Leu2Val, p.Thr3Glu",1.08922829146664,1,3.198,-3.198,substitution,N-term
+"p.Leu2Val, p.Thr3Gly",1.1298277197505129,3,3.925,-3.925,substitution,N-term
+"p.Leu2Val, p.Thr3His",1.1898934209545127,2,3.351,-3.351,substitution,N-term
+"p.Leu2Val, p.Thr3Ile",1.0671131474219735,2,4.648,-4.648,substitution,N-term
+"p.Leu2Val, p.Thr3Leu",0.9919936713028005,4,4.814,-4.814,substitution,N-term
+"p.Leu2Val, p.Thr3Lys",1.0089312642855672,2,3.418,-3.418,substitution,N-term
+"p.Leu2Val, p.Thr3Met",0.8119835209556909,2,4.386,-4.386,substitution,N-term
+"p.Leu2Val, p.Thr3Phe",1.1657953805723915,2,4.678,-4.678,substitution,N-term
+"p.Leu2Val, p.Thr3Pro",0.9091458409554787,2,3.519,-3.519,substitution,N-term
+"p.Leu2Val, p.Thr3Ser",1.2013156832413692,4,3.781,-3.781,substitution,N-term
+"p.Leu2Val, p.Thr3Trp",1.1805445713717853,2,4.81,-4.81,substitution,N-term
+"p.Leu2Val, p.Thr3Tyr",1.1902508603970317,2,4.494,-4.494,substitution,N-term
+"p.Leu2Val, p.Thr3Val",1.1069293971910827,4,4.392,-4.392,substitution,N-term
+p.Thr3Ala,1.0326389420125726,3,4.782,-4.782,substitution,N-term
+p.Thr3Arg,1.1376302106524885,6,4.548,-4.548,substitution,N-term
+p.Thr3Asn,1.1034761119563563,2,3.732,-3.732,substitution,N-term
+p.Thr3Asp,1.0263508023808852,2,3.717,-3.717,substitution,N-term
+p.Thr3Cys,0.9719041232488661,2,4.851,-4.851,substitution,N-term
+p.Thr3Gln,1.0424880770836948,3,3.804,-3.804,substitution,N-term
+p.Thr3Glu,1.1029162257965623,3,3.638,-3.638,substitution,N-term
+p.Thr3Gly,1.094503855727229,4,4.379,-4.379,substitution,N-term
+p.Thr3His,1.033003618655079,2,3.794,-3.794,substitution,N-term
+p.Thr3Ile,1.0770665452741353,3,5.118,-5.118,substitution,N-term
+p.Thr3Leu,0.9088562020079343,9,5.288,-5.288,substitution,N-term
+p.Thr3Lys,1.0430616605543555,3,3.863,-3.863,substitution,N-term
+p.Thr3Met,1.0727140071805443,3,4.851,-4.851,substitution,N-term
+p.Thr3Phe,0.9524330464894589,3,5.148,-5.148,substitution,N-term
+p.Thr3Pro,1.1913785360530795,2,3.965,-3.965,substitution,N-term
+p.Thr3Ser,1.0279065431074468,8,4.232,-4.232,substitution,N-term
+p.Thr3Trp,1.2778459774377797,3,5.284,-5.284,substitution,N-term
+p.Thr3Tyr,0.9187344545412883,3,4.96,-4.96,substitution,N-term
+p.Thr3Val,1.0160239010542584,6,4.857,-4.857,substitution,N-term
+p.Trp1Ala,0.9854991470056593,2,4.293,-4.293,substitution,N-term
+p.Trp1Arg,1.0855175201335359,3,4.233,-4.233,substitution,N-term
+p.Trp1Asn,1.2483750759350898,1,3.637,-3.637,substitution,N-term
+p.Trp1Asp,0.9228980865796864,1,3.716,-3.716,substitution,N-term
+p.Trp1Cys,1.053996724820428,1,4.327,-4.327,substitution,N-term
+p.Trp1Gln,1.0812239466884088,1,3.704,-3.704,substitution,N-term
+p.Trp1Glu,1.230483889699786,1,3.573,-3.573,substitution,N-term
+p.Trp1Gly,1.0865133221336136,2,4.019,-4.019,substitution,N-term
+p.Trp1His,1.2263579980551411,1,3.664,-3.664,substitution,N-term
+p.Trp1Ile,1.0686251992995834,1,4.469,-4.469,substitution,N-term
+p.Trp1Leu,1.1120889468344783,3,4.626,-4.626,substitution,N-term
+p.Trp1Lys,0.7265821284253087,1,3.834,-3.834,substitution,N-term
+p.Trp1Met,1.1672070062302846,1,4.327,-4.327,substitution,N-term
+p.Trp1Phe,1.0026729168982864,1,4.534,-4.534,substitution,N-term
+p.Trp1Pro,1.2536346299234467,2,3.792,-3.792,substitution,N-term
+p.Trp1Ser,1.1073065412423466,3,3.942,-3.942,substitution,N-term
+p.Trp1Thr,0.6304833566315275,1,4.242,-4.242,substitution,N-term
+p.Trp1Tyr,1.0556878775729814,1,4.488,-4.488,substitution,N-term
+p.Trp1Val,1.062623483167619,2,4.328,-4.328,substitution,N-term
+p.Trp1_Leu2insAla,0.9341717549458131,2,5.098,-5.098,insertion,N-term
+p.Trp1_Leu2insAlaAla,1.1116982631064656,2,5.198,-5.198,insertion,N-term
+p.Trp1_Leu2insAlaArg,1.3875179243630942,3,5.062,-5.062,insertion,N-term
+p.Trp1_Leu2insAlaAsn,1.2358673860623512,2,4.462,-4.462,insertion,N-term
+p.Trp1_Leu2insAlaAsp,1.428559760217108,1,4.468,-4.468,insertion,N-term
+p.Trp1_Leu2insAlaCys,1.0411518702899565,1,5.242,-5.242,insertion,N-term
+p.Trp1_Leu2insAlaGly,1.2694460953848006,3,4.929,-4.929,insertion,N-term
+p.Trp1_Leu2insAlaHis,1.1303309682202207,2,4.51,-4.51,insertion,N-term
+p.Trp1_Leu2insAlaIle,1.194067347261042,1,5.414,-5.414,insertion,N-term
+p.Trp1_Leu2insAlaLeu,1.1613373388694668,2,5.535,-5.535,insertion,N-term
+p.Trp1_Leu2insAlaLys,1.2868581971941937,2,4.588,-4.588,insertion,N-term
+p.Trp1_Leu2insAlaMet,1.2243399792863685,1,5.242,-5.242,insertion,N-term
+p.Trp1_Leu2insAlaPhe,1.0958338084023165,1,5.441,-5.441,insertion,N-term
+p.Trp1_Leu2insAlaSer,1.2613354704657638,3,4.831,-4.831,insertion,N-term
+p.Trp1_Leu2insAlaThr,1.2133614415528209,2,5.119,-5.119,insertion,N-term
+p.Trp1_Leu2insAlaTyr,1.0449928338489083,2,5.335,-5.335,insertion,N-term
+p.Trp1_Leu2insAlaVal,0.9933950006357373,2,5.245,-5.245,insertion,N-term
+p.Trp1_Leu2insArg,1.1559701612618396,3,4.984,-4.984,insertion,N-term
+p.Trp1_Leu2insArgAla,1.2303518904933604,1,5.066,-5.066,insertion,N-term
+p.Trp1_Leu2insArgArg,1.2113131141016227,7,4.927,-4.927,insertion,N-term
+p.Trp1_Leu2insArgAsn,1.231098551227621,1,4.32,-4.32,insertion,N-term
+p.Trp1_Leu2insArgAsp,1.2235142657266977,3,4.325,-4.325,insertion,N-term
+p.Trp1_Leu2insArgCys,1.2101527702982362,2,5.11,-5.11,insertion,N-term
+p.Trp1_Leu2insArgGln,1.4488201251734414,1,4.381,-4.381,insertion,N-term
+p.Trp1_Leu2insArgGlu,0.8973821838702521,3,4.243,-4.243,insertion,N-term
+p.Trp1_Leu2insArgGly,1.259792572207205,4,4.791,-4.791,insertion,N-term
+p.Trp1_Leu2insArgHis,1.2527625801464315,2,4.367,-4.367,insertion,N-term
+p.Trp1_Leu2insArgIle,1.3127387647349036,1,5.284,-5.284,insertion,N-term
+p.Trp1_Leu2insArgLeu,1.1086192326883966,6,5.406,-5.406,insertion,N-term
+p.Trp1_Leu2insArgLys,1.3853711429337248,1,4.445,-4.445,insertion,N-term
+p.Trp1_Leu2insArgMet,0.8596433690099639,2,5.11,-5.11,insertion,N-term
+p.Trp1_Leu2insArgPhe,1.2772918014534396,2,5.312,-5.312,insertion,N-term
+p.Trp1_Leu2insArgPro,1.1041008814185789,2,4.502,-4.502,insertion,N-term
+p.Trp1_Leu2insArgSer,1.182951088979109,5,4.692,-4.692,insertion,N-term
+p.Trp1_Leu2insArgThr,1.0292636809722053,3,4.985,-4.985,insertion,N-term
+p.Trp1_Leu2insArgTrp,1.1281506039873024,1,5.415,-5.415,insertion,N-term
+p.Trp1_Leu2insArgTyr,1.1320169324113343,3,5.204,-5.204,insertion,N-term
+p.Trp1_Leu2insArgVal,1.1849836624979118,5,5.113,-5.113,insertion,N-term
+p.Trp1_Leu2insAsn,1.2592699094062343,1,4.231,-4.231,insertion,N-term
+p.Trp1_Leu2insAsnAla,1.0923171992005716,1,4.2,-4.2,insertion,N-term
+p.Trp1_Leu2insAsnArg,1.290810647619571,1,4.051,-4.051,insertion,N-term
+p.Trp1_Leu2insAsnAsn,1.035221379414556,1,3.418,-3.418,insertion,N-term
+p.Trp1_Leu2insAsnAsp,1.1464053176875335,1,3.423,-3.423,insertion,N-term
+p.Trp1_Leu2insAsnCys,1.0472313425547306,1,4.247,-4.247,insertion,N-term
+p.Trp1_Leu2insAsnGlu,1.226549659679619,1,3.343,-3.343,insertion,N-term
+p.Trp1_Leu2insAsnGly,1.1820824121355196,1,3.905,-3.905,insertion,N-term
+p.Trp1_Leu2insAsnIle,1.2281196653667013,1,4.434,-4.434,insertion,N-term
+p.Trp1_Leu2insAsnMet,1.041860930515871,1,4.247,-4.247,insertion,N-term
+p.Trp1_Leu2insAsnPhe,0.980533630272968,1,4.463,-4.463,insertion,N-term
+p.Trp1_Leu2insAsnPro,1.1811604701373777,2,3.6,-3.6,insertion,N-term
+p.Trp1_Leu2insAsnSer,1.1491989704946204,1,3.799,-3.799,insertion,N-term
+p.Trp1_Leu2insAsnThr,0.9831595678487888,1,4.113,-4.113,insertion,N-term
+p.Trp1_Leu2insAsnTrp,0.9809673527403696,1,4.573,-4.573,insertion,N-term
+p.Trp1_Leu2insAsnTyr,1.0621047928584664,1,4.348,-4.348,insertion,N-term
+p.Trp1_Leu2insAsnVal,1.054189239457369,1,4.251,-4.251,insertion,N-term
+p.Trp1_Leu2insAsp,1.4541226643281824,1,4.285,-4.285,insertion,N-term
+p.Trp1_Leu2insAspAla,1.054043890821371,1,4.266,-4.266,insertion,N-term
+p.Trp1_Leu2insAspArg,1.1565807902306076,1,4.118,-4.118,insertion,N-term
+p.Trp1_Leu2insAspAsn,0.980894319968964,1,3.486,-3.486,insertion,N-term
+p.Trp1_Leu2insAspCys,1.05869888513006,1,4.314,-4.314,insertion,N-term
+p.Trp1_Leu2insAspIle,0.9766923509669052,1,4.499,-4.499,insertion,N-term
+p.Trp1_Leu2insAspLeu,0.8942055640635252,1,4.628,-4.628,insertion,N-term
+p.Trp1_Leu2insAspLys,1.2565857481735676,1,3.611,-3.611,insertion,N-term
+p.Trp1_Leu2insAspMet,1.0401551800844295,1,4.314,-4.314,insertion,N-term
+p.Trp1_Leu2insAspPhe,1.0129892820697903,1,4.529,-4.529,insertion,N-term
+p.Trp1_Leu2insAspPro,1.119526397576304,1,3.669,-3.669,insertion,N-term
+p.Trp1_Leu2insAspSer,1.1292502690016546,2,3.867,-3.867,insertion,N-term
+p.Trp1_Leu2insAspThr,1.0716260676437632,1,4.18,-4.18,insertion,N-term
+p.Trp1_Leu2insAspTyr,0.9928900275691084,1,4.414,-4.414,insertion,N-term
+p.Trp1_Leu2insAspVal,0.8579140590608783,2,4.317,-4.317,insertion,N-term
+p.Trp1_Leu2insCys,0.8739166058788429,1,5.144,-5.144,insertion,N-term
+p.Trp1_Leu2insCysArg,0.9319537840673604,1,5.12,-5.12,insertion,N-term
+p.Trp1_Leu2insCysAsp,0.2760817848710594,1,4.529,-4.529,insertion,N-term
+p.Trp1_Leu2insCysCys,0.7441186681827766,1,5.298,-5.298,insertion,N-term
+p.Trp1_Leu2insCysGln,0.9020353492102614,1,4.585,-4.585,insertion,N-term
+p.Trp1_Leu2insCysGlu,1.1008233829016791,1,4.445,-4.445,insertion,N-term
+p.Trp1_Leu2insCysGly,1.1605217121298734,1,4.987,-4.987,insertion,N-term
+p.Trp1_Leu2insCysHis,0.8402211223469817,1,4.572,-4.572,insertion,N-term
+p.Trp1_Leu2insCysIle,1.0727365426110391,1,5.469,-5.469,insertion,N-term
+p.Trp1_Leu2insCysLeu,0.9715672317747795,2,5.59,-5.59,insertion,N-term
+p.Trp1_Leu2insCysPhe,0.8588247353489734,1,5.497,-5.497,insertion,N-term
+p.Trp1_Leu2insCysPro,0.8979128971505068,1,4.706,-4.706,insertion,N-term
+p.Trp1_Leu2insCysSer,1.0324708727549534,3,4.891,-4.891,insertion,N-term
+p.Trp1_Leu2insCysThr,1.056603636789054,2,5.176,-5.176,insertion,N-term
+p.Trp1_Leu2insCysTrp,1.0146115431379787,1,5.598,-5.598,insertion,N-term
+p.Trp1_Leu2insCysTyr,0.953440903540512,1,5.391,-5.391,insertion,N-term
+p.Trp1_Leu2insCysVal,1.0510599062733812,2,5.301,-5.301,insertion,N-term
+p.Trp1_Leu2insGln,1.3506443800078565,1,4.309,-4.309,insertion,N-term
+p.Trp1_Leu2insGlnArg,1.247982041949788,1,4.139,-4.139,insertion,N-term
+p.Trp1_Leu2insGlnAsp,0.7640258892312282,1,3.512,-3.512,insertion,N-term
+p.Trp1_Leu2insGlnCys,0.9368597895879672,1,4.334,-4.334,insertion,N-term
+p.Trp1_Leu2insGlnHis,1.0813654583038754,1,3.554,-3.554,insertion,N-term
+p.Trp1_Leu2insGlnLeu,1.1139246978001536,2,4.648,-4.648,insertion,N-term
+p.Trp1_Leu2insGlnLys,1.269980296416293,1,3.632,-3.632,insertion,N-term
+p.Trp1_Leu2insGlnMet,1.1450424054566362,1,4.334,-4.334,insertion,N-term
+p.Trp1_Leu2insGlnSer,1.3133277447170497,2,3.887,-3.887,insertion,N-term
+p.Trp1_Leu2insGlnThr,1.221721554588776,1,4.2,-4.2,insertion,N-term
+p.Trp1_Leu2insGlnVal,1.110054631561073,2,4.337,-4.337,insertion,N-term
+p.Trp1_Leu2insGlu,1.3456237321410969,1,4.146,-4.146,insertion,N-term
+p.Trp1_Leu2insGluAla,1.2810865233909323,1,4.108,-4.108,insertion,N-term
+p.Trp1_Leu2insGluArg,1.0503214589011984,1,3.959,-3.959,insertion,N-term
+p.Trp1_Leu2insGluGln,0.9189117842932584,1,3.384,-3.384,insertion,N-term
+p.Trp1_Leu2insGluGlu,1.288431926006062,1,3.249,-3.249,insertion,N-term
+p.Trp1_Leu2insGluGly,1.4291671871781166,2,3.812,-3.812,insertion,N-term
+p.Trp1_Leu2insGluIle,0.9572365160682428,1,4.343,-4.343,insertion,N-term
+p.Trp1_Leu2insGluLeu,0.8486971289413038,3,4.474,-4.474,insertion,N-term
+p.Trp1_Leu2insGluMet,1.0656939831051548,1,4.156,-4.156,insertion,N-term
+p.Trp1_Leu2insGluPhe,1.0502588827935495,1,4.373,-4.373,insertion,N-term
+p.Trp1_Leu2insGluPro,1.130401424691827,1,3.507,-3.507,insertion,N-term
+p.Trp1_Leu2insGluSer,1.0949713742599847,1,3.705,-3.705,insertion,N-term
+p.Trp1_Leu2insGluThr,1.18376825773175,1,4.021,-4.021,insertion,N-term
+p.Trp1_Leu2insGluTrp,1.150163423072496,1,4.483,-4.483,insertion,N-term
+p.Trp1_Leu2insGluVal,1.0670143285150853,2,4.159,-4.159,insertion,N-term
+p.Trp1_Leu2insGly,1.189816155666446,2,4.762,-4.762,insertion,N-term
+p.Trp1_Leu2insGlyAla,1.1262826836579944,3,4.792,-4.792,insertion,N-term
+p.Trp1_Leu2insGlyArg,1.0735053830614936,2,4.649,-4.649,insertion,N-term
+p.Trp1_Leu2insGlyAsn,1.1752176837861692,1,4.03,-4.03,insertion,N-term
+p.Trp1_Leu2insGlyAsp,1.105635805945896,1,4.035,-4.035,insertion,N-term
+p.Trp1_Leu2insGlyCys,1.1075111771611748,2,4.837,-4.837,insertion,N-term
+p.Trp1_Leu2insGlyGln,1.182770884008388,2,4.091,-4.091,insertion,N-term
+p.Trp1_Leu2insGlyGlu,1.263831758009193,2,3.954,-3.954,insertion,N-term
+p.Trp1_Leu2insGlyGly,1.2120058789645132,4,4.509,-4.509,insertion,N-term
+p.Trp1_Leu2insGlyHis,1.162491716226105,2,4.078,-4.078,insertion,N-term
+p.Trp1_Leu2insGlyIle,1.300926396219085,1,5.016,-5.016,insertion,N-term
+p.Trp1_Leu2insGlyLeu,1.0641611626493972,3,5.14,-5.14,insertion,N-term
+p.Trp1_Leu2insGlyLys,1.1782479635691223,1,4.155,-4.155,insertion,N-term
+p.Trp1_Leu2insGlyMet,1.0842478908087172,1,4.837,-4.837,insertion,N-term
+p.Trp1_Leu2insGlyPhe,1.081020863199746,2,5.044,-5.044,insertion,N-term
+p.Trp1_Leu2insGlyPro,1.1144839127753652,1,4.213,-4.213,insertion,N-term
+p.Trp1_Leu2insGlySer,1.1964250350476258,4,4.407,-4.407,insertion,N-term
+p.Trp1_Leu2insGlyThr,1.0833621172061618,2,4.709,-4.709,insertion,N-term
+p.Trp1_Leu2insGlyTrp,1.3168374320135272,2,5.149,-5.149,insertion,N-term
+p.Trp1_Leu2insGlyTyr,1.1402693593876512,1,4.934,-4.934,insertion,N-term
+p.Trp1_Leu2insGlyVal,1.0792196642477458,4,4.841,-4.841,insertion,N-term
+p.Trp1_Leu2insHis,0.9099169992384196,1,4.275,-4.275,insertion,N-term
+p.Trp1_Leu2insHisAla,1.2348568608986694,2,4.247,-4.247,insertion,N-term
+p.Trp1_Leu2insHisArg,1.2803689900095099,3,4.098,-4.098,insertion,N-term
+p.Trp1_Leu2insHisAsn,1.0763016602761033,1,3.466,-3.466,insertion,N-term
+p.Trp1_Leu2insHisAsp,1.0275419848237697,1,3.471,-3.471,insertion,N-term
+p.Trp1_Leu2insHisCys,1.1006374390498257,1,4.294,-4.294,insertion,N-term
+p.Trp1_Leu2insHisGln,1.4082421518139707,1,3.526,-3.526,insertion,N-term
+p.Trp1_Leu2insHisGlu,1.2369093381893104,1,3.391,-3.391,insertion,N-term
+p.Trp1_Leu2insHisGly,1.2647522879555446,2,3.952,-3.952,insertion,N-term
+p.Trp1_Leu2insHisLeu,1.0964541078582706,3,4.609,-4.609,insertion,N-term
+p.Trp1_Leu2insHisMet,1.187591508148783,1,4.294,-4.294,insertion,N-term
+p.Trp1_Leu2insHisPhe,1.210159255863312,1,4.509,-4.509,insertion,N-term
+p.Trp1_Leu2insHisSer,1.229483772275889,1,3.847,-3.847,insertion,N-term
+p.Trp1_Leu2insHisTyr,1.026591148537995,1,4.395,-4.395,insertion,N-term
+p.Trp1_Leu2insHisVal,1.1475887810260308,2,4.298,-4.298,insertion,N-term
+p.Trp1_Leu2insIle,1.1293990069918682,1,5.328,-5.328,insertion,N-term
+p.Trp1_Leu2insIleAla,1.2758961942788087,1,5.484,-5.484,insertion,N-term
+p.Trp1_Leu2insIleArg,1.0791798812300255,3,5.352,-5.352,insertion,N-term
+p.Trp1_Leu2insIleAsn,1.322733757233032,1,4.777,-4.777,insertion,N-term
+p.Trp1_Leu2insIleAsp,1.1136599369370288,1,4.782,-4.782,insertion,N-term
+p.Trp1_Leu2insIleCys,1.2166402154642095,1,5.526,-5.526,insertion,N-term
+p.Trp1_Leu2insIleGln,1.0804428784142954,1,4.84,-4.84,insertion,N-term
+p.Trp1_Leu2insIleGlu,1.4335792166265615,1,4.694,-4.694,insertion,N-term
+p.Trp1_Leu2insIleGly,1.2471898789647733,1,5.225,-5.225,insertion,N-term
+p.Trp1_Leu2insIleHis,1.062529088167626,1,4.826,-4.826,insertion,N-term
+p.Trp1_Leu2insIleIle,1.043090143089325,1,5.694,-5.694,insertion,N-term
+p.Trp1_Leu2insIleLeu,0.9994418990076709,2,5.813,-5.813,insertion,N-term
+p.Trp1_Leu2insIleLys,1.2276796892390711,1,4.903,-4.903,insertion,N-term
+p.Trp1_Leu2insIlePhe,0.9616804416936382,1,5.721,-5.721,insertion,N-term
+p.Trp1_Leu2insIlePro,1.0123381769033215,1,4.958,-4.958,insertion,N-term
+p.Trp1_Leu2insIleSer,1.2296694451489414,3,5.133,-5.133,insertion,N-term
+p.Trp1_Leu2insIleThr,1.1244026207579678,1,5.406,-5.406,insertion,N-term
+p.Trp1_Leu2insIleTrp,1.0724101031423798,1,5.821,-5.821,insertion,N-term
+p.Trp1_Leu2insIleTyr,1.2341079949733034,1,5.617,-5.617,insertion,N-term
+p.Trp1_Leu2insIleVal,0.911860170022032,1,5.529,-5.529,insertion,N-term
+p.Trp1_Leu2insLeu,0.9054719113042625,3,5.484,-5.484,insertion,N-term
+p.Trp1_Leu2insLeuAla,1.1762960559171796,5,5.684,-5.684,insertion,N-term
+p.Trp1_Leu2insLeuArg,1.3771067505360834,4,5.555,-5.555,insertion,N-term
+p.Trp1_Leu2insLeuAsn,1.3704270713438371,1,5.001,-5.001,insertion,N-term
+p.Trp1_Leu2insLeuAsp,1.2523264891427408,3,5.007,-5.007,insertion,N-term
+p.Trp1_Leu2insLeuCys,1.1878500628269946,3,5.726,-5.726,insertion,N-term
+p.Trp1_Leu2insLeuGln,0.8504239490393051,2,5.072,-5.072,insertion,N-term
+p.Trp1_Leu2insLeuGlu,1.2881968252606453,2,4.907,-4.907,insertion,N-term
+p.Trp1_Leu2insLeuGly,1.2805245097672795,5,5.431,-5.431,insertion,N-term
+p.Trp1_Leu2insLeuHis,1.269455390668908,1,5.057,-5.057,insertion,N-term
+p.Trp1_Leu2insLeuIle,1.0127167602043579,2,5.892,-5.892,insertion,N-term
+p.Trp1_Leu2insLeuLeu,1.0922676954640909,9,6.01,-6.01,insertion,N-term
+p.Trp1_Leu2insLeuLys,1.426962840276594,1,5.133,-5.133,insertion,N-term
+p.Trp1_Leu2insLeuMet,1.010669673460175,3,5.726,-5.726,insertion,N-term
+p.Trp1_Leu2insLeuPhe,1.1793934476834709,3,5.919,-5.919,insertion,N-term
+p.Trp1_Leu2insLeuPro,0.6836715201103918,4,5.182,-5.182,insertion,N-term
+p.Trp1_Leu2insLeuSer,1.221054983618348,6,5.343,-5.343,insertion,N-term
+p.Trp1_Leu2insLeuThr,1.267796878196089,5,5.608,-5.608,insertion,N-term
+p.Trp1_Leu2insLeuTrp,1.182927704972662,1,6.019,-6.019,insertion,N-term
+p.Trp1_Leu2insLeuTyr,1.0834400731129101,2,5.816,-5.816,insertion,N-term
+p.Trp1_Leu2insLeuVal,1.0834351552226442,4,5.729,-5.729,insertion,N-term
+p.Trp1_Leu2insLys,1.2517651102365233,1,4.433,-4.433,insertion,N-term
+p.Trp1_Leu2insLysAla,1.1908186870459767,1,4.431,-4.431,insertion,N-term
+p.Trp1_Leu2insLysArg,1.290968467418402,1,4.285,-4.285,insertion,N-term
+p.Trp1_Leu2insLysCys,1.1167699491660432,1,4.478,-4.478,insertion,N-term
+p.Trp1_Leu2insLysGln,1.1858920472241596,1,3.716,-3.716,insertion,N-term
+p.Trp1_Leu2insLysGly,1.4077585347385169,1,4.14,-4.14,insertion,N-term
+p.Trp1_Leu2insLysLeu,1.1816116070562388,2,4.789,-4.789,insertion,N-term
+p.Trp1_Leu2insLysPhe,1.1786398567019916,1,4.691,-4.691,insertion,N-term
+p.Trp1_Leu2insMet,1.203971311592506,1,5.144,-5.144,insertion,N-term
+p.Trp1_Leu2insMetAla,0.9213862480093804,1,5.255,-5.255,insertion,N-term
+p.Trp1_Leu2insMetArg,1.3179081395239198,3,5.12,-5.12,insertion,N-term
+p.Trp1_Leu2insMetCys,1.1055859152313228,1,5.298,-5.298,insertion,N-term
+p.Trp1_Leu2insMetGly,1.2904442737277977,2,4.987,-4.987,insertion,N-term
+p.Trp1_Leu2insMetHis,1.1838535834843429,1,4.572,-4.572,insertion,N-term
+p.Trp1_Leu2insMetLeu,1.0528256895845307,2,5.59,-5.59,insertion,N-term
+p.Trp1_Leu2insMetPro,0.9884830048557517,2,4.706,-4.706,insertion,N-term
+p.Trp1_Leu2insMetSer,1.2053993467489834,3,4.891,-4.891,insertion,N-term
+p.Trp1_Leu2insMetThr,1.0953778627422042,1,5.176,-5.176,insertion,N-term
+p.Trp1_Leu2insMetTrp,1.359369544921952,1,5.598,-5.598,insertion,N-term
+p.Trp1_Leu2insMetTyr,1.1968908176293112,1,5.391,-5.391,insertion,N-term
+p.Trp1_Leu2insMetVal,1.0203102050701638,1,5.301,-5.301,insertion,N-term
+p.Trp1_Leu2insPhe,0.9568353275303706,1,5.38,-5.38,insertion,N-term
+p.Trp1_Leu2insPheAla,1.0468421722560506,2,5.553,-5.553,insertion,N-term
+p.Trp1_Leu2insPheArg,1.214319257839855,3,5.423,-5.423,insertion,N-term
+p.Trp1_Leu2insPheAsn,1.1416868580207746,1,4.855,-4.855,insertion,N-term
+p.Trp1_Leu2insPheAsp,1.2679159072101225,1,4.861,-4.861,insertion,N-term
+p.Trp1_Leu2insPheCys,1.1225380973970975,1,5.596,-5.596,insertion,N-term
+p.Trp1_Leu2insPheGlu,1.0054663574911988,1,4.77,-4.77,insertion,N-term
+p.Trp1_Leu2insPheGly,1.2362949023946121,2,5.297,-5.297,insertion,N-term
+p.Trp1_Leu2insPheHis,1.2938869799399584,1,4.906,-4.906,insertion,N-term
+p.Trp1_Leu2insPheIle,1.099167292737755,1,5.763,-5.763,insertion,N-term
+p.Trp1_Leu2insPheLeu,1.1434412049289753,3,5.881,-5.881,insertion,N-term
+p.Trp1_Leu2insPheLys,1.1449729217481213,1,4.983,-4.983,insertion,N-term
+p.Trp1_Leu2insPheMet,1.0181151244042712,1,5.596,-5.596,insertion,N-term
+p.Trp1_Leu2insPhePhe,1.0804361888514062,1,5.79,-5.79,insertion,N-term
+p.Trp1_Leu2insPhePro,1.0229338260804388,2,5.036,-5.036,insertion,N-term
+p.Trp1_Leu2insPheSer,1.1596519744669542,2,5.207,-5.207,insertion,N-term
+p.Trp1_Leu2insPheThr,0.9459391202934752,1,5.477,-5.477,insertion,N-term
+p.Trp1_Leu2insPheTrp,1.2352101971238616,1,5.89,-5.89,insertion,N-term
+p.Trp1_Leu2insPheTyr,1.1166001314422525,1,5.686,-5.686,insertion,N-term
+p.Trp1_Leu2insPheVal,1.1949828101229576,2,5.599,-5.599,insertion,N-term
+p.Trp1_Leu2insPro,1.0422789776448842,2,4.438,-4.438,insertion,N-term
+p.Trp1_Leu2insProAla,1.3522227184226387,1,4.427,-4.427,insertion,N-term
+p.Trp1_Leu2insProArg,1.2505024634918795,4,4.28,-4.28,insertion,N-term
+p.Trp1_Leu2insProAsn,1.1079193930134352,2,3.651,-3.651,insertion,N-term
+p.Trp1_Leu2insProAsp,1.3303296225210983,1,3.656,-3.656,insertion,N-term
+p.Trp1_Leu2insProCys,1.195605737122152,2,4.474,-4.474,insertion,N-term
+p.Trp1_Leu2insProGln,1.2299154577412013,1,3.712,-3.712,insertion,N-term
+p.Trp1_Leu2insProGlu,1.1848337805712297,1,3.576,-3.576,insertion,N-term
+p.Trp1_Leu2insProGly,1.152754120759407,2,4.136,-4.136,insertion,N-term
+p.Trp1_Leu2insProHis,1.4176321623676271,1,3.698,-3.698,insertion,N-term
+p.Trp1_Leu2insProIle,1.2290930297822813,1,4.657,-4.657,insertion,N-term
+p.Trp1_Leu2insProLeu,1.2003181599551125,4,4.785,-4.785,insertion,N-term
+p.Trp1_Leu2insProLys,1.187415875916115,1,3.776,-3.776,insertion,N-term
+p.Trp1_Leu2insProPhe,1.0796548157391763,1,4.686,-4.686,insertion,N-term
+p.Trp1_Leu2insProPro,1.2122694984128937,4,3.834,-3.834,insertion,N-term
+p.Trp1_Leu2insProSer,1.3882517971348156,5,4.031,-4.031,insertion,N-term
+p.Trp1_Leu2insProThr,1.2116901207704172,2,4.341,-4.341,insertion,N-term
+p.Trp1_Leu2insProTrp,-0.0015519862573267,1,4.794,-4.794,insertion,N-term
+p.Trp1_Leu2insProTyr,1.249439772109429,1,4.573,-4.573,insertion,N-term
+p.Trp1_Leu2insProVal,1.102869226654029,2,4.477,-4.477,insertion,N-term
+p.Trp1_Leu2insSer,1.2247951193426467,2,4.651,-4.651,insertion,N-term
+p.Trp1_Leu2insSerAla,1.2460046654992047,5,4.664,-4.664,insertion,N-term
+p.Trp1_Leu2insSerArg,1.1783984572977264,8,4.52,-4.52,insertion,N-term
+p.Trp1_Leu2insSerAsn,1.3284620865064174,2,3.897,-3.897,insertion,N-term
+p.Trp1_Leu2insSerAsp,1.137385798551204,2,3.902,-3.902,insertion,N-term
+p.Trp1_Leu2insSerCys,1.0161889624019282,1,4.71,-4.71,insertion,N-term
+p.Trp1_Leu2insSerGlu,1.2834333895470975,3,3.822,-3.822,insertion,N-term
+p.Trp1_Leu2insSerGly,1.2468798279338877,4,4.378,-4.378,insertion,N-term
+p.Trp1_Leu2insSerHis,1.173182515394155,1,3.944,-3.944,insertion,N-term
+p.Trp1_Leu2insSerIle,0.9723958427937223,2,4.891,-4.891,insertion,N-term
+p.Trp1_Leu2insSerLeu,1.0315850204437964,7,5.016,-5.016,insertion,N-term
+p.Trp1_Leu2insSerLys,1.4534234566310529,2,4.022,-4.022,insertion,N-term
+p.Trp1_Leu2insSerMet,1.2448483053346482,3,4.711,-4.711,insertion,N-term
+p.Trp1_Leu2insSerPhe,0.9316342757461505,3,4.919,-4.919,insertion,N-term
+p.Trp1_Leu2insSerPro,1.0933870272263635,4,4.08,-4.08,insertion,N-term
+p.Trp1_Leu2insSerSer,1.2334544774985476,6,4.275,-4.275,insertion,N-term
+p.Trp1_Leu2insSerThr,0.8308563556004573,2,4.58,-4.58,insertion,N-term
+p.Trp1_Leu2insSerTrp,1.184822009392926,3,5.026,-5.026,insertion,N-term
+p.Trp1_Leu2insSerTyr,1.2194988897359489,3,4.808,-4.808,insertion,N-term
+p.Trp1_Leu2insSerVal,0.9694475710592052,5,4.714,-4.714,insertion,N-term
+p.Trp1_Leu2insThr,1.2003945394285693,2,5.02,-5.02,insertion,N-term
+p.Trp1_Leu2insThrAla,1.2222537229045716,2,5.105,-5.105,insertion,N-term
+p.Trp1_Leu2insThrArg,1.336271296317736,4,4.967,-4.967,insertion,N-term
+p.Trp1_Leu2insThrAsn,1.3149348942298256,1,4.362,-4.362,insertion,N-term
+p.Trp1_Leu2insThrAsp,0.9210376264698188,1,4.367,-4.367,insertion,N-term
+p.Trp1_Leu2insThrCys,0.7053094567164854,2,5.149,-5.149,insertion,N-term
+p.Trp1_Leu2insThrGln,1.3350835725286994,2,4.423,-4.423,insertion,N-term
+p.Trp1_Leu2insThrGly,1.1755711245122145,4,4.831,-4.831,insertion,N-term
+p.Trp1_Leu2insThrIle,1.0873051945934231,1,5.322,-5.322,insertion,N-term
+p.Trp1_Leu2insThrLeu,0.9253256658212894,4,5.444,-5.444,insertion,N-term
+p.Trp1_Leu2insThrLys,1.2460900848425964,2,4.487,-4.487,insertion,N-term
+p.Trp1_Leu2insThrMet,1.0147562680545543,1,5.149,-5.149,insertion,N-term
+p.Trp1_Leu2insThrPhe,1.1351584257980154,2,5.35,-5.35,insertion,N-term
+p.Trp1_Leu2insThrPro,1.1954457275610757,3,4.544,-4.544,insertion,N-term
+p.Trp1_Leu2insThrSer,1.2236676619209872,6,4.733,-4.733,insertion,N-term
+p.Trp1_Leu2insThrThr,1.28055305408655,2,5.024,-5.024,insertion,N-term
+p.Trp1_Leu2insThrTrp,1.2060286063034509,1,5.453,-5.453,insertion,N-term
+p.Trp1_Leu2insThrTyr,1.056000674448205,1,5.243,-5.243,insertion,N-term
+p.Trp1_Leu2insThrVal,1.0501356288051553,3,5.152,-5.152,insertion,N-term
+p.Trp1_Leu2insTrp,1.0887872571508814,1,5.514,-5.514,insertion,N-term
+p.Trp1_Leu2insTrpAla,0.960177486846884,1,5.723,-5.723,insertion,N-term
+p.Trp1_Leu2insTrpArg,1.0360697495163245,2,5.595,-5.595,insertion,N-term
+p.Trp1_Leu2insTrpAsp,1.064827092832925,1,5.048,-5.048,insertion,N-term
+p.Trp1_Leu2insTrpCys,0.813139439369158,1,5.765,-5.765,insertion,N-term
+p.Trp1_Leu2insTrpGlu,1.222460136621654,1,4.945,-4.945,insertion,N-term
+p.Trp1_Leu2insTrpGly,0.8044447648055358,1,5.471,-5.471,insertion,N-term
+p.Trp1_Leu2insTrpHis,1.091726984805492,1,5.102,-5.102,insertion,N-term
+p.Trp1_Leu2insTrpIle,0.9971495476734136,1,5.931,-5.931,insertion,N-term
+p.Trp1_Leu2insTrpLeu,1.07029964948922,3,6.049,-6.049,insertion,N-term
+p.Trp1_Leu2insTrpLys,1.168800598962894,1,5.178,-5.178,insertion,N-term
+p.Trp1_Leu2insTrpPhe,1.2099391129283723,1,5.958,-5.958,insertion,N-term
+p.Trp1_Leu2insTrpPro,0.9489504482709761,2,5.224,-5.224,insertion,N-term
+p.Trp1_Leu2insTrpSer,1.1322224817569575,3,5.383,-5.383,insertion,N-term
+p.Trp1_Leu2insTrpThr,0.9725233469208221,2,5.648,-5.648,insertion,N-term
+p.Trp1_Leu2insTrpTrp,1.205831695379952,1,6.058,-6.058,insertion,N-term
+p.Trp1_Leu2insTrpTyr,0.9742495965851296,1,5.855,-5.855,insertion,N-term
+p.Trp1_Leu2insTrpVal,0.9023099191803458,2,5.768,-5.768,insertion,N-term
+p.Trp1_Leu2insTyr,1.1349635744923348,1,5.303,-5.303,insertion,N-term
+p.Trp1_Leu2insTyrAla,1.1639759862913166,2,5.462,-5.462,insertion,N-term
+p.Trp1_Leu2insTyrArg,1.1960926197663206,2,5.331,-5.331,insertion,N-term
+p.Trp1_Leu2insTyrAsn,1.2907906679569814,1,4.753,-4.753,insertion,N-term
+p.Trp1_Leu2insTyrAsp,1.212916279523392,1,4.758,-4.758,insertion,N-term
+p.Trp1_Leu2insTyrCys,1.0108575624425893,1,5.505,-5.505,insertion,N-term
+p.Trp1_Leu2insTyrGln,1.374581911063385,1,4.816,-4.816,insertion,N-term
+p.Trp1_Leu2insTyrGlu,1.2295892490557228,1,4.67,-4.67,insertion,N-term
+p.Trp1_Leu2insTyrGly,1.2003932264663586,2,5.203,-5.203,insertion,N-term
+p.Trp1_Leu2insTyrHis,1.1333485249027253,1,4.802,-4.802,insertion,N-term
+p.Trp1_Leu2insTyrIle,1.1014532958047607,1,5.673,-5.673,insertion,N-term
+p.Trp1_Leu2insTyrLeu,0.9570586781966401,2,5.792,-5.792,insertion,N-term
+p.Trp1_Leu2insTyrLys,1.2103723405149882,1,4.879,-4.879,insertion,N-term
+p.Trp1_Leu2insTyrMet,1.3046160689873578,1,5.505,-5.505,insertion,N-term
+p.Trp1_Leu2insTyrPhe,1.1124889007583527,1,5.7,-5.7,insertion,N-term
+p.Trp1_Leu2insTyrPro,1.1110621127871103,2,4.934,-4.934,insertion,N-term
+p.Trp1_Leu2insTyrSer,1.0772709798046016,3,5.11,-5.11,insertion,N-term
+p.Trp1_Leu2insTyrThr,0.9670752308654096,1,5.385,-5.385,insertion,N-term
+p.Trp1_Leu2insTyrTrp,1.1498675189683136,1,5.8,-5.8,insertion,N-term
+p.Trp1_Leu2insTyrTyr,1.0478451331390426,1,5.596,-5.596,insertion,N-term
+p.Trp1_Leu2insTyrVal,0.8664236304132367,2,5.508,-5.508,insertion,N-term
+p.Trp1_Leu2insVal,1.0557781936558917,2,5.146,-5.146,insertion,N-term
+p.Trp1_Leu2insValAla,1.06825509177326,4,5.257,-5.257,insertion,N-term
+p.Trp1_Leu2insValArg,1.2045030033345456,4,5.122,-5.122,insertion,N-term
+p.Trp1_Leu2insValAsn,1.237855905746812,1,4.526,-4.526,insertion,N-term
+p.Trp1_Leu2insValAsp,1.1123607605233077,2,4.531,-4.531,insertion,N-term
+p.Trp1_Leu2insValCys,1.079795602563619,1,5.3,-5.3,insertion,N-term
+p.Trp1_Leu2insValGln,1.251890425193004,1,4.588,-4.588,insertion,N-term
+p.Trp1_Leu2insValGlu,1.3479402313034896,2,4.448,-4.448,insertion,N-term
+p.Trp1_Leu2insValGly,1.177244422537787,2,4.99,-4.99,insertion,N-term
+p.Trp1_Leu2insValHis,1.1823415296222304,1,4.574,-4.574,insertion,N-term
+p.Trp1_Leu2insValIle,0.9394653146731224,1,5.472,-5.472,insertion,N-term
+p.Trp1_Leu2insValLeu,0.9846140726718537,5,5.592,-5.592,insertion,N-term
+p.Trp1_Leu2insValMet,0.9280084819944392,2,5.3,-5.3,insertion,N-term
+p.Trp1_Leu2insValPhe,1.0655132961457818,2,5.499,-5.499,insertion,N-term
+p.Trp1_Leu2insValPro,1.0670295502937748,2,4.708,-4.708,insertion,N-term
+p.Trp1_Leu2insValSer,1.1314422736372605,3,4.893,-4.893,insertion,N-term
+p.Trp1_Leu2insValThr,1.1465087302713788,2,5.178,-5.178,insertion,N-term
+p.Trp1_Leu2insValTrp,1.1214683716046996,2,5.601,-5.601,insertion,N-term
+p.Trp1_Leu2insValTyr,1.2221693476090043,2,5.393,-5.393,insertion,N-term
+p.Trp1_Leu2insValVal,0.9096963635203852,3,5.303,-5.303,insertion,N-term
+p.Trp25Ala,1.0501596979532462,2,4.197,-4.197,substitution,C-term
+p.Trp25Arg,0.9462568353684654,3,4.12,-4.12,substitution,C-term
+p.Trp25Asn,0.8361440629691976,1,3.359,-3.359,substitution,C-term
+p.Trp25Asp,0.922559449215453,1,3.457,-3.457,substitution,C-term
+p.Trp25Cys,0.8338800957880796,1,4.24,-4.24,substitution,C-term
+p.Trp25Gln,0.9425915658662648,1,3.443,-3.443,substitution,C-term
+p.Trp25Glu,0.5812555437189365,1,3.279,-3.279,substitution,C-term
+p.Trp25Gly,0.9151616410806027,2,3.845,-3.845,substitution,C-term
+p.Trp25His,0.7655698285308407,1,3.392,-3.392,substitution,C-term
+p.Trp25Ile,1.1298233982847494,1,4.422,-4.422,substitution,C-term
+p.Trp25Leu,0.9425565724795342,3,4.619,-4.619,substitution,C-term
+p.Trp25Lys,0.9651581221001272,1,3.608,-3.608,substitution,C-term
+p.Trp25Met,0.764832503659644,1,4.24,-4.24,substitution,C-term
+p.Trp25Phe,0.7048711908289576,1,4.504,-4.504,substitution,C-term
+p.Trp25Pro,0.6137797236298257,2,3.555,-3.555,substitution,C-term
+p.Trp25Ser,0.7841748979384467,3,3.745,-3.745,substitution,C-term
+p.Trp25Thr,0.7483145529952638,2,4.132,-4.132,substitution,C-term
+p.Trp25Tyr,1.045160898432662,1,4.446,-4.446,substitution,C-term
+p.Trp25Val,0.759483150162866,2,4.241,-4.241,substitution,C-term
