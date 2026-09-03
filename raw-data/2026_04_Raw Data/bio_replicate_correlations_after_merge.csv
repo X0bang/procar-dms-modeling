@@ -1,0 +1,13 @@
+population,pair,correlation,stage
+High,cor_1_2,0.9357568839049515,after_merge
+High,cor_1_3,0.9152149293919185,after_merge
+High,cor_2_3,0.9084520452198773,after_merge
+LowNeg,cor_1_2,0.7887379489235151,after_merge
+LowNeg,cor_1_3,0.816579857618993,after_merge
+LowNeg,cor_2_3,0.7919248193706511,after_merge
+Mid,cor_1_2,0.9333825224715151,after_merge
+Mid,cor_1_3,0.9049799089646938,after_merge
+Mid,cor_2_3,0.9050503172738943,after_merge
+Unstained,cor_1_2,0.9092555573525345,after_merge
+Unstained,cor_1_3,0.9146925126275707,after_merge
+Unstained,cor_2_3,0.9044755021669844,after_merge

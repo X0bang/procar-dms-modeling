@@ -9,7 +9,11 @@ CLAUDE.md
 **/.codex/
 
 # Raw/private data and local environments
-raw-data/
+raw-data/*
+!raw-data/2026_04_Raw Data/
+!raw-data/2026_04_Raw Data/**
+!raw-data/snapgene-file/
+!raw-data/snapgene-file/**
 insilico-dms/envs/
 insilico-dms/external/
 insilico-dms/logs/

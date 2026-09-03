@@ -1,0 +1,7 @@
+population_binary,pair,correlation,stage
+High,cor_1_2,0.9357568839049517,After Mid + LowNeg collapse
+High,cor_1_3,0.9152149293919185,After Mid + LowNeg collapse
+High,cor_2_3,0.9084520452198774,After Mid + LowNeg collapse
+NotHigh,cor_1_2,0.93495422188239,After Mid + LowNeg collapse
+NotHigh,cor_1_3,0.925524254849463,After Mid + LowNeg collapse
+NotHigh,cor_2_3,0.9277268594722744,After Mid + LowNeg collapse

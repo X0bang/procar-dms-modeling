@@ -1,0 +1,1488 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Analysis.R},
+  pdfauthor={mjcall},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Analysis.R}
+\author{mjcall}
+\date{2026-04-27}
+
+\begin{document}
+\maketitle
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# ProCAR2 barcode DMS: surface{-}sort analysis only}
+\CommentTok{\# Bio reps 1–3 only}
+\CommentTok{\# Excludes degran replicate 4 from analysis}
+\CommentTok{\# ============================================================}
+
+\FunctionTok{library}\NormalTok{(tidyverse)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## -- Attaching core tidyverse packages ------------------------ tidyverse 2.0.0 --
+## v dplyr     1.1.4     v readr     2.1.5
+## v forcats   1.0.0     v stringr   1.5.1
+## v ggplot2   3.5.2     v tibble    3.2.1
+## v lubridate 1.9.4     v tidyr     1.3.1
+## v purrr     1.0.4     
+## -- Conflicts ------------------------------------------ tidyverse_conflicts() --
+## x dplyr::filter() masks stats::filter()
+## x dplyr::lag()    masks stats::lag()
+## i Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{library}\NormalTok{(edgeR)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## Loading required package: limma
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Settings}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{count\_file }\OtherTok{\textless{}{-}} \StringTok{"barcode\_count\_table.csv"}
+\NormalTok{min\_total\_count }\OtherTok{\textless{}{-}} \DecValTok{10}
+
+\NormalTok{cell\_yields }\OtherTok{\textless{}{-}} \FunctionTok{tribble}\NormalTok{(}
+  \SpecialCharTok{\textasciitilde{}}\NormalTok{population, }\SpecialCharTok{\textasciitilde{}}\NormalTok{cells\_sorted,}
+  \StringTok{"High"}\NormalTok{,   }\DecValTok{425000}\NormalTok{,}
+  \StringTok{"Mid"}\NormalTok{,    }\DecValTok{456000}\NormalTok{,}
+  \StringTok{"LowNeg"}\NormalTok{, }\DecValTok{60000} \SpecialCharTok{+} \DecValTok{75000}
+\NormalTok{)}
+
+\NormalTok{aa\_order }\OtherTok{\textless{}{-}} \FunctionTok{c}\NormalTok{(}
+  \StringTok{"Stop"}\NormalTok{,}
+  \StringTok{"Tyr"}\NormalTok{, }\StringTok{"Trp"}\NormalTok{,}
+  \StringTok{"Phe"}\NormalTok{, }\StringTok{"Val"}\NormalTok{, }\StringTok{"Leu"}\NormalTok{,}
+  \StringTok{"Ile"}\NormalTok{, }\StringTok{"Ala"}\NormalTok{,}
+  \StringTok{"Met"}\NormalTok{, }\StringTok{"Cys"}\NormalTok{, }\StringTok{"Thr"}\NormalTok{,}
+  \StringTok{"Ser"}\NormalTok{, }\StringTok{"Gly"}\NormalTok{, }\StringTok{"Pro"}\NormalTok{,}
+  \StringTok{"Gln"}\NormalTok{, }\StringTok{"Asn"}\NormalTok{, }\StringTok{"Glu"}\NormalTok{,}
+  \StringTok{"Asp"}\NormalTok{, }\StringTok{"Arg"}\NormalTok{, }\StringTok{"Lys"}\NormalTok{, }\StringTok{"His"}
+\NormalTok{)}
+
+\NormalTok{aa\_alt }\OtherTok{\textless{}{-}} \FunctionTok{paste}\NormalTok{(aa\_order, }\AttributeTok{collapse =} \StringTok{"|"}\NormalTok{)}
+
+\NormalTok{ins\_pattern }\OtherTok{\textless{}{-}} \FunctionTok{paste0}\NormalTok{(}
+  \StringTok{"\^{}p}\SpecialCharTok{\textbackslash{}\textbackslash{}}\StringTok{.Trp1\_Leu2ins("}\NormalTok{,}
+\NormalTok{  aa\_alt,}
+  \StringTok{")("}\NormalTok{,}
+\NormalTok{  aa\_alt,}
+  \StringTok{")"}
+\NormalTok{)}
+
+\CommentTok{\# ============================================================}
+\CommentTok{\# 1. Load data}
+\CommentTok{\# ============================================================}
+
+\NormalTok{counts }\OtherTok{\textless{}{-}} \FunctionTok{read\_csv}\NormalTok{(count\_file, }\AttributeTok{show\_col\_types =} \ConstantTok{FALSE}\NormalTok{)}
+
+\CommentTok{\# ============================================================}
+\CommentTok{\# 2. Parse samples once}
+\CommentTok{\# ============================================================}
+
+\NormalTok{long\_all }\OtherTok{\textless{}{-}}\NormalTok{ counts }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(ID, Barcode),}
+    \AttributeTok{names\_to =} \StringTok{"sample"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"count"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{sample\_clean =} \FunctionTok{str\_remove}\NormalTok{(sample, }\StringTok{"\_final$"}\NormalTok{),}
+    
+    \AttributeTok{sample\_type =} \FunctionTok{case\_when}\NormalTok{(}
+      \FunctionTok{str\_detect}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2\_DMS149\_"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"DMS149"}\NormalTok{,}
+      \FunctionTok{str\_detect}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2{-}Neg\_"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"Negative\_control"}\NormalTok{,}
+      \FunctionTok{str\_detect}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2\_(A|B|C|D|US)\_[1{-}3]\_[A{-}C]$"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"Surface\_sort"}\NormalTok{,}
+      \FunctionTok{str\_detect}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2\_(High|Mid|Low|US)\_4\_[A{-}C]$"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"Degran\_sort"}\NormalTok{,}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}} \StringTok{"Other"}
+\NormalTok{    ),}
+    
+    \AttributeTok{pop\_raw =} \FunctionTok{case\_when}\NormalTok{(}
+\NormalTok{      sample\_type }\SpecialCharTok{==} \StringTok{"Surface\_sort"} \SpecialCharTok{\textasciitilde{}} \FunctionTok{str\_match}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2\_([\^{}\_]+)\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+\NormalTok{      sample\_type }\SpecialCharTok{==} \StringTok{"Degran\_sort"} \SpecialCharTok{\textasciitilde{}} \FunctionTok{str\_match}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2\_([\^{}\_]+)\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}} \ConstantTok{NA\_character\_}
+\NormalTok{    ),}
+    
+    \AttributeTok{bio\_rep =} \FunctionTok{case\_when}\NormalTok{(}
+\NormalTok{      sample\_type }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"Surface\_sort"}\NormalTok{, }\StringTok{"Degran\_sort"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \FunctionTok{str\_match}\NormalTok{(sample\_clean, }\StringTok{"\_([1{-}4])\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}} \ConstantTok{NA\_character\_}
+\NormalTok{    ),}
+    
+    \AttributeTok{seq\_rep =} \FunctionTok{case\_when}\NormalTok{(}
+\NormalTok{      sample\_type }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"Surface\_sort"}\NormalTok{, }\StringTok{"Degran\_sort"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \FunctionTok{str\_match}\NormalTok{(sample\_clean, }\StringTok{"\_([A{-}C])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+\NormalTok{      sample\_type }\SpecialCharTok{==} \StringTok{"DMS149"} \SpecialCharTok{\textasciitilde{}} \FunctionTok{str\_match}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2\_DMS149\_([A{-}C])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+\NormalTok{      sample\_type }\SpecialCharTok{==} \StringTok{"Negative\_control"} \SpecialCharTok{\textasciitilde{}} \FunctionTok{str\_match}\NormalTok{(sample\_clean, }\StringTok{"\^{}ProCAR2{-}Neg\_([A{-}C])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}} \ConstantTok{NA\_character\_}
+\NormalTok{    ),}
+    
+    \AttributeTok{population =} \FunctionTok{recode}\NormalTok{(}
+\NormalTok{      pop\_raw,}
+      \AttributeTok{A =} \StringTok{"High"}\NormalTok{,}
+      \AttributeTok{B =} \StringTok{"Mid"}\NormalTok{,}
+      \AttributeTok{C =} \StringTok{"Low"}\NormalTok{,}
+      \AttributeTok{D =} \StringTok{"Neg"}\NormalTok{,}
+      \AttributeTok{US =} \StringTok{"Unstained"}\NormalTok{,}
+      \AttributeTok{High =} \StringTok{"High"}\NormalTok{,}
+      \AttributeTok{Mid =} \StringTok{"Mid"}\NormalTok{,}
+      \AttributeTok{Low =} \StringTok{"Low"}\NormalTok{,}
+      \AttributeTok{.default =} \ConstantTok{NA\_character\_}
+\NormalTok{    )}
+\NormalTok{  )}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Sanity check: sample parsing}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{sample\_parse\_check }\OtherTok{\textless{}{-}}\NormalTok{ long\_all }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{distinct}\NormalTok{(sample, sample\_type, population, bio\_rep, seq\_rep) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{arrange}\NormalTok{(sample\_type, bio\_rep, population, seq\_rep)}
+
+\NormalTok{sample\_parse\_check }\SpecialCharTok{\%\textgreater{}\%} \FunctionTok{count}\NormalTok{(sample\_type, bio\_rep, population)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 21 x 4
+##    sample_type      bio_rep population     n
+##    <chr>            <chr>   <chr>      <int>
+##  1 DMS149           <NA>    <NA>           3
+##  2 Degran_sort      4       High           3
+##  3 Degran_sort      4       Low            3
+##  4 Degran_sort      4       Mid            3
+##  5 Degran_sort      4       Unstained      3
+##  6 Negative_control <NA>    <NA>           3
+##  7 Surface_sort     1       High           3
+##  8 Surface_sort     1       Low            3
+##  9 Surface_sort     1       Mid            3
+## 10 Surface_sort     1       Neg            3
+## # i 11 more rows
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 3. Total{-}count QC for all files}
+\CommentTok{\# ============================================================}
+
+\NormalTok{sample\_counts }\OtherTok{\textless{}{-}}\NormalTok{ long\_all }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(sample, sample\_type, population, bio\_rep, seq\_rep) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{total\_counts =} \FunctionTok{sum}\NormalTok{(count),}
+    \AttributeTok{n\_barcodes\_detected =} \FunctionTok{sum}\NormalTok{(count }\SpecialCharTok{\textgreater{}} \DecValTok{0}\NormalTok{),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  )}
+
+\NormalTok{p\_total\_counts }\OtherTok{\textless{}{-}}\NormalTok{ sample\_counts }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{plot\_group =} \FunctionTok{case\_when}\NormalTok{(}
+\NormalTok{      sample\_type }\SpecialCharTok{==} \StringTok{"Surface\_sort"} \SpecialCharTok{\textasciitilde{}} \FunctionTok{paste0}\NormalTok{(}\StringTok{"BioRep "}\NormalTok{, bio\_rep, }\StringTok{" Surface"}\NormalTok{),}
+\NormalTok{      sample\_type }\SpecialCharTok{==} \StringTok{"Degran\_sort"} \SpecialCharTok{\textasciitilde{}} \StringTok{"BioRep 4 Degran"}\NormalTok{,}
+\NormalTok{      sample\_type }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"DMS149"}\NormalTok{, }\StringTok{"Negative\_control"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"Library and Negative"}\NormalTok{,}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}} \StringTok{"Other"}
+\NormalTok{    ),}
+    \AttributeTok{plot\_group =} \FunctionTok{factor}\NormalTok{(}
+\NormalTok{      plot\_group,}
+      \AttributeTok{levels =} \FunctionTok{c}\NormalTok{(}
+        \StringTok{"BioRep 1 Surface"}\NormalTok{,}
+        \StringTok{"BioRep 2 Surface"}\NormalTok{,}
+        \StringTok{"BioRep 3 Surface"}\NormalTok{,}
+        \StringTok{"BioRep 4 Degran"}\NormalTok{,}
+        \StringTok{"Library and Negative"}\NormalTok{,}
+        \StringTok{"Other"}
+\NormalTok{      )}
+\NormalTok{    )}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{ggplot}\NormalTok{(}\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ sample, }\AttributeTok{y =}\NormalTok{ total\_counts)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_col}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{facet\_wrap}\NormalTok{(}\SpecialCharTok{\textasciitilde{}}\NormalTok{ plot\_group, }\AttributeTok{scales =} \StringTok{"free\_x"}\NormalTok{, }\AttributeTok{nrow =} \DecValTok{1}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{scale\_y\_log10}\NormalTok{(}\AttributeTok{labels =}\NormalTok{ scales}\SpecialCharTok{::}\NormalTok{comma) }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme}\NormalTok{(}
+    \AttributeTok{axis.text.x =} \FunctionTok{element\_text}\NormalTok{(}\AttributeTok{angle =} \DecValTok{90}\NormalTok{, }\AttributeTok{hjust =} \DecValTok{1}\NormalTok{, }\AttributeTok{vjust =} \FloatTok{0.5}\NormalTok{),}
+    \AttributeTok{panel.grid.major.x =} \FunctionTok{element\_blank}\NormalTok{()}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \ConstantTok{NULL}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"Total matched barcode counts"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Total barcode counts per FASTQ"}
+\NormalTok{  )}
+
+\NormalTok{p\_total\_counts}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-1.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 4. Surface{-}only data: bio reps 1–3}
+\CommentTok{\# ============================================================}
+
+\NormalTok{surface\_long }\OtherTok{\textless{}{-}}\NormalTok{ long\_all }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(sample\_type }\SpecialCharTok{==} \StringTok{"Surface\_sort"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(bio\_rep }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"1"}\NormalTok{, }\StringTok{"2"}\NormalTok{, }\StringTok{"3"}\NormalTok{))}
+
+\FunctionTok{stopifnot}\NormalTok{(}\SpecialCharTok{!}\StringTok{"4"} \SpecialCharTok{\%in\%}\NormalTok{ surface\_long}\SpecialCharTok{$}\NormalTok{bio\_rep)}
+
+\NormalTok{surface\_long }\SpecialCharTok{\%\textgreater{}\%} \FunctionTok{count}\NormalTok{(population, bio\_rep, seq\_rep)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 45 x 4
+##    population bio_rep seq_rep     n
+##    <chr>      <chr>   <chr>   <int>
+##  1 High       1       A        4255
+##  2 High       1       B        4255
+##  3 High       1       C        4255
+##  4 High       2       A        4255
+##  5 High       2       B        4255
+##  6 High       2       C        4255
+##  7 High       3       A        4255
+##  8 High       3       B        4255
+##  9 High       3       C        4255
+## 10 Low        1       A        4255
+## # i 35 more rows
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 5. Sequencing{-}replicate concordance A/B/C}
+\CommentTok{\# ============================================================}
+
+\NormalTok{seq\_wide }\OtherTok{\textless{}{-}}\NormalTok{ surface\_long }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(ID }\SpecialCharTok{!=} \StringTok{"\_wt"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{condition =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"BR"}\NormalTok{, bio\_rep, }\StringTok{" {-} "}\NormalTok{, population)}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(ID, Barcode, condition, seq\_rep, count) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_wider}\NormalTok{(}
+    \AttributeTok{names\_from =}\NormalTok{ seq\_rep,}
+    \AttributeTok{values\_from =}\NormalTok{ count,}
+    \AttributeTok{values\_fill =} \DecValTok{0}
+\NormalTok{  )}
+
+\NormalTok{seq\_cor }\OtherTok{\textless{}{-}}\NormalTok{ seq\_wide }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(condition) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{cor\_AB =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(A }\SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(B }\SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{cor\_AC =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(A }\SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(C }\SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{cor\_BC =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(B }\SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(C }\SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \FunctionTok{starts\_with}\NormalTok{(}\StringTok{"cor\_"}\NormalTok{),}
+    \AttributeTok{names\_to =} \StringTok{"pair"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"correlation"}
+\NormalTok{  )}
+
+\NormalTok{p\_seq\_cor }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(seq\_cor, }\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ condition, }\AttributeTok{y =}\NormalTok{ correlation, }\AttributeTok{fill =}\NormalTok{ pair)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_col}\NormalTok{(}\AttributeTok{position =} \StringTok{"dodge"}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{coord\_flip}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \ConstantTok{NULL}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"Pearson correlation of log10(count + 1)"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Sequencing replicate concordance: A/B/C"}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"Pair"}
+\NormalTok{  )}
+
+\NormalTok{p\_seq\_cor}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-2.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{plot\_seq\_pair }\OtherTok{\textless{}{-}} \ControlFlowTok{function}\NormalTok{(df, xrep, yrep) \{}
+  \FunctionTok{ggplot}\NormalTok{(df, }\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =} \FunctionTok{log10}\NormalTok{(.data[[xrep]] }\SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\AttributeTok{y =} \FunctionTok{log10}\NormalTok{(.data[[yrep]] }\SpecialCharTok{+} \DecValTok{1}\NormalTok{))) }\SpecialCharTok{+}
+    \FunctionTok{geom\_point}\NormalTok{(}\AttributeTok{alpha =} \FloatTok{0.25}\NormalTok{, }\AttributeTok{size =} \FloatTok{0.5}\NormalTok{) }\SpecialCharTok{+}
+    \FunctionTok{geom\_abline}\NormalTok{(}\AttributeTok{slope =} \DecValTok{1}\NormalTok{, }\AttributeTok{intercept =} \DecValTok{0}\NormalTok{, }\AttributeTok{linetype =} \StringTok{"dashed"}\NormalTok{) }\SpecialCharTok{+}
+    \FunctionTok{facet\_wrap}\NormalTok{(}\SpecialCharTok{\textasciitilde{}}\NormalTok{ condition, }\AttributeTok{ncol =} \DecValTok{4}\NormalTok{) }\SpecialCharTok{+}
+    \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+    \FunctionTok{labs}\NormalTok{(}
+      \AttributeTok{x =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"Seq rep "}\NormalTok{, xrep, }\StringTok{" log10(count + 1)"}\NormalTok{),}
+      \AttributeTok{y =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"Seq rep "}\NormalTok{, yrep, }\StringTok{" log10(count + 1)"}\NormalTok{),}
+      \AttributeTok{title =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"Barcode concordance: "}\NormalTok{, xrep, }\StringTok{" vs "}\NormalTok{, yrep, }\StringTok{" excluding \_wt"}\NormalTok{)}
+\NormalTok{    )}
+\NormalTok{\}}
+
+\NormalTok{p\_seq\_AB }\OtherTok{\textless{}{-}} \FunctionTok{plot\_seq\_pair}\NormalTok{(seq\_wide, }\StringTok{"A"}\NormalTok{, }\StringTok{"B"}\NormalTok{)}
+\NormalTok{p\_seq\_AC }\OtherTok{\textless{}{-}} \FunctionTok{plot\_seq\_pair}\NormalTok{(seq\_wide, }\StringTok{"A"}\NormalTok{, }\StringTok{"C"}\NormalTok{)}
+\NormalTok{p\_seq\_BC }\OtherTok{\textless{}{-}} \FunctionTok{plot\_seq\_pair}\NormalTok{(seq\_wide, }\StringTok{"B"}\NormalTok{, }\StringTok{"C"}\NormalTok{)}
+
+\NormalTok{p\_seq\_AB}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-3.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_seq\_AC}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-4.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_seq\_BC}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-5.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 6. Collapse sequencing replicates within each surface sample}
+\CommentTok{\# ============================================================}
+
+\NormalTok{surface\_combined }\OtherTok{\textless{}{-}}\NormalTok{ surface\_long }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(ID, Barcode, population, bio\_rep) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}\AttributeTok{count =} \FunctionTok{sum}\NormalTok{(count), }\AttributeTok{.groups =} \StringTok{"drop"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}\AttributeTok{sample =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"ProCAR2\_"}\NormalTok{, population, }\StringTok{"\_"}\NormalTok{, bio\_rep)) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(ID, Barcode, sample, count) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_wider}\NormalTok{(}
+    \AttributeTok{names\_from =}\NormalTok{ sample,}
+    \AttributeTok{values\_from =}\NormalTok{ count,}
+    \AttributeTok{values\_fill =} \DecValTok{0}
+\NormalTok{  )}
+
+\FunctionTok{write\_csv}\NormalTok{(surface\_combined, }\StringTok{"surface\_counts\_seqreps\_collapsed.csv"}\NormalTok{)}
+
+\NormalTok{surface\_totals }\OtherTok{\textless{}{-}} \FunctionTok{colSums}\NormalTok{(surface\_combined[, }\SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{)])}
+\NormalTok{surface\_totals}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+##      ProCAR2_High_1      ProCAR2_High_2      ProCAR2_High_3       ProCAR2_Low_1 
+##              180354              190537               78817              149511 
+##       ProCAR2_Low_2       ProCAR2_Low_3       ProCAR2_Mid_1       ProCAR2_Mid_2 
+##               94104               69488              342361              225661 
+##       ProCAR2_Mid_3       ProCAR2_Neg_1       ProCAR2_Neg_2       ProCAR2_Neg_3 
+##               90790              214250               58515               60742 
+## ProCAR2_Unstained_1 ProCAR2_Unstained_2 ProCAR2_Unstained_3 
+##              145098               84501              102866
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 7. Biological replicate concordance before LowNeg merge}
+\CommentTok{\# ============================================================}
+
+\NormalTok{bio\_long\_before }\OtherTok{\textless{}{-}}\NormalTok{ surface\_combined }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(ID }\SpecialCharTok{!=} \StringTok{"\_wt"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(ID, Barcode),}
+    \AttributeTok{names\_to =} \StringTok{"sample"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"count"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{population =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\^{}ProCAR2\_([\^{}\_]+)\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+    \AttributeTok{bio\_rep =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\_([1{-}3])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{]}
+\NormalTok{  )}
+
+\NormalTok{bio\_wide\_before }\OtherTok{\textless{}{-}}\NormalTok{ bio\_long\_before }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(ID, Barcode, population, bio\_rep, count) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_wider}\NormalTok{(}
+    \AttributeTok{names\_from =}\NormalTok{ bio\_rep,}
+    \AttributeTok{values\_from =}\NormalTok{ count,}
+    \AttributeTok{values\_fill =} \DecValTok{0}
+\NormalTok{  )}
+
+\NormalTok{bio\_cor\_before }\OtherTok{\textless{}{-}}\NormalTok{ bio\_wide\_before }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(population) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{cor\_1\_2 =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{1}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{2}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{cor\_1\_3 =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{1}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{3}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{cor\_2\_3 =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{2}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{3}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \FunctionTok{starts\_with}\NormalTok{(}\StringTok{"cor\_"}\NormalTok{),}
+    \AttributeTok{names\_to =} \StringTok{"pair"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"correlation"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}\AttributeTok{stage =} \StringTok{"Before LowNeg merge"}\NormalTok{)}
+
+\NormalTok{p\_bio\_cor\_before }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(bio\_cor\_before, }\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ population, }\AttributeTok{y =}\NormalTok{ correlation, }\AttributeTok{fill =}\NormalTok{ pair)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_col}\NormalTok{(}\AttributeTok{position =} \StringTok{"dodge"}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \ConstantTok{NULL}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"Pearson correlation of log10(count + 1)"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Biological replicate concordance before LowNeg merge"}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"Pair"}
+\NormalTok{  )}
+
+\NormalTok{p\_bio\_cor\_before}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-6.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{plot\_bio\_pair }\OtherTok{\textless{}{-}} \ControlFlowTok{function}\NormalTok{(df, xrep, yrep, title\_prefix) \{}
+  \FunctionTok{ggplot}\NormalTok{(df, }\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =} \FunctionTok{log10}\NormalTok{(.data[[xrep]] }\SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\AttributeTok{y =} \FunctionTok{log10}\NormalTok{(.data[[yrep]] }\SpecialCharTok{+} \DecValTok{1}\NormalTok{))) }\SpecialCharTok{+}
+    \FunctionTok{geom\_point}\NormalTok{(}\AttributeTok{alpha =} \FloatTok{0.25}\NormalTok{, }\AttributeTok{size =} \FloatTok{0.5}\NormalTok{) }\SpecialCharTok{+}
+    \FunctionTok{geom\_abline}\NormalTok{(}\AttributeTok{slope =} \DecValTok{1}\NormalTok{, }\AttributeTok{intercept =} \DecValTok{0}\NormalTok{, }\AttributeTok{linetype =} \StringTok{"dashed"}\NormalTok{) }\SpecialCharTok{+}
+    \FunctionTok{facet\_wrap}\NormalTok{(}\SpecialCharTok{\textasciitilde{}}\NormalTok{ population, }\AttributeTok{ncol =} \DecValTok{3}\NormalTok{) }\SpecialCharTok{+}
+    \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+    \FunctionTok{labs}\NormalTok{(}
+      \AttributeTok{x =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"Bio rep "}\NormalTok{, xrep, }\StringTok{" log10(count + 1)"}\NormalTok{),}
+      \AttributeTok{y =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"Bio rep "}\NormalTok{, yrep, }\StringTok{" log10(count + 1)"}\NormalTok{),}
+      \AttributeTok{title =} \FunctionTok{paste0}\NormalTok{(title\_prefix, }\StringTok{": "}\NormalTok{, xrep, }\StringTok{" vs "}\NormalTok{, yrep, }\StringTok{" excluding \_wt"}\NormalTok{)}
+\NormalTok{    )}
+\NormalTok{\}}
+
+\NormalTok{p\_bio\_before\_12 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(bio\_wide\_before, }\StringTok{"1"}\NormalTok{, }\StringTok{"2"}\NormalTok{, }\StringTok{"Before LowNeg merge"}\NormalTok{)}
+\NormalTok{p\_bio\_before\_13 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(bio\_wide\_before, }\StringTok{"1"}\NormalTok{, }\StringTok{"3"}\NormalTok{, }\StringTok{"Before LowNeg merge"}\NormalTok{)}
+\NormalTok{p\_bio\_before\_23 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(bio\_wide\_before, }\StringTok{"2"}\NormalTok{, }\StringTok{"3"}\NormalTok{, }\StringTok{"Before LowNeg merge"}\NormalTok{)}
+
+\NormalTok{p\_bio\_before\_12}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-7.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_bio\_before\_13}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-8.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_bio\_before\_23}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-9.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 8. Merge Low + Neg into LowNeg}
+\CommentTok{\# ============================================================}
+
+\NormalTok{surface\_merged\_long }\OtherTok{\textless{}{-}}\NormalTok{ surface\_combined }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(ID, Barcode),}
+    \AttributeTok{names\_to =} \StringTok{"sample"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"count"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{population =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\^{}ProCAR2\_([\^{}\_]+)\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+    \AttributeTok{bio\_rep =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\_([1{-}3])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+    \AttributeTok{population\_merged =} \FunctionTok{case\_when}\NormalTok{(}
+\NormalTok{      population }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"Low"}\NormalTok{, }\StringTok{"Neg"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"LowNeg"}\NormalTok{,}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}}\NormalTok{ population}
+\NormalTok{    ),}
+    \AttributeTok{merged\_sample =} \FunctionTok{paste0}\NormalTok{(}\StringTok{"ProCAR2\_"}\NormalTok{, population\_merged, }\StringTok{"\_"}\NormalTok{, bio\_rep)}
+\NormalTok{  )}
+
+\NormalTok{surface\_merged\_counts }\OtherTok{\textless{}{-}}\NormalTok{ surface\_merged\_long }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(ID, Barcode, merged\_sample) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}\AttributeTok{count =} \FunctionTok{sum}\NormalTok{(count), }\AttributeTok{.groups =} \StringTok{"drop"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_wider}\NormalTok{(}
+    \AttributeTok{names\_from =}\NormalTok{ merged\_sample,}
+    \AttributeTok{values\_from =}\NormalTok{ count,}
+    \AttributeTok{values\_fill =} \DecValTok{0}
+\NormalTok{  )}
+
+\FunctionTok{write\_csv}\NormalTok{(surface\_merged\_counts, }\StringTok{"surface\_counts\_LowNeg\_merged.csv"}\NormalTok{)}
+
+\NormalTok{merged\_totals }\OtherTok{\textless{}{-}} \FunctionTok{colSums}\NormalTok{(surface\_merged\_counts[, }\SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(}\DecValTok{1}\NormalTok{, }\DecValTok{2}\NormalTok{)])}
+\NormalTok{merged\_totals}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+##      ProCAR2_High_1      ProCAR2_High_2      ProCAR2_High_3    ProCAR2_LowNeg_1 
+##              180354              190537               78817              363761 
+##    ProCAR2_LowNeg_2    ProCAR2_LowNeg_3       ProCAR2_Mid_1       ProCAR2_Mid_2 
+##              152619              130230              342361              225661 
+##       ProCAR2_Mid_3 ProCAR2_Unstained_1 ProCAR2_Unstained_2 ProCAR2_Unstained_3 
+##               90790              145098               84501              102866
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 9. Biological replicate concordance after LowNeg merge}
+\CommentTok{\# ============================================================}
+
+\NormalTok{bio\_long\_after }\OtherTok{\textless{}{-}}\NormalTok{ surface\_merged\_counts }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(ID }\SpecialCharTok{!=} \StringTok{"\_wt"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(ID, Barcode),}
+    \AttributeTok{names\_to =} \StringTok{"sample"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"count"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{population =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\^{}ProCAR2\_([\^{}\_]+)\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+    \AttributeTok{bio\_rep =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\_([1{-}3])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{]}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(population }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"High"}\NormalTok{, }\StringTok{"Mid"}\NormalTok{, }\StringTok{"LowNeg"}\NormalTok{, }\StringTok{"Unstained"}\NormalTok{))}
+
+\NormalTok{bio\_wide\_after }\OtherTok{\textless{}{-}}\NormalTok{ bio\_long\_after }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(ID, Barcode, population, bio\_rep, count) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_wider}\NormalTok{(}
+    \AttributeTok{names\_from =}\NormalTok{ bio\_rep,}
+    \AttributeTok{values\_from =}\NormalTok{ count,}
+    \AttributeTok{values\_fill =} \DecValTok{0}
+\NormalTok{  )}
+
+\NormalTok{bio\_cor\_after }\OtherTok{\textless{}{-}}\NormalTok{ bio\_wide\_after }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(population) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{cor\_1\_2 =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{1}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{2}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{cor\_1\_3 =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{1}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{3}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{cor\_2\_3 =} \FunctionTok{cor}\NormalTok{(}\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{2}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{), }\FunctionTok{log10}\NormalTok{(}\StringTok{\textasciigrave{}}\AttributeTok{3}\StringTok{\textasciigrave{}} \SpecialCharTok{+} \DecValTok{1}\NormalTok{)),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \FunctionTok{starts\_with}\NormalTok{(}\StringTok{"cor\_"}\NormalTok{),}
+    \AttributeTok{names\_to =} \StringTok{"pair"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"correlation"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}\AttributeTok{stage =} \StringTok{"After LowNeg merge"}\NormalTok{)}
+
+\NormalTok{p\_bio\_cor\_after }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(bio\_cor\_after, }\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ population, }\AttributeTok{y =}\NormalTok{ correlation, }\AttributeTok{fill =}\NormalTok{ pair)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_col}\NormalTok{(}\AttributeTok{position =} \StringTok{"dodge"}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \ConstantTok{NULL}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"Pearson correlation of log10(count + 1)"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Biological replicate concordance after LowNeg merge"}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"Pair"}
+\NormalTok{  )}
+
+\NormalTok{p\_bio\_cor\_after}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-10.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_bio\_after\_12 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(bio\_wide\_after, }\StringTok{"1"}\NormalTok{, }\StringTok{"2"}\NormalTok{, }\StringTok{"After LowNeg merge"}\NormalTok{)}
+\NormalTok{p\_bio\_after\_13 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(bio\_wide\_after, }\StringTok{"1"}\NormalTok{, }\StringTok{"3"}\NormalTok{, }\StringTok{"After LowNeg merge"}\NormalTok{)}
+\NormalTok{p\_bio\_after\_23 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(bio\_wide\_after, }\StringTok{"2"}\NormalTok{, }\StringTok{"3"}\NormalTok{, }\StringTok{"After LowNeg merge"}\NormalTok{)}
+
+\NormalTok{p\_bio\_after\_12}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-11.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_bio\_after\_13}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-12.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_bio\_after\_23}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-13.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{cor\_comparison }\OtherTok{\textless{}{-}} \FunctionTok{bind\_rows}\NormalTok{(bio\_cor\_before, bio\_cor\_after)}
+
+\FunctionTok{write\_csv}\NormalTok{(cor\_comparison, }\StringTok{"surface\_bio\_replicate\_correlations\_before\_after\_LowNeg.csv"}\NormalTok{)}
+
+\NormalTok{cor\_comparison}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 27 x 4
+##    population pair    correlation stage              
+##    <chr>      <chr>         <dbl> <chr>              
+##  1 High       cor_1_2       0.936 Before LowNeg merge
+##  2 High       cor_1_3       0.915 Before LowNeg merge
+##  3 High       cor_2_3       0.908 Before LowNeg merge
+##  4 Low        cor_1_2       0.711 Before LowNeg merge
+##  5 Low        cor_1_3       0.735 Before LowNeg merge
+##  6 Low        cor_2_3       0.705 Before LowNeg merge
+##  7 Mid        cor_1_2       0.933 Before LowNeg merge
+##  8 Mid        cor_1_3       0.905 Before LowNeg merge
+##  9 Mid        cor_2_3       0.905 Before LowNeg merge
+## 10 Neg        cor_1_2       0.678 Before LowNeg merge
+## # i 17 more rows
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 10. edgeR TMM normalisation on surface{-}only merged counts}
+\CommentTok{\# ============================================================}
+
+\NormalTok{count\_mat }\OtherTok{\textless{}{-}}\NormalTok{ surface\_merged\_counts }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(}\SpecialCharTok{{-}}\NormalTok{ID, }\SpecialCharTok{{-}}\NormalTok{Barcode) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{as.matrix}\NormalTok{()}
+
+\FunctionTok{rownames}\NormalTok{(count\_mat) }\OtherTok{\textless{}{-}}\NormalTok{ surface\_merged\_counts}\SpecialCharTok{$}\NormalTok{ID}
+
+\NormalTok{keep }\OtherTok{\textless{}{-}} \FunctionTok{rowSums}\NormalTok{(count\_mat) }\SpecialCharTok{\textgreater{}=}\NormalTok{ min\_total\_count}
+\NormalTok{count\_mat\_filt }\OtherTok{\textless{}{-}}\NormalTok{ count\_mat[keep, ]}
+
+\NormalTok{surface\_merged\_counts\_filt }\OtherTok{\textless{}{-}}\NormalTok{ surface\_merged\_counts }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(ID }\SpecialCharTok{\%in\%} \FunctionTok{rownames}\NormalTok{(count\_mat\_filt))}
+
+\NormalTok{y }\OtherTok{\textless{}{-}} \FunctionTok{DGEList}\NormalTok{(}\AttributeTok{counts =}\NormalTok{ count\_mat\_filt)}
+\NormalTok{y }\OtherTok{\textless{}{-}} \FunctionTok{calcNormFactors}\NormalTok{(y)}
+
+\NormalTok{logCPM }\OtherTok{\textless{}{-}} \FunctionTok{cpm}\NormalTok{(y, }\AttributeTok{log =} \ConstantTok{TRUE}\NormalTok{, }\AttributeTok{prior.count =} \DecValTok{1}\NormalTok{)}
+
+\NormalTok{y}\SpecialCharTok{$}\NormalTok{samples}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+##                     group lib.size norm.factors
+## ProCAR2_High_1          1   180241    1.1368834
+## ProCAR2_High_2          1   190430    1.1475917
+## ProCAR2_High_3          1    78770    1.1086044
+## ProCAR2_LowNeg_1        1   363630    0.5762728
+## ProCAR2_LowNeg_2        1   152557    0.7369225
+## ProCAR2_LowNeg_3        1   130175    0.8534945
+## ProCAR2_Mid_1           1   342192    1.1131665
+## ProCAR2_Mid_2           1   225539    1.1205748
+## ProCAR2_Mid_3           1    90742    1.1016351
+## ProCAR2_Unstained_1     1   145018    1.1439284
+## ProCAR2_Unstained_2     1    84452    1.0778230
+## ProCAR2_Unstained_3     1   102798    1.1258600
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{tmm\_df }\OtherTok{\textless{}{-}}\NormalTok{ y}\SpecialCharTok{$}\NormalTok{samples }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{as.data.frame}\NormalTok{() }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{rownames\_to\_column}\NormalTok{(}\StringTok{"sample"}\NormalTok{)}
+
+\NormalTok{p\_tmm }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(tmm\_df, }\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =} \FunctionTok{reorder}\NormalTok{(sample, norm.factors), }\AttributeTok{y =}\NormalTok{ norm.factors)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_col}\NormalTok{(}\AttributeTok{fill =} \StringTok{"grey70"}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{geom\_hline}\NormalTok{(}\AttributeTok{yintercept =} \DecValTok{1}\NormalTok{, }\AttributeTok{linetype =} \StringTok{"dashed"}\NormalTok{, }\AttributeTok{colour =} \StringTok{"red"}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{coord\_flip}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \ConstantTok{NULL}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"TMM norm factor"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"TMM normalisation factors: surface{-}only samples"}
+\NormalTok{  )}
+
+\NormalTok{p\_tmm}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-5-14.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# logCPM replicate concordance}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{logCPM\_df }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(logCPM) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{rownames\_to\_column}\NormalTok{(}\StringTok{"ID"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{left\_join}\NormalTok{(}
+\NormalTok{    surface\_merged\_counts }\SpecialCharTok{\%\textgreater{}\%} \FunctionTok{select}\NormalTok{(ID, Barcode),}
+    \AttributeTok{by =} \StringTok{"ID"}
+\NormalTok{  )}
+
+\NormalTok{log\_wide }\OtherTok{\textless{}{-}}\NormalTok{ logCPM\_df }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(ID, Barcode),}
+    \AttributeTok{names\_to =} \StringTok{"sample"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"logCPM"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{population =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\^{}ProCAR2\_([\^{}\_]+)\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+    \AttributeTok{bio\_rep =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\_([1{-}3])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{]}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(ID }\SpecialCharTok{!=} \StringTok{"\_wt"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(ID, Barcode, population, bio\_rep, logCPM) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_wider}\NormalTok{(}
+    \AttributeTok{names\_from =}\NormalTok{ bio\_rep,}
+    \AttributeTok{values\_from =}\NormalTok{ logCPM}
+\NormalTok{  )}
+
+\NormalTok{p\_logCPM\_12 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(log\_wide, }\StringTok{"1"}\NormalTok{, }\StringTok{"2"}\NormalTok{, }\StringTok{"TMM logCPM"}\NormalTok{)}
+\NormalTok{p\_logCPM\_13 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(log\_wide, }\StringTok{"1"}\NormalTok{, }\StringTok{"3"}\NormalTok{, }\StringTok{"TMM logCPM"}\NormalTok{)}
+\NormalTok{p\_logCPM\_23 }\OtherTok{\textless{}{-}} \FunctionTok{plot\_bio\_pair}\NormalTok{(log\_wide, }\StringTok{"2"}\NormalTok{, }\StringTok{"3"}\NormalTok{, }\StringTok{"TMM logCPM"}\NormalTok{)}
+
+\NormalTok{p\_logCPM\_12}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-7-1.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_logCPM\_13}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-7-2.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_logCPM\_23}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-7-3.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# ============================================================}
+\CommentTok{\# 11. Surface score calculation}
+\CommentTok{\# ============================================================}
+
+\NormalTok{cpm\_df }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(}\DecValTok{2}\SpecialCharTok{\^{}}\NormalTok{logCPM) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{rownames\_to\_column}\NormalTok{(}\StringTok{"ID"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{left\_join}\NormalTok{(}
+\NormalTok{    surface\_merged\_counts }\SpecialCharTok{\%\textgreater{}\%} \FunctionTok{select}\NormalTok{(ID, Barcode),}
+    \AttributeTok{by =} \StringTok{"ID"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{relocate}\NormalTok{(ID, Barcode)}
+
+\NormalTok{score\_long }\OtherTok{\textless{}{-}}\NormalTok{ cpm\_df }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{pivot\_longer}\NormalTok{(}
+    \AttributeTok{cols =} \SpecialCharTok{{-}}\FunctionTok{c}\NormalTok{(ID, Barcode),}
+    \AttributeTok{names\_to =} \StringTok{"sample"}\NormalTok{,}
+    \AttributeTok{values\_to =} \StringTok{"cpm"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{population =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\^{}ProCAR2\_([\^{}\_]+)\_"}\NormalTok{)[, }\DecValTok{2}\NormalTok{],}
+    \AttributeTok{bio\_rep =} \FunctionTok{str\_match}\NormalTok{(sample, }\StringTok{"\_([1{-}3])$"}\NormalTok{)[, }\DecValTok{2}\NormalTok{]}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(population }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"High"}\NormalTok{, }\StringTok{"Mid"}\NormalTok{, }\StringTok{"LowNeg"}\NormalTok{)) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{left\_join}\NormalTok{(cell\_yields, }\AttributeTok{by =} \StringTok{"population"}\NormalTok{) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{abundance =}\NormalTok{ cpm }\SpecialCharTok{*}\NormalTok{ cells\_sorted,}
+    \AttributeTok{bin\_value =} \FunctionTok{case\_when}\NormalTok{(}
+\NormalTok{      population }\SpecialCharTok{==} \StringTok{"LowNeg"} \SpecialCharTok{\textasciitilde{}} \DecValTok{0}\NormalTok{,}
+\NormalTok{      population }\SpecialCharTok{==} \StringTok{"Mid"}    \SpecialCharTok{\textasciitilde{}} \DecValTok{1}\NormalTok{,}
+\NormalTok{      population }\SpecialCharTok{==} \StringTok{"High"}   \SpecialCharTok{\textasciitilde{}} \DecValTok{2}
+\NormalTok{    )}
+\NormalTok{  )}
+
+\NormalTok{barcode\_scores }\OtherTok{\textless{}{-}}\NormalTok{ score\_long }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(ID, Barcode, bio\_rep) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{total\_abundance =} \FunctionTok{sum}\NormalTok{(abundance),}
+    \AttributeTok{score =} \FunctionTok{sum}\NormalTok{((abundance }\SpecialCharTok{/}\NormalTok{ total\_abundance) }\SpecialCharTok{*}\NormalTok{ bin\_value),}
+    \AttributeTok{high\_fraction =} \FunctionTok{sum}\NormalTok{(abundance[population }\SpecialCharTok{==} \StringTok{"High"}\NormalTok{]) }\SpecialCharTok{/}\NormalTok{ total\_abundance,}
+    \AttributeTok{mid\_fraction =} \FunctionTok{sum}\NormalTok{(abundance[population }\SpecialCharTok{==} \StringTok{"Mid"}\NormalTok{]) }\SpecialCharTok{/}\NormalTok{ total\_abundance,}
+    \AttributeTok{lowneg\_fraction =} \FunctionTok{sum}\NormalTok{(abundance[population }\SpecialCharTok{==} \StringTok{"LowNeg"}\NormalTok{]) }\SpecialCharTok{/}\NormalTok{ total\_abundance,}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  )}
+
+\NormalTok{barcode\_summary }\OtherTok{\textless{}{-}}\NormalTok{ barcode\_scores }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(ID, Barcode) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{mean\_score =} \FunctionTok{mean}\NormalTok{(score, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{sd\_score =} \FunctionTok{sd}\NormalTok{(score, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{mean\_high =} \FunctionTok{mean}\NormalTok{(high\_fraction, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{mean\_mid =} \FunctionTok{mean}\NormalTok{(mid\_fraction, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{mean\_lowneg =} \FunctionTok{mean}\NormalTok{(lowneg\_fraction, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{variant\_class =} \FunctionTok{case\_when}\NormalTok{(}
+      \FunctionTok{str\_detect}\NormalTok{(ID, }\StringTok{"p}\SpecialCharTok{\textbackslash{}\textbackslash{}}\StringTok{.(Trp1|Leu2|Thr3)([\^{}0{-}9]|$).*Stop"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"Early STOP"}\NormalTok{,}
+      \FunctionTok{str\_detect}\NormalTok{(ID, }\StringTok{"\_sy"}\NormalTok{) }\SpecialCharTok{\textasciitilde{}} \StringTok{"SY"}\NormalTok{,}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}} \StringTok{"Other"}
+\NormalTok{    )}
+\NormalTok{  )}
+
+\FunctionTok{write\_csv}\NormalTok{(barcode\_scores, }\StringTok{"surface\_barcode\_scores\_by\_biorep.csv"}\NormalTok{)}
+\FunctionTok{write\_csv}\NormalTok{(barcode\_summary, }\StringTok{"surface\_barcode\_scores\_summary.csv"}\NormalTok{)}
+
+\CommentTok{\# ============================================================}
+\CommentTok{\# 12. Score QC and control normalisation}
+\CommentTok{\# ============================================================}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Score correlations}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{score\_correlations }\OtherTok{\textless{}{-}}\NormalTok{ barcode\_summary }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{cor\_lowneg\_score =} \FunctionTok{cor}\NormalTok{(mean\_lowneg, mean\_score, }\AttributeTok{use =} \StringTok{"complete.obs"}\NormalTok{),}
+    \AttributeTok{cor\_high\_score =} \FunctionTok{cor}\NormalTok{(mean\_high, mean\_score, }\AttributeTok{use =} \StringTok{"complete.obs"}\NormalTok{),}
+    \AttributeTok{cor\_mid\_score =} \FunctionTok{cor}\NormalTok{(mean\_mid, mean\_score, }\AttributeTok{use =} \StringTok{"complete.obs"}\NormalTok{),}
+    \AttributeTok{cor\_score\_1\_minus\_lowneg =} \FunctionTok{cor}\NormalTok{(mean\_score, }\DecValTok{1} \SpecialCharTok{{-}}\NormalTok{ mean\_lowneg, }\AttributeTok{use =} \StringTok{"complete.obs"}\NormalTok{)}
+\NormalTok{  )}
+
+\NormalTok{score\_correlations}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 1 x 4
+##   cor_lowneg_score cor_high_score cor_mid_score cor_score_1_minus_lowneg
+##              <dbl>          <dbl>         <dbl>                    <dbl>
+## 1           -0.935          0.916         0.176                    0.935
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Control means: \_sy = 1, Early STOP = 0}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{score\_table }\OtherTok{\textless{}{-}}\NormalTok{ barcode\_summary }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(}
+\NormalTok{    ID, Barcode,}
+\NormalTok{    mean\_score, sd\_score,}
+\NormalTok{    mean\_high, mean\_mid, mean\_lowneg,}
+\NormalTok{    variant\_class}
+\NormalTok{  )}
+
+\NormalTok{control\_means }\OtherTok{\textless{}{-}}\NormalTok{ score\_table }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{sy\_mean =} \FunctionTok{mean}\NormalTok{(mean\_score[variant\_class }\SpecialCharTok{==} \StringTok{"SY"}\NormalTok{], }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{early\_stop\_mean =} \FunctionTok{mean}\NormalTok{(mean\_score[variant\_class }\SpecialCharTok{==} \StringTok{"Early STOP"}\NormalTok{], }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{)}
+\NormalTok{  )}
+
+\NormalTok{control\_means}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 1 x 2
+##   sy_mean early_stop_mean
+##     <dbl>           <dbl>
+## 1    1.22           0.478
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{sy\_mean }\OtherTok{\textless{}{-}}\NormalTok{ control\_means}\SpecialCharTok{$}\NormalTok{sy\_mean}
+\NormalTok{early\_stop\_mean }\OtherTok{\textless{}{-}}\NormalTok{ control\_means}\SpecialCharTok{$}\NormalTok{early\_stop\_mean}
+
+\NormalTok{score\_table\_norm }\OtherTok{\textless{}{-}}\NormalTok{ score\_table }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{score\_norm =}\NormalTok{ (mean\_score }\SpecialCharTok{{-}}\NormalTok{ early\_stop\_mean) }\SpecialCharTok{/}\NormalTok{ (sy\_mean }\SpecialCharTok{{-}}\NormalTok{ early\_stop\_mean)}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{arrange}\NormalTok{(score\_norm)}
+
+\FunctionTok{write\_csv}\NormalTok{(score\_table\_norm, }\StringTok{"surface\_barcode\_scores\_normalised.csv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Control summaries}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{control\_summary }\OtherTok{\textless{}{-}}\NormalTok{ score\_table\_norm }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(variant\_class) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{n =} \FunctionTok{n}\NormalTok{(),}
+    \AttributeTok{mean\_raw\_score =} \FunctionTok{mean}\NormalTok{(mean\_score, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{sd\_raw\_score =} \FunctionTok{sd}\NormalTok{(mean\_score, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{mean\_norm\_score =} \FunctionTok{mean}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{sd\_norm\_score =} \FunctionTok{sd}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{median\_norm\_score =} \FunctionTok{median}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  )}
+
+\NormalTok{control\_summary}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 3 x 7
+##   variant_class     n mean_raw_score sd_raw_score mean_norm_score sd_norm_score
+##   <chr>         <int>          <dbl>        <dbl>           <dbl>         <dbl>
+## 1 Early STOP       90          0.478       0.121        -9.87e-18         0.163
+## 2 Other          3399          1.26        0.212         1.06e+ 0         0.285
+## 3 SY               14          1.22        0.0988        1   e+ 0         0.133
+## # i 1 more variable: median_norm_score <dbl>
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{write\_csv}\NormalTok{(control\_summary, }\StringTok{"surface\_score\_control\_summary.csv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Final score scatter plot}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_score\_scatter }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(score\_table\_norm, }\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ mean\_lowneg, }\AttributeTok{y =}\NormalTok{ score\_norm)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_point}\NormalTok{(}\AttributeTok{alpha =} \FloatTok{0.2}\NormalTok{, }\AttributeTok{size =} \FloatTok{0.6}\NormalTok{, }\AttributeTok{colour =} \StringTok{"grey60"}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{geom\_point}\NormalTok{(}
+    \AttributeTok{data =} \FunctionTok{filter}\NormalTok{(score\_table\_norm, variant\_class }\SpecialCharTok{==} \StringTok{"Early STOP"}\NormalTok{),}
+    \AttributeTok{colour =} \StringTok{"blue"}\NormalTok{,}
+    \AttributeTok{alpha =} \FloatTok{0.75}\NormalTok{,}
+    \AttributeTok{size =} \FloatTok{1.2}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{geom\_point}\NormalTok{(}
+    \AttributeTok{data =} \FunctionTok{filter}\NormalTok{(score\_table\_norm, variant\_class }\SpecialCharTok{==} \StringTok{"SY"}\NormalTok{),}
+    \AttributeTok{colour =} \StringTok{"red"}\NormalTok{,}
+    \AttributeTok{alpha =} \FloatTok{0.75}\NormalTok{,}
+    \AttributeTok{size =} \FloatTok{1.2}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \StringTok{"Mean LowNeg fraction"}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"Normalised surface{-}expression score"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Surface{-}expression score versus LowNeg enrichment"}\NormalTok{,}
+    \AttributeTok{subtitle =} \StringTok{"Surface sort only; BioReps 1–3; Early STOP mean = 0, \_sy mean = 1"}
+\NormalTok{  )}
+
+\NormalTok{p\_score\_scatter}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-15-1.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Overlaid density{-}normalised histograms}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{hist\_df }\OtherTok{\textless{}{-}}\NormalTok{ score\_table\_norm }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{plot\_class =} \FunctionTok{case\_when}\NormalTok{(}
+\NormalTok{      variant\_class }\SpecialCharTok{==} \StringTok{"Early STOP"} \SpecialCharTok{\textasciitilde{}} \StringTok{"Early STOP"}\NormalTok{,}
+\NormalTok{      variant\_class }\SpecialCharTok{==} \StringTok{"SY"} \SpecialCharTok{\textasciitilde{}} \StringTok{"\_sy"}\NormalTok{,}
+      \ConstantTok{TRUE} \SpecialCharTok{\textasciitilde{}} \StringTok{"All variants"}
+\NormalTok{    )}
+\NormalTok{  )}
+
+\NormalTok{p\_score\_hist }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{geom\_histogram}\NormalTok{(}
+    \AttributeTok{data =}\NormalTok{ hist\_df,}
+    \FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ score\_norm, }\AttributeTok{y =} \FunctionTok{after\_stat}\NormalTok{(density)),}
+    \AttributeTok{bins =} \DecValTok{60}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"grey70"}\NormalTok{,}
+    \AttributeTok{colour =} \StringTok{"grey40"}\NormalTok{,}
+    \AttributeTok{alpha =} \FloatTok{0.35}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{geom\_histogram}\NormalTok{(}
+    \AttributeTok{data =} \FunctionTok{filter}\NormalTok{(hist\_df, plot\_class }\SpecialCharTok{==} \StringTok{"Early STOP"}\NormalTok{),}
+    \FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ score\_norm, }\AttributeTok{y =} \FunctionTok{after\_stat}\NormalTok{(density)),}
+    \AttributeTok{bins =} \DecValTok{30}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"blue"}\NormalTok{,}
+    \AttributeTok{alpha =} \FloatTok{0.45}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{geom\_histogram}\NormalTok{(}
+    \AttributeTok{data =} \FunctionTok{filter}\NormalTok{(hist\_df, plot\_class }\SpecialCharTok{==} \StringTok{"\_sy"}\NormalTok{),}
+    \FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ score\_norm, }\AttributeTok{y =} \FunctionTok{after\_stat}\NormalTok{(density)),}
+    \AttributeTok{bins =} \DecValTok{30}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"red"}\NormalTok{,}
+    \AttributeTok{alpha =} \FloatTok{0.45}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \StringTok{"Normalised surface{-}expression score"}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"Density"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Distribution of normalised barcode scores"}\NormalTok{,}
+    \AttributeTok{subtitle =} \StringTok{"Early STOP mean = 0; \_sy mean = 1"}
+\NormalTok{  )}
+
+\NormalTok{p\_score\_hist}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-17-1.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# SSMD: \_sy versus Early STOP}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{ssmd\_stats }\OtherTok{\textless{}{-}}\NormalTok{ score\_table\_norm }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(variant\_class }\SpecialCharTok{\%in\%} \FunctionTok{c}\NormalTok{(}\StringTok{"SY"}\NormalTok{, }\StringTok{"Early STOP"}\NormalTok{)) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(variant\_class) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{mean\_score =} \FunctionTok{mean}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{sd\_score =} \FunctionTok{sd}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{n =} \FunctionTok{n}\NormalTok{(),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  )}
+
+\NormalTok{ssmd\_stats}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 2 x 4
+##   variant_class mean_score sd_score     n
+##   <chr>              <dbl>    <dbl> <int>
+## 1 Early STOP     -9.87e-18    0.163    90
+## 2 SY              1   e+ 0    0.133    14
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{mu\_sy }\OtherTok{\textless{}{-}}\NormalTok{ ssmd\_stats}\SpecialCharTok{$}\NormalTok{mean\_score[ssmd\_stats}\SpecialCharTok{$}\NormalTok{variant\_class }\SpecialCharTok{==} \StringTok{"SY"}\NormalTok{]}
+\NormalTok{sd\_sy }\OtherTok{\textless{}{-}}\NormalTok{ ssmd\_stats}\SpecialCharTok{$}\NormalTok{sd\_score[ssmd\_stats}\SpecialCharTok{$}\NormalTok{variant\_class }\SpecialCharTok{==} \StringTok{"SY"}\NormalTok{]}
+
+\NormalTok{mu\_stop }\OtherTok{\textless{}{-}}\NormalTok{ ssmd\_stats}\SpecialCharTok{$}\NormalTok{mean\_score[ssmd\_stats}\SpecialCharTok{$}\NormalTok{variant\_class }\SpecialCharTok{==} \StringTok{"Early STOP"}\NormalTok{]}
+\NormalTok{sd\_stop }\OtherTok{\textless{}{-}}\NormalTok{ ssmd\_stats}\SpecialCharTok{$}\NormalTok{sd\_score[ssmd\_stats}\SpecialCharTok{$}\NormalTok{variant\_class }\SpecialCharTok{==} \StringTok{"Early STOP"}\NormalTok{]}
+
+\NormalTok{ssmd }\OtherTok{\textless{}{-}}\NormalTok{ (mu\_sy }\SpecialCharTok{{-}}\NormalTok{ mu\_stop) }\SpecialCharTok{/} \FunctionTok{sqrt}\NormalTok{(sd\_sy}\SpecialCharTok{\^{}}\DecValTok{2} \SpecialCharTok{+}\NormalTok{ sd\_stop}\SpecialCharTok{\^{}}\DecValTok{2}\NormalTok{)}
+
+\NormalTok{ssmd}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## [1] 4.756025
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{write\_csv}\NormalTok{(ssmd\_stats, }\StringTok{"surface\_score\_ssmd\_control\_stats.csv"}\NormalTok{)}
+
+\CommentTok{\# ============================================================}
+\CommentTok{\# 13. Insertion heatmap: p.Trp1\_Leu2insXxxYyy}
+\CommentTok{\# ============================================================}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Normalise per{-}biorep scores using control means from barcode\_summary}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{barcode\_scores\_norm }\OtherTok{\textless{}{-}}\NormalTok{ barcode\_scores }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{score\_norm =}\NormalTok{ (score }\SpecialCharTok{{-}}\NormalTok{ early\_stop\_mean) }\SpecialCharTok{/}\NormalTok{ (sy\_mean }\SpecialCharTok{{-}}\NormalTok{ early\_stop\_mean)}
+\NormalTok{  )}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Parse insertion amino acids}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{insert\_scores }\OtherTok{\textless{}{-}}\NormalTok{ barcode\_scores\_norm }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{ins\_aa1 =} \FunctionTok{str\_match}\NormalTok{(ID, ins\_pattern)[, }\DecValTok{2}\NormalTok{],}
+    \AttributeTok{ins\_aa2 =} \FunctionTok{str\_match}\NormalTok{(ID, ins\_pattern)[, }\DecValTok{3}\NormalTok{]}
+\NormalTok{  ) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{filter}\NormalTok{(}\SpecialCharTok{!}\FunctionTok{is.na}\NormalTok{(ins\_aa1), }\SpecialCharTok{!}\FunctionTok{is.na}\NormalTok{(ins\_aa2)) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{mutate}\NormalTok{(}
+    \AttributeTok{ins\_aa1 =} \FunctionTok{factor}\NormalTok{(ins\_aa1, }\AttributeTok{levels =}\NormalTok{ aa\_order),}
+    \AttributeTok{ins\_aa2 =} \FunctionTok{factor}\NormalTok{(ins\_aa2, }\AttributeTok{levels =}\NormalTok{ aa\_order)}
+\NormalTok{  )}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Collapse internal barcode/codon replicates within biological replicate}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{insert\_by\_biorep }\OtherTok{\textless{}{-}}\NormalTok{ insert\_scores }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(ins\_aa1, ins\_aa2, bio\_rep) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{score\_norm =} \FunctionTok{mean}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{n\_barcodes\_this\_biorep =} \FunctionTok{n\_distinct}\NormalTok{(Barcode),}
+    \AttributeTok{internal\_barcode\_sd =} \FunctionTok{sd}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  )}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Summarise across biological replicates}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{insert\_summary }\OtherTok{\textless{}{-}}\NormalTok{ insert\_by\_biorep }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(ins\_aa1, ins\_aa2) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{mean\_score\_norm =} \FunctionTok{mean}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{sd\_biorep =} \FunctionTok{sd}\NormalTok{(score\_norm, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{sem\_biorep =}\NormalTok{ sd\_biorep }\SpecialCharTok{/} \FunctionTok{sqrt}\NormalTok{(}\FunctionTok{sum}\NormalTok{(}\SpecialCharTok{!}\FunctionTok{is.na}\NormalTok{(score\_norm))),}
+    \AttributeTok{n\_bioreps =} \FunctionTok{sum}\NormalTok{(}\SpecialCharTok{!}\FunctionTok{is.na}\NormalTok{(score\_norm)),}
+    \AttributeTok{mean\_internal\_barcode\_sd =} \FunctionTok{mean}\NormalTok{(internal\_barcode\_sd, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{mean\_n\_barcodes\_per\_biorep =} \FunctionTok{mean}\NormalTok{(n\_barcodes\_this\_biorep, }\AttributeTok{na.rm =} \ConstantTok{TRUE}\NormalTok{),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  )}
+
+\NormalTok{barcode\_replication }\OtherTok{\textless{}{-}}\NormalTok{ insert\_scores }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{group\_by}\NormalTok{(ins\_aa1, ins\_aa2) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{summarise}\NormalTok{(}
+    \AttributeTok{n\_barcodes\_total =} \FunctionTok{n\_distinct}\NormalTok{(Barcode),}
+    \AttributeTok{.groups =} \StringTok{"drop"}
+\NormalTok{  )}
+
+\NormalTok{insert\_summary }\OtherTok{\textless{}{-}}\NormalTok{ insert\_summary }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{left\_join}\NormalTok{(barcode\_replication, }\AttributeTok{by =} \FunctionTok{c}\NormalTok{(}\StringTok{"ins\_aa1"}\NormalTok{, }\StringTok{"ins\_aa2"}\NormalTok{))}
+
+\NormalTok{insert\_summary\_full }\OtherTok{\textless{}{-}}\NormalTok{ insert\_summary }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{complete}\NormalTok{(}
+    \AttributeTok{ins\_aa1 =} \FunctionTok{factor}\NormalTok{(ins\_aa1, }\AttributeTok{levels =}\NormalTok{ aa\_order),}
+    \AttributeTok{ins\_aa2 =} \FunctionTok{factor}\NormalTok{(ins\_aa2, }\AttributeTok{levels =}\NormalTok{ aa\_order)}
+\NormalTok{  )}
+
+\FunctionTok{write\_csv}\NormalTok{(insert\_by\_biorep, }\StringTok{"surface\_insertion\_scores\_by\_biorep.csv"}\NormalTok{)}
+\FunctionTok{write\_csv}\NormalTok{(insert\_summary, }\StringTok{"surface\_insertion\_scores\_summary.csv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Heatmap: mean score}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_insert\_heatmap }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(}
+\NormalTok{  insert\_summary\_full,}
+  \FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ ins\_aa2, }\AttributeTok{y =}\NormalTok{ ins\_aa1, }\AttributeTok{fill =}\NormalTok{ mean\_score\_norm)}
+\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{geom\_tile}\NormalTok{(}\AttributeTok{colour =} \StringTok{"white"}\NormalTok{, }\AttributeTok{linewidth =} \FloatTok{0.3}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{coord\_equal}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme}\NormalTok{(}
+    \AttributeTok{axis.text.x =} \FunctionTok{element\_text}\NormalTok{(}\AttributeTok{angle =} \DecValTok{90}\NormalTok{, }\AttributeTok{hjust =} \DecValTok{0}\NormalTok{),}
+    \AttributeTok{panel.grid =} \FunctionTok{element\_blank}\NormalTok{()}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{scale\_x\_discrete}\NormalTok{(}
+    \AttributeTok{limits =} \FunctionTok{rev}\NormalTok{(aa\_order),}
+    \AttributeTok{position =} \StringTok{"top"}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{scale\_fill\_gradient2}\NormalTok{(}
+    \AttributeTok{low =} \StringTok{"blue"}\NormalTok{,}
+    \AttributeTok{mid =} \StringTok{"white"}\NormalTok{,}
+    \AttributeTok{high =} \StringTok{"red"}\NormalTok{,}
+    \AttributeTok{midpoint =} \DecValTok{1}\NormalTok{,}
+    \AttributeTok{limits =} \FunctionTok{c}\NormalTok{(}\FloatTok{0.75}\NormalTok{, }\FloatTok{1.4}\NormalTok{),}
+    \AttributeTok{oob =}\NormalTok{ scales}\SpecialCharTok{::}\NormalTok{squish,}
+    \AttributeTok{na.value =} \StringTok{"grey70"}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \StringTok{"Second inserted amino acid"}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"First inserted amino acid"}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"Normalised}\SpecialCharTok{\textbackslash{}n}\StringTok{score"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Surface{-}expression scores for Trp1\_Leu2 two{-}amino{-}acid insertions"}\NormalTok{,}
+    \AttributeTok{subtitle =} \StringTok{"Surface sort only; BioReps 1–3; \_sy mean = 1; early STOP mean = 0"}
+\NormalTok{  )}
+
+\NormalTok{p\_insert\_heatmap}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-29-1.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_insert\_heatmap}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-29-2.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_insert\_heatmap }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(}
+\NormalTok{  insert\_summary\_full,}
+  \FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ ins\_aa2, }\AttributeTok{y =}\NormalTok{ ins\_aa1, }\AttributeTok{fill =}\NormalTok{ mean\_score\_norm)}
+\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{geom\_tile}\NormalTok{(}\AttributeTok{colour =} \StringTok{"white"}\NormalTok{, }\AttributeTok{linewidth =} \FloatTok{0.3}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{coord\_equal}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme}\NormalTok{(}
+    \AttributeTok{axis.text.x =} \FunctionTok{element\_text}\NormalTok{(}\AttributeTok{angle =} \DecValTok{90}\NormalTok{, }\AttributeTok{hjust =} \DecValTok{0}\NormalTok{),}
+    \AttributeTok{panel.grid =} \FunctionTok{element\_blank}\NormalTok{()}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{scale\_fill\_viridis\_c}\NormalTok{(}
+    \AttributeTok{option =} \StringTok{"viridis"}\NormalTok{,   }\CommentTok{\# try "magma" or "plasma" too}
+    \AttributeTok{limits =} \FunctionTok{c}\NormalTok{(}\SpecialCharTok{{-}}\DecValTok{0}\NormalTok{, }\FloatTok{1.5}\NormalTok{),}
+    \AttributeTok{oob =}\NormalTok{ scales}\SpecialCharTok{::}\NormalTok{squish,}
+    \AttributeTok{na.value =} \StringTok{"grey70"}\NormalTok{,}
+    \AttributeTok{name =} \StringTok{"Normalised}\SpecialCharTok{\textbackslash{}n}\StringTok{score"}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \StringTok{"Second inserted amino acid"}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"First inserted amino acid"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Surface{-}expression scores for Trp1\_Leu2 two{-}amino{-}acid insertions"}\NormalTok{,}
+    \AttributeTok{subtitle =} \StringTok{"Surface sort only; BioReps 1–3; \_sy mean = 1; early STOP mean = 0"}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{scale\_x\_discrete}\NormalTok{(}
+    \AttributeTok{limits =} \FunctionTok{rev}\NormalTok{(}\FunctionTok{levels}\NormalTok{(insert\_summary}\SpecialCharTok{$}\NormalTok{ins\_aa1)),}
+    \AttributeTok{position =} \StringTok{"top"}
+\NormalTok{  )}
+
+\NormalTok{p\_insert\_heatmap}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-29-3.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Heatmap: biological{-}replicate SEM}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{p\_insert\_error }\OtherTok{\textless{}{-}} \FunctionTok{ggplot}\NormalTok{(}
+\NormalTok{  insert\_summary\_full,}
+  \FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ ins\_aa2, }\AttributeTok{y =}\NormalTok{ ins\_aa1, }\AttributeTok{fill =}\NormalTok{ sem\_biorep)}
+\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{geom\_tile}\NormalTok{(}\AttributeTok{colour =} \StringTok{"white"}\NormalTok{, }\AttributeTok{linewidth =} \FloatTok{0.3}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{coord\_equal}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme\_bw}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{theme}\NormalTok{(}
+    \AttributeTok{axis.text.x =} \FunctionTok{element\_text}\NormalTok{(}\AttributeTok{angle =} \DecValTok{90}\NormalTok{, }\AttributeTok{hjust =} \DecValTok{0}\NormalTok{),}
+    \AttributeTok{panel.grid =} \FunctionTok{element\_blank}\NormalTok{()}
+\NormalTok{  ) }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}
+    \AttributeTok{x =} \StringTok{"Second inserted amino acid"}\NormalTok{,}
+    \AttributeTok{y =} \StringTok{"First inserted amino acid"}\NormalTok{,}
+    \AttributeTok{fill =} \StringTok{"SEM"}\NormalTok{,}
+    \AttributeTok{title =} \StringTok{"Biological replicate uncertainty for insertion scores"}\NormalTok{,}
+    \AttributeTok{subtitle =} \StringTok{"Surface sort only; BioReps 1–3"}
+\NormalTok{  ) }\SpecialCharTok{+}
+\FunctionTok{scale\_x\_discrete}\NormalTok{(}
+  \AttributeTok{limits =} \FunctionTok{rev}\NormalTok{(}\FunctionTok{levels}\NormalTok{(insert\_summary}\SpecialCharTok{$}\NormalTok{ins\_aa1)),}
+  \AttributeTok{position =} \StringTok{"top"}
+\NormalTok{)}
+
+\NormalTok{p\_insert\_error}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Analysis_files/figure-latex/unnamed-chunk-31-1.pdf}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Internal replication check}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{insert\_replication\_check }\OtherTok{\textless{}{-}}\NormalTok{ insert\_summary }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{arrange}\NormalTok{(}\FunctionTok{desc}\NormalTok{(n\_barcodes\_total)) }\SpecialCharTok{\%\textgreater{}\%}
+  \FunctionTok{select}\NormalTok{(}
+\NormalTok{    ins\_aa1, ins\_aa2,}
+\NormalTok{    mean\_score\_norm,}
+\NormalTok{    sd\_biorep,}
+\NormalTok{    sem\_biorep,}
+\NormalTok{    n\_bioreps,}
+\NormalTok{    n\_barcodes\_total,}
+\NormalTok{    mean\_n\_barcodes\_per\_biorep,}
+\NormalTok{    mean\_internal\_barcode\_sd}
+\NormalTok{  )}
+
+\NormalTok{insert\_replication\_check}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## # A tibble: 426 x 9
+##    ins_aa1 ins_aa2 mean_score_norm sd_biorep sem_biorep n_bioreps
+##    <fct>   <fct>             <dbl>     <dbl>      <dbl>     <int>
+##  1 Leu     Leu                1.15    0.0998     0.0576         3
+##  2 Leu     Arg                1.30    0.0232     0.0134         3
+##  3 Ser     Ser                1.21    0.0354     0.0204         3
+##  4 Ser     Arg                1.25    0.0427     0.0246         3
+##  5 Arg     Leu                1.18    0.0528     0.0305         3
+##  6 Arg     Arg                1.24    0.0585     0.0338         3
+##  7 Ser     Leu                1.08    0.0799     0.0461         3
+##  8 Arg     Ser                1.24    0.0457     0.0264         3
+##  9 Leu     Ser                1.28    0.0666     0.0385         3
+## 10 Val     Leu                1.02    0.0668     0.0385         3
+## # i 416 more rows
+## # i 3 more variables: n_barcodes_total <int>, mean_n_barcodes_per_biorep <dbl>,
+## #   mean_internal_barcode_sd <dbl>
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{write\_csv}\NormalTok{(insert\_replication\_check, }\StringTok{"surface\_insertion\_internal\_replication\_check.csv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

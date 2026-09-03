@@ -1,0 +1,10 @@
+variant_type,terminus,edit_length,parsed,n
+Unparsed,NA,NA,FALSE,988
+Insertion_2aa,N-term,2,TRUE,663
+Insertion_2aa,C-term,2,TRUE,427
+Substitution,N-term,1,TRUE,146
+Substitution,C-term,1,TRUE,143
+Insertion_1aa,N-term,1,TRUE,31
+WT/SY,NA,0,TRUE,12
+Deletion,C-term,1,TRUE,1
+Deletion,N-term,1,TRUE,1
